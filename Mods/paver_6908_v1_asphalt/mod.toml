@@ -1,0 +1,91 @@
+name = "PAVER 6908 V1.4 - Hot Asphalt Paver"
+version = "1.4"
+author = "Samuel Deveault"
+description = "Tracked heavy commercial asphalt paver (PAVER 6908 V1.4) with 2-axis self-leveling screed, independent L/R extensions (2.44 m - 4.58 m), Grade Hold auto-leveling, 40% pre-compacted hot asphalt laying, and Screener hot-mix production."
+loader = "2.3"
+events = ["tick"]
+
+[[site_edit]]
+file = "materials/materials.toml"
+find = """[[material]]
+name = "asphalt"
+repose_deg = 60.0
+cohesion = 10.0
+clod = 0.0
+rate = 0.0
+bulk_density = 2400
+price = 10
+bearing = 5000000
+cut = 3000000
+swell = 0.0
+shear_friction = 1.5
+shear_friction_keyed = 0.7
+shear_depth = 0.0
+tensile = 1000000
+hard = true"""
+replace = """[[material]]
+name = "asphalt"
+repose_deg = 60.0
+cohesion = 6.0
+clod = 0.0
+rate = 0.0
+bulk_density = 2400
+price = 35
+bearing = 5000000
+loose_bearing = 0.75
+bearing_power = 2.0
+cut = 2500000
+loose_cut = 0.75
+swell = 0.02
+shear_friction = 1.5
+shear_friction_keyed = 0.7
+shear_depth = 0.0
+tensile = 500000
+pack_depth = 0.14
+compact_pressure = 55000
+pack_max = 1.0
+pack_max_vibrated = 1.0
+packed_from = 0.35
+facet = 0.0
+hard = false"""
+
+[[site_edit]]
+file = "machines/screener.toml"
+find = """[screen.split.moraine]
+overs = "gravel"
+fines = "dirt"
+overs_share = 0.5"""
+replace = """[screen.split.moraine]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.85
+
+[screen.split.dirt]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.90
+
+[screen.split.topsoil]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.90
+
+[screen.split.sand]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.90
+
+[screen.split.clay]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.90
+
+[screen.split.gravel]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.90
+
+[screen.split.roadmix]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.90"""

@@ -1,0 +1,691 @@
+Dirt Town Mod Loader 3.0.0, game folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town
+game: Dirt Town 0.2.0 5c25db8fe242, Steam branch public, Steam build 27290801
+game: it has its own mods, format 2 (1 mods folder): mods with an official folder of that format go there
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/autopilot
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/BucketAngle
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/DirtTown8Player
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/DirtTownTobii
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/mj_wg20
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/mj_wp12
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/mj_wp20
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/mj_wp25
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/mod_loader
+mod paver_6908_v1: the game loads its machines itself; the loader's version of it is not loaded
+mod folder C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/paver_6908_v1_asphalt
+luau: math.abs +0x1845270, set-up +0x3971F0, luaL_sandbox +0x1844E70 called at +0x397590; API found and checked
+luau: pushnumber +0x1830540 checknumber +0x18348A0 pushstring +0x1832100 setfield +0x182EC50 getfield +0x1830C60 createtable +0x18311F0 settop +0x1830280 pushvalue +0x1830410 pushcclosurek +0x18308E0 tolstring +0x18358E0 pushvector +0x18306D0
+luau: world: money at site+0x11648
+luau: world: falling flag +0x944
+luau: world: site tick +0x173A4, temperature +0x7FC, rain +0x850, snowfall +0x7F4, wetness +0x854, season +0x874
+luau: sessions: in-session flag site+0x16308, this game's player site+0x15C14, simulators site+0x15C18, spawn beside game+0xC92310
+luau: terrain: height at machine+0x1338, material at +0x1740, names at +0x1720 (functions +0x1A54D0, +0x1A42A0)
+luau: terrain edits: get cell +0x838BB0, set cell +0x84FC30, grid fields +0x0
+luau: world.complete_job: game+0xDAF600, done records site+0x24C8
+luau: world.jobs: tasks at site+0x5EE8, state at site+0x16768
+luau: world.remove: game+0xFF22F0
+luau: world.info: 10 of 10 readings found (context +0x1834050)
+mod_loader: hooked the call at dirttown.exe+0x397590 (to +0x1844E70), locked 8-byte write
+autopilot: events frame
+kit mod AutoDump: 8 [[catalog]] row(s) not used: loader 3 leaves machines to the game's own mods (the mod's official folder)
+kit mod AutoDump 0.5.1: 7 file(s), 0 site edit(s)
+BucketAngle: events tick
+kit mod Bucket Angle 1.3.2: 0 file(s), 0 site edit(s)
+kit mod DirtTown8Player 1.0.0: 0 file(s), 0 site edit(s)
+kit mod Dirt Town Tobii 1.2.1: 4 file(s), 0 site edit(s)
+kit mod MJ WG20 roller: 1 [[catalog]] row(s) not used: loader 3 leaves machines to the game's own mods (the mod's official folder)
+kit mod MJ WG20 roller 0.8.0: 4 file(s), 0 site edit(s)
+kit mod MJ WP12 roller: 1 [[catalog]] row(s) not used: loader 3 leaves machines to the game's own mods (the mod's official folder)
+kit mod MJ WP12 roller 0.8.0: 4 file(s), 0 site edit(s)
+kit mod MJ WP20 roller: 1 [[catalog]] row(s) not used: loader 3 leaves machines to the game's own mods (the mod's official folder)
+kit mod MJ WP20 roller 0.8.0: 4 file(s), 0 site edit(s)
+kit mod MJ WP25 roller: 1 [[catalog]] row(s) not used: loader 3 leaves machines to the game's own mods (the mod's official folder)
+kit mod MJ WP25 roller 0.8.0: 4 file(s), 0 site edit(s)
+paver_6908_v1_asphalt: events tick
+kit mod PAVER 6908 V1.4 - Hot Asphalt Paver 1.4: 0 file(s), 2 site edit(s)
+kit: materials/materials.toml edited -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/materials/materials.toml
+kit: machines/screener.toml edited -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/machines/screener.toml
+mod_configs: wrote DirtTown8Player.ini with its defaults
+mod_configs: mod_loader.ini: spawner menu F10, modder mode false, inspector key Ctrl+F6, strict game versions false, hot reload true
+mod_configs: autopilot.ini: route editor F7, autopilot menu Home, send by horn H, send on PgDn, stop all End, record route Ctrl+F7, record one-way route Alt+F7, delete point Del, keep driving when you leave true, max speed 25, reverse speed limit 0, curve speed 1, invert steering false, obstacle check true, keep distance 4, single lane control true, single lane hold distance 12, single lane clear distance 15, single lane follow time 30, single lane max wait 300, passing place offset 7, passing place length 30, show single lane holds true, tip roll on 5, tip shakes 4, tip leftover kg 10, honk on arrival true, loader honks to send true, point spacing 4, start distance 40, off course distance 20, draw distance 300, always show routes true, filter station lists true, show driving info true, show loader ways true, network save, loader probe false, loader bucket kg 5000, loader push speed 4, loader push length 10, loader back out 6, loader grade sticks true, dozer keeps grade hold true, dozer grade in its own range true, loader stick reach 15, loader roll curl 0.08, loader fill creep 1, loader fill roll 0.25, loader fill lift 0.3, loader back lift 12, loader grade max 2, loader carry lift 8, loader travel speed 8, loader truck straight 2, loader dump clearance 0.5, loader wheel lift relief deg 0, loader dump first tipped past middle 0.2, loader dump last tipped before middle 0.5, loader dump speed 0.6, loader trace false, loader turn forward 0.16, loader turn back 0.21, loader learn ways true
+mod_configs: BucketAngle.ini: auto level Alt+L
+mod_configs: DirtTown8Player.ini: Test guest slot 0
+file reader hooked at dirttown.exe+0x12c0cc0
+kit: the spawner's bring, send back and remove on game 5c25db8fe242: on (order yes, catalog yes with 35 stock rows, send back yes, owned list yes)
+spawner: on F10 (the station's catalog, read in a site)
+kit: on screen: "Mod Loader 3.0.0 loaded · 10 mods" at the top when the main menu shows, "Mod Loader active · v3.0.0 · 10 mods installed" at its foot
+kit: game 5c25db8fe242 has its own mods: light hooks in (tick frame spawner), 6 code changes; machines come from the game's mods folder
+modder mode off
+BucketAngle: hooked the call at dirttown.exe+0xEAB436 (to +0x86F1E0), locked 16-byte write
+BucketAngle: hooked the call at dirttown.exe+0x328BD4 (to +0x327BB0), locked 16-byte write
+BucketAngle: hooked the call at dirttown.exe+0x86FE2A (to +0x12C0CC0), locked 8-byte write
+BucketAngle: hooked the call at dirttown.exe+0x331703 (to +0x32FF40), locked 8-byte write
+BucketAngle: hooked the call at dirttown.exe+0x8A3B5D (to +0x72FC0), write with the other threads held
+BucketAngle: hooked the call at dirttown.exe+0x11E05FC (to +0x2D500), write with the other threads held
+BucketAngle: hooked the call at dirttown.exe+0x87E549 (to +0x2D500), locked 8-byte write
+BucketAngle: hooked the call at dirttown.exe+0x23E32 (to +0x75F0), locked 8-byte write
+BucketAngle: hooked the call at dirttown.exe+0xCBA9 (to +0xA190), locked 8-byte write
+BucketAngle: hooked the call at dirttown.exe+0x125D844 (to +0x7BC0), locked 16-byte write
+BucketAngle: Bucket Auto Level hooks: init=1 menu=1 context=1 input=1 F1=1.
+BucketAngle: v1.3.2 overhead mount ready. Auto level available, initially off.
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/BucketAngle/BucketAngle.dll
+DirtTown8Player: v1.0.0 active. 8 players (1 host + 7 guests). Build 27290801.
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/DirtTown8Player/DirtTown8Player.dll
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/DirtTownTobii/DirtTownTobii.dll
+autopilot: loader support ok on public 0.2.0 (bucket edge and fill readable)
+autopilot: grade hold ok on public 0.2.0 (the loader digs along your grade sticks)
+autopilot: dozer grade hold ok on public 0.2.0 (a driven dozer keeps your J hold on the grade sticks)
+autopilot: hooked the call at dirttown.exe+0x10F57F1 (to +0xF45280), locked 8-byte write
+autopilot: hooked the call at dirttown.exe+0x8A5021 (to +0x10F56E0), locked 8-byte write
+autopilot: ready 0.5.1 on public 0.2.0 (5c25db8fe242): F7 route editor, Home autopilot menu, H send by horn (PgDn send on), Ctrl+F7 / Alt+F7 record a route, End stops all; horn known (trucks honk, the game's horn sends), culvert pipes known (buried ones are no obstacle)
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/autopilot/autopilot.dll
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/autopilot/autopilot_multiplayer.dll
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/autopilot/autopilot_tobii.dll
+paver_6908_bridge: init(paver_6908_v1_asphalt, loader=3.0.0, engine=1): get_cell=+0x838BB0 set_cell=+0x84FC30 kill_grain=+0x12E1980 grain_pool=+0x4A70 money=+0x11648 sub=1 sp=0 hooked=1
+paver_6908_v1_asphalt: Luau function paver.ready added
+paver_6908_v1_asphalt: Luau function paver.money added
+paver_6908_v1_asphalt: Luau function paver.add_money added
+paver_6908_v1_asphalt: Luau function paver.height added
+paver_6908_v1_asphalt: Luau function paver.pave_strip added
+paver_6908_bridge: registered Luau library paver.* (ready, money, add_money, height, pave_strip)
+code mod loaded: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/paver_6908_v1_asphalt/paver_6908_bridge.dll
+read lang/bg.toml
+read lang/cs.toml
+read lang/de.toml
+read lang/el.toml
+read lang/es-419.toml
+read lang/es.toml
+read lang/fr.toml
+read lang/hu.toml
+read lang/id.toml
+read lang/it.toml
+read lang/ja.toml
+read lang/ko.toml
+read lang/ms.toml
+read lang/nl.toml
+read lang/pl.toml
+read lang/pt-br.toml
+read lang/pt.toml
+read lang/ro.toml
+read lang/ru.toml
+read lang/tr.toml
+read lang/uk.toml
+read lang/vi.toml
+read lang/zh-cn.toml
+read lang/zh-tw.toml
+read fonts/roboto-bold.ttf
+read fonts/roboto3-bold.ttf
+read fonts/roboto-regular.ttf
+read fonts/roboto3-regular.ttf
+read fonts/roboto-medium.ttf
+read fonts/roboto-black.ttf
+read fonts/courierprime-regular.ttf
+read fonts/cousine-regular.ttf
+read fonts/courierprime-bold.ttf
+read fonts/cousine-bold.ttf
+read fonts/notosanssc-regular.otf
+read fonts/notosanstc-regular.otf
+read fonts/notosansjp-regular.otf
+DirtTownTobii: hooked the call at dirttown.exe+0x12638CF (to +0x1268340), locked 8-byte write
+read fonts/notosanskr-regular.otf
+read audio.toml
+read sounds/ambience_forest.wav
+read sounds/ambience_winter.wav
+read sounds/dirttown_theme.wav
+read sounds/click.wav
+read sounds/detonator_click.wav
+read sounds/asphalt_1.wav
+read sounds/asphalt_2.wav
+read sounds/asphalt_3.wav
+read sounds/asphalt_4.wav
+read sounds/dirt_1.wav
+read sounds/dirt_2.wav
+read sounds/dirt_3.wav
+read sounds/dirt_4.wav
+read sounds/grass_1.wav
+read sounds/grass_2.wav
+read sounds/grass_3.wav
+read sounds/grass_4.wav
+read sounds/gravel_1.wav
+read sounds/gravel_2.wav
+read sounds/gravel_3.wav
+read sounds/gravel_4.wav
+read sounds/mud_1.wav
+read sounds/mud_2.wav
+read sounds/mud_3.wav
+read sounds/mud_4.wav
+read sounds/snow_1.wav
+read sounds/snow_2.wav
+read sounds/snow_3.wav
+read sounds/snow_4.wav
+read sounds/leaf_bush_rustle_1.wav
+read sounds/leaf_bush_rustle_2.wav
+read sounds/leaf_bush_rustle_3.wav
+read sounds/swim_stroke_1.wav
+read sounds/swim_stroke_2.wav
+read sounds/swim_stroke_3.wav
+read sounds/swim_stroke_4.wav
+read sounds/swim_stroke_5.wav
+read sounds/swim_stroke_6.wav
+read sounds/swim_stroke_7.wav
+read sounds/swim_stroke_8.wav
+read sounds/swim_stroke_9.wav
+read sounds/swim_stroke_10.wav
+read sounds/jumping_water_1.wav
+read sounds/jumping_water_3.wav
+read sounds/jumping_water_gentle.wav
+read sounds/into_water_slow_1.wav
+read sounds/shuffle_1.wav
+read sounds/shuffle_2.wav
+read sounds/mini_shuffle_3.wav
+read sounds/chain_1.wav
+read sounds/chain_2.wav
+read sounds/chain_3.wav
+read sounds/chain_4.wav
+read sounds/touchdown_dirt_1.wav
+read sounds/touchdown_dirt_2.wav
+read sounds/touchdown_gravel_1.wav
+read sounds/touchdown_gravel_2.wav
+read sounds/touchdown_gravel_3.wav
+read sounds/touchdown_pavement_1.wav
+read sounds/touchdown_pavement_2.wav
+read sounds/touchdown_pavement_3.wav
+read sounds/engine_dozer_1.wav
+read sounds/engine_dozer_2.wav
+read sounds/engine_dozer_3.wav
+read sounds/engine_dozer_4.wav
+read sounds/engine_excavator_1.wav
+read sounds/engine_excavator_2.wav
+read sounds/engine_excavator_3.wav
+read sounds/engine_medium_loader_1.wav
+read sounds/engine_medium_loader_2.wav
+read sounds/engine_medium_loader_3.wav
+read sounds/engine_medium_loader_4.wav
+read sounds/engine_hauler_1.wav
+read sounds/engine_hauler_2.wav
+read sounds/engine_hauler_3.wav
+read sounds/engine_hauler_4.wav
+read sounds/engine_crusher_1.wav
+read sounds/roller_idle.wav
+read sounds/roller_high_rev.wav
+read sounds/engine_bandvagn_idle.wav
+read sounds/engine_bandvagn_1.wav
+read sounds/engine_bandvagn_2.wav
+read sounds/engine_truck_1.wav
+read sounds/engine_truck_2.wav
+read sounds/engine_truck_3.wav
+read sounds/engine_truck_4.wav
+read sounds/engine_truck_5.wav
+read sounds/engine_truck_6.wav
+read sounds/engine_truck_7.wav
+read sounds/engine_truck_8.wav
+read sounds/engine_dirtbike_grains.toml
+read sounds/engine_dirtbike_grains.wav
+read sounds/bandvagn_start.wav
+read sounds/bandvagn_gravel.wav
+read sounds/roller_start.wav
+read sounds/tyres_gravel.wav
+read sounds/start_compacting.wav
+read sounds/roller_compacting.wav
+read sounds/roller_asphalt.wav
+read sounds/dirtbike_start.wav
+read sounds/dozer_klonk_1.wav
+read sounds/dozer_klonk_2.wav
+read sounds/dozer_klonk_3.wav
+read sounds/dozer_klonk_7.wav
+read sounds/dozer_klonk_5.wav
+read sounds/dozer_klonk_6.wav
+read sounds/dozer_klonk_4.wav
+read sounds/dozer_start.wav
+read sounds/excavator_klonk_3.wav
+read sounds/excavator_klonk_8.wav
+read sounds/excavator_klonk_7.wav
+read sounds/excavator_klonk_1.wav
+read sounds/excavator_klonk_6.wav
+read sounds/excavator_klonk_2.wav
+read sounds/excavator_klonk_4.wav
+read sounds/excavator_klonk_on_hard.wav
+read sounds/excavator_klonk_5.wav
+read sounds/excavator_start.wav
+read sounds/loader_start.wav
+read sounds/conveyor_running.wav
+read sounds/hydraulic_lower.wav
+read sounds/haul_truck_hard_klonk_2.wav
+read sounds/haul_truck_hard_klonk_1.wav
+read sounds/bed_klonk.wav
+read sounds/haul_truck_soft_klonk.wav
+read sounds/dump_truck_hiss.wav
+read sounds/hauler_klonk_1.wav
+read sounds/hauler_klonk_3.wav
+read sounds/hauler_klonk_4.wav
+read sounds/hauler_klonk_5.wav
+read sounds/hauler_klonk_2.wav
+read sounds/hauler_start.wav
+read sounds/hydraulic_raise.wav
+read sounds/bucket_clonking_1.wav
+read sounds/bucket_clonking_2.wav
+read sounds/bucket_clonking_3.wav
+read sounds/bucket_clonking_4.wav
+read sounds/bucket_clonking_5.wav
+read sounds/bucket_clonking_6.wav
+read sounds/bucket_wiggle_1.wav
+read sounds/bucket_wiggle_2.wav
+read sounds/bucket_wiggle_3.wav
+read sounds/bucket_wiggle_4.wav
+read sounds/bucket_slam_3.wav
+read sounds/bucket_slam_1.wav
+read sounds/bucket_slam_2.wav
+read sounds/rock_crush_start.wav
+read sounds/screener.wav
+read sounds/truck_start.wav
+read sounds/rock_crushing.wav
+read sounds/rock_crushing_active.wav
+read sounds/rock_drill_start.wav
+read sounds/rock_drill_stop.wav
+read sounds/rock_drill_idle.wav
+read sounds/rock_drilling.wav
+read sounds/snow_asphalt_scraping.wav
+read sounds/scraping_asphalt.wav
+read sounds/relief_valve_hiss.wav
+read sounds/spray_can.wav
+read sounds/horn_1.wav
+read sounds/horn_2.wav
+read sounds/dirtbike_brake_dirt.wav
+read sounds/dirtbike_brake_gravel.wav
+read sounds/soil_fall_1.wav
+read sounds/soil_clump_1.wav
+read sounds/soil_clump_2.wav
+read sounds/dirt_water_1.wav
+read sounds/dirt_water_2.wav
+read sounds/dirt_water_3.wav
+read sounds/grains_gravel.wav
+read sounds/gravel_water_1.wav
+read sounds/gravel_water_2.wav
+read sounds/sand_rockmix_falling_bed_1.wav
+read sounds/grains_sand.wav
+read sounds/grains_sand_2.wav
+read sounds/sand_falling_bed_1.wav
+read sounds/sand_falling_bed_2.wav
+read sounds/sand_water_1.wav
+read sounds/sand_water_2.wav
+read sounds/sand_water_3.wav
+read sounds/stone_scrape_1_heavy.wav
+read sounds/stone_scrape_2_heavy.wav
+read sounds/stone_scrape_3_moderate.wav
+read sounds/stone_scrape_4.wav
+read sounds/stone_scrape_5.wav
+read sounds/stone_scrape_6.wav
+read sounds/stone_scrape_7_heavy.wav
+read sounds/stone_scrape_asphalt_2.wav
+read sounds/stone_scrape_asphalt_1.wav
+read sounds/stone_scrape_asphalt_3.wav
+read sounds/stone_klonk_1.wav
+read sounds/stone_klonk_2.wav
+read sounds/stone_klonk_3.wav
+read sounds/stone_klonk_4.wav
+read sounds/stone_on_stone_1.wav
+read sounds/stone_on_stone_2.wav
+read sounds/stone_on_stone_3.wav
+read sounds/stone_fall_1.wav
+read sounds/stone_fall_2.wav
+read sounds/stone_fall_3.wav
+read sounds/stone_fall_4.wav
+read sounds/stone_fall_5.wav
+read sounds/heavy_rocks_falling_1.wav
+read sounds/heavy_rocks_falling_2.wav
+read sounds/heavy_rocks_falling_3.wav
+read sounds/heavy_rocks_falling_4.wav
+read sounds/heavy_rocks_falling_5.wav
+read sounds/pine_fall_crack_2.wav
+read sounds/pine_fall_crack_3.wav
+read sounds/pine_fall_crack_4.wav
+read sounds/pine_fall_break_2.wav
+read sounds/pine_fall_break_3.wav
+read sounds/pine_thud_1.wav
+read sounds/pine_thud_2.wav
+read sounds/pine_thud_3.wav
+read sounds/pine_thud_4.wav
+read sounds/smaller_pine_cracking_1.wav
+read sounds/smaller_pine_cracking_2.wav
+read sounds/smaller_pine_thud_1.wav
+read sounds/smaller_pine_thud_2.wav
+read sounds/broadleaf_thud_1.wav
+read sounds/small_broadleaf_cracking_1.wav
+read sounds/small_broadleaf_cracking_2.wav
+read sounds/small_broadleaf_cracking_3.wav
+read sounds/small_broadleaf_thud_1.wav
+read sounds/small_broadleaf_thud_2.wav
+read sounds/small_broadleaf_thud_3.wav
+read sounds/chain_rustle_1.wav
+read sounds/chain_rustle_2.wav
+read sounds/track_hit_1.wav
+read sounds/track_hit_2.wav
+read sounds/track_hit_3.wav
+read sounds/track_hit_4.wav
+read sounds/track_hit_5.wav
+read sounds/track_hit_6.wav
+read sounds/track_hit_7.wav
+read sounds/track_hit_8.wav
+read sounds/track_hit_9.wav
+read sounds/track_hit_10.wav
+read sounds/track_hit_11.wav
+read sounds/track_hit_12.wav
+read sounds/track_hit_13.wav
+read sounds/track_hit_14.wav
+read sounds/track_hit_15.wav
+read sounds/track_hit_16.wav
+read sounds/track_hit_17.wav
+read sounds/track_hit_18.wav
+read sounds/track_hit_19.wav
+read sounds/track_hit_20.wav
+read sounds/track_hit_21.wav
+read sounds/track_hit_22.wav
+read sounds/track_hit_23.wav
+read sounds/track_hit_24.wav
+read sounds/track_bed_1.wav
+read sounds/track_bed_2.wav
+read sounds/track_bed_3.wav
+read sounds/track_bed_4.wav
+read sounds/excavator_track_hit_1.wav
+read sounds/excavator_track_hit_2.wav
+read sounds/excavator_track_hit_3.wav
+read sounds/excavator_track_hit_4.wav
+read sounds/excavator_track_hit_5.wav
+read sounds/excavator_track_hit_6.wav
+read sounds/excavator_track_hit_7.wav
+read sounds/excavator_track_hit_8.wav
+read sounds/excavator_track_hit_9.wav
+read sounds/excavator_track_hit_10.wav
+read sounds/excavator_track_hit_11.wav
+read sounds/excavator_track_hit_12.wav
+read sounds/excavator_track_hit_13.wav
+read sounds/excavator_track_hit_14.wav
+read sounds/excavator_track_hit_15.wav
+read sounds/excavator_track_hit_16.wav
+read sounds/excavator_track_hit_17.wav
+read sounds/excavator_track_hit_18.wav
+read sounds/excavator_track_hit_19.wav
+read sounds/excavator_track_hit_20.wav
+read sounds/excavator_track_hit_21.wav
+read sounds/excavator_track_hit_22.wav
+read sounds/excavator_track_hit_23.wav
+read sounds/excavator_track_hit_24.wav
+read sounds/excavator_track_bed_1.wav
+read sounds/blasting_1.wav
+read sounds/blasting_3.wav
+read sounds/fall_dirt_1.wav
+read sounds/fall_dirt_2.wav
+read sounds/fall_dirt_3.wav
+read sounds/fall_dirt_4.wav
+read sounds/fall_dirt_5.wav
+read sounds/fall_dirt_6.wav
+read sounds/fall_dirt_7.wav
+read sounds/fall_dirt_8.wav
+read sounds/fall_dirt_9.wav
+read sounds/fall_dirt_10.wav
+read sounds/fall_dirt_11.wav
+read sounds/fall_dirt_12.wav
+read sounds/fall_gravel_1.wav
+read sounds/fall_gravel_2.wav
+read sounds/fall_gravel_3.wav
+read sounds/fall_gravel_4.wav
+read sounds/fall_gravel_5.wav
+read sounds/fall_gravel_6.wav
+read sounds/fall_gravel_7.wav
+read sounds/fall_gravel_8.wav
+read sounds/rocks_into_water_2.wav
+read sounds/rocks_into_water_3.wav
+read sounds/rocks_into_water_4.wav
+read sounds/rocks_into_water_5.wav
+read sounds/crash_dirt_1.wav
+read sounds/crash_dirt_2.wav
+read sounds/crash_dirt_3.wav
+read sounds/crash_gravel_1.wav
+read sounds/crash_gravel_2.wav
+read sounds/bike_landing_1.wav
+read sounds/bike_landing_2.wav
+read sounds/dirtbike_crash_1.wav
+read sounds/dirtbike_crash_2.wav
+read sounds/dirtbike_crash_3.wav
+read sounds/delivery.wav
+read sounds/jackhammer_1.wav
+read sounds/jackhammer_2.wav
+read sounds/jackhammer_3.wav
+read sounds/jackhammer_4.wav
+read sounds/jackhammer_5.wav
+read sounds/jackhammer_6.wav
+read sounds/jackhammer_7.wav
+read sounds/jackhammer_8.wav
+read sounds/jackhammer_9.wav
+read sounds/jackhammer_10.wav
+read sounds/jackhammer_11.wav
+read sounds/jackhammer_12.wav
+read sounds/jackhammer_13.wav
+read sounds/jackhammer_14.wav
+read sounds/jackhammer_15.wav
+read sounds/jackhammer_16.wav
+read sounds/jackhammer_no_materials_1.wav
+read sounds/jackhammer_no_materials_2.wav
+read sounds/jackhammer_no_materials_3.wav
+read sounds/jackhammer_no_materials_4.wav
+read sounds/jackhammer_no_materials_5.wav
+read sounds/jackhammer_no_materials_6.wav
+read sounds/jackhammer_no_materials_7.wav
+read sounds/jackhammer_no_materials_8.wav
+read sounds/jackhammer_no_materials_9.wav
+read sounds/jackhammer_no_materials_10.wav
+read sounds/jackhammer_no_materials_11.wav
+read sounds/jackhammer_no_materials_12.wav
+read sounds/jackhammer_no_materials_13.wav
+read sounds/jackhammer_no_materials_14.wav
+read sounds/jackhammer_no_materials_15.wav
+read sounds/jackhammer_no_materials_16.wav
+read controls.toml
+read ui/start.toml
+read roads.toml
+read ship.toml
+read materials/materials.toml
+override materials/materials.toml -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/materials/materials.toml (ok)
+read vegetation.toml
+read rock.toml
+read sticks.toml
+read race.toml
+read achievements.toml
+read loadout.toml
+read look.toml
+read props.toml
+read trees.toml
+read world.toml
+read trees/trees.mesh
+read props/photo_camera.mesh
+read grains.toml
+read lashing.toml
+read machines/hauler.toml
+read machines/hauler.mesh
+read machines/hauler.walk.toml
+read machines/hauler.coarse
+read machines/hauler_rig.toml
+read avatar.toml
+read machines/tow_eye.mesh
+read machines/winch.mesh
+read props/winch_remote.mesh
+read machines/binder.mesh
+read props/rock_anchor.mesh
+read props/rock_drill.mesh
+read props/dynamite.mesh
+read props/remote.mesh
+read props/bore_hole.mesh
+read paints.toml
+read props/spray_can.mesh
+read props/thermos.mesh
+read avatar/bare_body.skin
+read avatar/hair.skin
+read avatar/goggles.skin
+read avatar/boots.skin
+read avatar/shorts.skin
+read avatar/tanktop.skin
+read avatar/flannel.skin
+read avatar/hoodie.skin
+read avatar/beanie.skin
+read avatar/goggles_winter.skin
+read avatar/pants.skin
+read avatar/thermal.skin
+read avatar/puffer.skin
+read avatar/parka.skin
+luau: site 00000228FD4D7000
+paver_6908_bridge: captured live site=0x228FD4D7000 (tick #1)
+paver_6908_bridge: discovered grid at site+0x3990: 512x512 cell=0.250 origin=(0,0)
+paver_6908_bridge: materials at site+0x31D8 (cnt=16, nameOff=0x0, asphalt=3, hard=0x2158): 0=sand,1=gravel,2=clay,3=asphalt,4=ice,5=snow,6=rock,7=roadmix,8=concrete,9=duff,10=topsoil,11=moraine,12=dirt,13=quartz,14=quartz_gravel,15=rusty_ore
+paver_6908_bridge: money balance at site+0x11648 = 0.00
+autopilot: network save: 30 points, 58 links, 1 stations
+autopilot: menus: the last choices of 2 machine(s) read
+autopilot: the step hook runs (site 00000228FD4D7000, inside the step: yes)
+autopilot: self-check (public 0.2.0): 9 machines, 9 input records of 0xE4 bytes, 9 engine-want bytes, mode 2, driven 0
+autopilot: self-check: in hauler (machine 0, class hauler, vtable 0x1DC3160): speed 0.00 m/s, pos 60.0 6.2 70.0 (its vtable slot 23 says 60.0 6.2 70.0), heading 0.82 0.57 (body frame), ground there 5.0
+autopilot: self-check: hauler: your input record gas 0.00 steer 0.00 brake 0.00 lift 0.00 tracks 0.00 0.00 range 0.00 hydraulics 1.00; bed yes: tip 0.0 of 56.0 deg, 0 kg
+read ui/logo.png
+read sites/flower_hill/flower_hill.toml
+read sites/flower_hill.versions.toml
+read sites/valley/valley.toml
+read sites/valley.versions.toml
+read avatar/bare_body.png
+read avatar/hair.png
+read avatar/goggles.png
+read avatar/boots.png
+read avatar/shorts.png
+read avatar/tanktop.png
+read avatar/flannel.png
+BucketAngle: Registered Loader / Switches / Bucket Auto Level, row 115 (initialization).
+read bindings.toml
+read pad_layouts.toml
+read key_layouts.toml
+read menu.toml
+read brushes/brushes.toml
+read machines/bale_trailer.toml
+read machines/bale_trailer.walk.toml
+read machines/bandvagn.toml
+read machines/bandvagn.walk.toml
+read machines/bandvagn_rig.toml
+read machines/breaker.toml
+read machines/compactor.toml
+read machines/dirtbike.toml
+read machines/dozer.toml
+read machines/dozer.walk.toml
+read machines/dozer_rig.toml
+read machines/excavator.excavator_bucket.walk.toml
+read machines/excavator.toml
+read machines/excavator.walk.toml
+read machines/excavator_rig.toml
+read machines/feeder.toml
+read machines/feeder_rig.toml
+read machines/flatrack.toml
+read machines/flatrack.walk.toml
+read machines/forward_station.toml
+read machines/hooklift.toml
+read machines/hooklift.walk.toml
+read machines/large_loader.bucket.walk.toml
+read machines/large_loader.toml
+read machines/large_loader.walk.toml
+read machines/loader_planing_bucket.toml
+read machines/loader_rock_bucket.toml
+read machines/medium_loader.bucket.walk.toml
+read machines/medium_loader.flipper.walk.toml
+read machines/medium_loader.forks.walk.toml
+read machines/medium_loader.plow.walk.toml
+read machines/medium_loader.toml
+read machines/medium_loader.walk.toml
+read machines/pipe.toml
+read machines/planing_bucket.toml
+read machines/rock_bucket.toml
+read machines/rock_claw.toml
+read machines/screener.toml
+override machines/screener.toml -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/machines/screener.toml (ok)
+read machines/screener_rig.toml
+read machines/snowmobile.toml
+read machines/tipper.toml
+read machines/tipper.walk.toml
+read machines/tipping_trailer.toml
+read machines/tipping_trailer.walk.toml
+read machines/trailers.toml
+read machines/truck.toml
+read machines/truck.walk.toml
+read machines/wheeled_crusher.toml
+read machines/wheeled_crusher.walk.toml
+read machines/wheeled_crusher_rig.toml
+override materials/materials.toml -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/materials/materials.toml (ok)
+read net.toml
+read shop.toml
+read ui/paint/compactor.toml
+read ui/paint/dirtbike.toml
+read ui/paint/dozer.toml
+read ui/paint/excavator.toml
+read ui/paint/hauler.toml
+read ui/paint/large_loader.toml
+read ui/paint/truck.toml
+override materials/materials.toml -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/materials/materials.toml (ok)
+read machines/dozer.mesh
+read machines/dozer.coarse
+read machines/large_loader.mesh
+BucketAngle: Mounted overhead instrument on roof at -0.405 1.994 1.122 m.
+read machines/large_loader.coarse
+spawner: the game's fonts: Roboto-Bold.ttf, Roboto-Regular.ttf, Roboto-Regular.ttf, Roboto-Medium.ttf, Roboto-Bold.ttf, Roboto-Regular.ttf, Roboto-Black.ttf, CourierPrime-Regular.ttf, CourierPrime-Bold.ttf, ProggyClean.ttf (bold yes, regular yes, black yes, courier yes); backend flags 0x3c1e
+autopilot: a new site: autopilot jobs cleared
+autopilot: camera at 64.0 33.0 75.3 (you at 64.0 30.0 70.0), screen 2560x1440
+autopilot: hooked the call at dirttown.exe+0xB5D143 (to +0xB505A0), locked 8-byte write
+autopilot: hooked the call at dirttown.exe+0xB5D1B1 (to +0xB505A0), locked 8-byte write
+autopilot: multiplayer 0.5: delegated Start hooks active (public simulator fallback / host handoff; native Start preserved)
+autopilot: multiplayer 0.5: per-vehicle route crashguard active: per-job graph lock, guarded network-switch preservation, deferred local snapshots
+autopilot: multiplayer 0.5: Drive on-foot controls restored for owned parked truck
+autopilot: multiplayer 0.5: single-DLL route transport active for AutoDump 0.5.1 (station editor import, rebase, and unsaved-graph guards)
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=1 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: UI/settings bridge initialized; checking independent hooks
+autopilot: hooked the call at dirttown.exe+0xB5D143 (to +0xB505A0), after the mods that hooked it before, locked 8-byte write
+autopilot: hooked the call at dirttown.exe+0xB5D1B1 (to +0xB505A0), after the mods that hooked it before, locked 8-byte write
+autopilot: multiplayer UI: UI/status and settings messages chained with Mod Loader 2.4.0 HookCall
+autopilot: multiplayer UI: AutoDump-only settings + notification handlers connected; unrelated mods unchanged
+autopilot: multiplayer UI: safe remote draw relay installed
+autopilot: multiplayer UI: native driving banner captured at original AutoDump draw call
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: Tobii bridge: native projection identified, call +0xBE8269 -> +0xDFD50 (score 226)
+autopilot: hooked the call at dirttown.exe+0xBE8269 (to +0xDFD50), locked 8-byte write
+autopilot: Tobii bridge: 0.5.1 compatible active (yaw/pitch/position/roll)
+luau: site 000000B66F999E20
+paver_6908_bridge: captured live site=0xB66F999E20 (tick #696)
+paver_6908_bridge: discovered grid at site+0x3990: 512x512 cell=0.250 origin=(0,0)
+paver_6908_bridge: materials at site+0x31D8 (cnt=16, nameOff=0x0, asphalt=3, hard=0x2158): 0=sand,1=gravel,2=clay,3=asphalt,4=ice,5=snow,6=rock,7=roadmix,8=concrete,9=duff,10=topsoil,11=moraine,12=dirt,13=quartz,14=quartz_gravel,15=rusty_ore
+paver_6908_bridge: money balance at site+0x11648 = 2205.75
+BucketAngle: First 3D cab instrument submitted with the wheel loader.
+autopilot: Tobii bridge: active camera received and used by route overlay
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=1795 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=3814 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=5780 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=7669 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=9609 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=11535 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=13504 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=14850 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=16650 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=18446 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=20282 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+autopilot: multiplayer UI: hook recv=1 banner=0 api=1 raw_packet=0 peers=0 items=0 settings=0, start=0 tick=0 draw=0 fallback=0 sent=0 recv_settings=0 applied=0 tx=0 rx=0
+autopilot: multiplayer UI: bindings ok=0 missing=0 rejected=0 settings_ack=0 actual_setting_reads=0 host_delegated=0 configured_at_start=0
+autopilot: multiplayer 0.5: status=WAITING reason=1 frames=21810 native_packets=0 custom_packets=0 net=0000000000000000 peer_count=0 selected=save slot=-1 entries=0 slot_ok=0 ids_ok=0 send_ok=0 world_match=0
+override materials/materials.toml -> C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/mods/.cache/materials/materials.toml (ok)
+luau: site 00000228115209C0
+paver_6908_bridge: captured live site=0x228115209C0 (tick #6484)
+paver_6908_bridge: discovered grid at site+0x3990: 512x512 cell=0.250 origin=(0,0)
+paver_6908_bridge: materials at site+0x31D8 (cnt=16, nameOff=0x0, asphalt=3, hard=0x2158): 0=sand,1=gravel,2=clay,3=asphalt,4=ice,5=snow,6=rock,7=roadmix,8=concrete,9=duff,10=topsoil,11=moraine,12=dirt,13=quartz,14=quartz_gravel,15=rusty_ore
+paver_6908_bridge: money balance at site+0x11648 = 0.00
+autopilot: a new site: autopilot jobs cleared
+autopilot: self-check: in dozer (machine 0, class dozer, vtable 0x1DC2640): speed 0.00 m/s, pos 60.0 6.0 70.0 (its vtable slot 23 says 60.0 6.0 70.0), heading 0.82 0.57 (body frame), ground there 5.0
+autopilot: self-check: dozer: your input record gas 0.00 steer 0.00 brake 0.00 lift 0.00 tracks 0.00 0.00 range 0.00 hydraulics 1.00; bed no: tip 0.0 of 0.0 deg, 0 kg

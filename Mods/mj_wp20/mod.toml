@@ -1,0 +1,17 @@
+# MJ WP20 - walec okolkowany 20 t (wariant klasy "compactor", kind "wp20"). Dane: Hamm H 20i P / H 20i C P (H268).
+name = "MJ WP20 roller"
+version = "0.8.0"
+author = "MJ"
+description = "walec okolkowany 20 t: single drum roller, 20.8 t, drum 1784 x 2140 mm, padfoot."
+loader = "2.0"
+enabled = true
+needs = ["machines/compactor_wp20.toml", "machines/compactor_wp20.mesh", "machines/compactor_wp20.coarse"]
+
+[[catalog]]
+name = "mj_wp20"                # v0.7.2: max 12 znakow (gra: 15 z dopiskiem _2.._99); bylo "compactor_wp20"
+display = "MJ WP20"
+class = "compactor"
+kind = "wp20"
+type = "machine"
+price = 250000                 # v0.7.3: cena z tabeli ekonomii MJ (jedna cena w sklepie i w modzie MJ Ekonomia)
+tagline = "Walec okolkowany 20 t, 20.8 t, 2.14 m drum."

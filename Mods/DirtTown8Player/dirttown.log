@@ -1,0 +1,288 @@
+data: packed C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data.pack, 823 entries
+steam: up, app 5275590, account 1188437, build 27290801, branch public, deck 0
+run log: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437\log\run.20261212-155943.11248.log
+Dirt Town 0.2.0 (5c25db8fe242), data C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data
+data home: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437
+home: Steam's install at C:\Program Files (x86)\Steam\steamapps\common\Dirt Town, the marker C:\Program Files (x86)\Steam\steamapps\common\Dirt Town\steam_appid.txt not read
+home: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/out/home/1188437 holds a home too, left where it is since C:\Users\timd6\AppData\Roaming\Dirt Town\1188437 has one of its own
+home: a dump writes <home> for C:\, 2 folders deep, the last <5 bytes, ASCII, no spaces>
+settings: 1600 x 1000, fullscreen, volume 0.28, ambience 1.00, music 0.19, mouse 0.86, graphics ultra 100%, ui 125%, hud 100%, keep speed off, from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/settings.machine.toml
+tick: 60 Hz, settings
+sticks: opened VIRPIL Controls 20260218 VPC ACE-Torq Rudder (unknown model, untyped), path '\\?\HID#VID_3344&PID_01F9&MI_00#C&C9F3CEE&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'VID_3344&PID_01F9&MI_00', serial '', 1 axes, 0 buttons, 0 hats
+sticks: opened VIRPIL Controls 20260218 R-VPC Stick WarBRD-D (unknown model, untyped), path '\\?\HID#VID_3344&PID_43E8&MI_00#C&1D20A7B&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'VID_3344&PID_43E8&MI_00', serial '', 6 axes, 32 buttons, 0 hats
+sticks: opened Shaul Eizikovich vJoy - Virtual Joystick (unknown model, untyped), path '\\?\HID#HIDCLASS#1&2D595CA7&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'HIDCLASS', serial '', 8 axes, 8 buttons, 0 hats
+sticks: opened VIRPIL Controls 20260218 L-VPC Stick WarBRD-D (unknown model, untyped), path '\\?\HID#VID_3344&PID_83E8&MI_00#8&1AED5A4A&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'VID_3344&PID_83E8&MI_00', serial '', 6 axes, 36 buttons, 0 hats
+pad: SDL_GAMECONTROLLER_IGNORE_DEVICES '0x28de/0x1002,0x28de/0x1003,0x28de/0x1071,0x28de/0x1052,0x28de/0x1042,0x28de/0x1203,0x28de/0x1204,0x28de/0x1205,0x28de/0x1206,0x28de/0x1302,0x28de/0x1303,0x28de/0x1304,0x28de/0x1305,0x28de/0x12ff,0x28de/0x12fe,0x28de/0x12fd,0x28de/0x12fc,0x28de/0x12fb,0x28de/0x12fa,0x28de/0x12f9,0x28de/0x12f8,0x28de/0x12f7,0x28de/0x12f6,0x28de/0x12f5,0x28de/0x12f4,0x28de/0x12f3,0x28de/0x12f2,0x28de/0x12f1,0x28de/0x12f0,0x28DE/0x11E0,0x2dc8/0x6000,0x2dc8/0x6100,0x2dc8/0x6001,0x2dc8/0x6101,0x2dc8/0x6003,0x2dc8/0x6006,0x2dc8/0x6009,0x2dc8/0x6012,0x0000/0x11fb,0x28de/0x1101,0x28de/0x1102,0x28de/0x1105,0x28de/0x1106,0x28de/0x1142,0x28de/0x1201,0x28de/0x1202,0x28de/0x1205,0x28de/0x1220,0x28de/0x1302,0x28de/0x1303,0x28de/0x1304,0x28de/0x1305,0x0f0d/0x01ab,0x0f0d/0x0196,', SDL_GAMECONTROLLER_ALLOW_STEAM_VIRTUAL_GAMEPAD '1'
+sdl warn 9: WinPixEventRuntime.dll is not available. It is required for SDL_Push/PopGPUDebugGroup and SDL_InsertGPUDebugLabel to function correctly. See here for instructions on how to obtain it: https://devblogs.microsoft.com/pix/winpixeventruntime/
+gpu driver: direct3d12, shaders dxil
+gpu device: NVIDIA GeForce RTX 4090, driver 32.0.16.2147, cpu AMD Ryzen 9 9950X3D 16-Core Processor, 32 logical cores, ram 95890 MB
+gpu times: on, d3d12 timestamp queries at 1000000000 Hz
+window: placed at 480,220
+window: asked 1600x1000, got 2560x1440 points, 2560x1440 pixels at 0,0
+hang watch: 10 s without a frame logs the main thread's stack
+gpu adapter 0: NVIDIA GeForce RTX 4090, vendor 10de device 2684, dedicated 24138 MB, shared 76712 MB, outputs \\.\DISPLAY1 \\.\DISPLAY2, the game's device
+gpu memory: 113 of 23370 MB on the card, 24 of 75944 MB shared
+gpu adapter 1: AMD Radeon(TM) Graphics, vendor 1002 device 13c0, dedicated 2021 MB, shared 76712 MB, no outputs
+gpu adapter 2: Microsoft Basic Render Driver, vendor 1414 device 008c, dedicated 0 MB, shared 76712 MB, no outputs, software
+gpu display \\.\DISPLAY1: NVIDIA GeForce RTX 4090, 2560x1440 at 0,0, 540 Hz, primary, the window's
+gpu display \\.\DISPLAY2: NVIDIA GeForce RTX 4090, 1920x1080 at -1920,0, 60 Hz
+audio: playback device (Speakers (Realtek USB Audio)); 48000 Hz, 2 channel(s)
+audio: sounds/ambience_forest.wav, 109.5 s
+audio: sounds/ambience_winter.wav, 103.5 s
+audio: sounds/dirttown_theme.wav, 206.1 s
+audio: sounds/click.wav, 1.5 s
+audio: sounds/click.wav, 1.5 s
+audio: sounds/detonator_click.wav, 0.5 s
+audio: rustle, 36 pieces from 3 takes
+audio: dozer plays 4 recorded loops, 850 to 1238 rpm
+audio: excavator plays 3 recorded loops, 1000 to 1745 rpm
+audio: medium_loader plays 4 recorded loops, 651 to 1834 rpm
+audio: hauler plays 4 recorded loops, 644 to 1909 rpm
+audio: wheeled_crusher plays 2 recorded loops, 651 to 1794 rpm
+audio: compactor plays 2 recorded loops, 791 to 1934 rpm
+audio: bandvagn plays 3 recorded loops, 928 to 1610 rpm
+audio: truck plays 8 recorded loops, 833 to 2868 rpm
+audio: dirtbike plays 93 grains with the throttle open and 47 shut
+audio: material sound brake_dirt, 1 of 1 recordings, 75 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound brake_gravel, 1 of 1 recordings, 74 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound clay, 1 of 1 recordings, 66 grain starts, 15 clods cut, 2 of 2 clump takes
+audio: material sound dirt_water, 0 of 0 recordings, 0 grain starts, 0 clods cut, 3 of 3 clump takes
+audio: material sound gravel, 1 of 1 recordings, 1494 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound gravel_water, 2 of 2 recordings, 636 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound moraine, 1 of 1 recordings, 66 grain starts, 15 clods cut, 0 of 0 clump takes
+audio: material sound roadmix, 0 of 0 recordings, 0 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound rockmix_bed, 1 of 1 recordings, 304 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound sand, 2 of 2 recordings, 328 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound sand_bed, 2 of 2 recordings, 913 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound sand_water, 3 of 3 recordings, 1862 grain starts, 0 clods cut, 0 of 0 clump takes
+audio: material sound topsoil, 1 of 1 recordings, 66 grain starts, 15 clods cut, 2 of 2 clump takes
+audio: stones' scrape on the steel, 75 grain starts
+audio: stones' scrape on asphalt sounds/stone_scrape_asphalt_2.wav, 722 grain starts
+audio: stones' scrape on asphalt sounds/stone_scrape_asphalt_1.wav, 101 grain starts
+audio: stones' scrape on asphalt sounds/stone_scrape_asphalt_3.wav, 634 grain starts
+audio: stones' klonks, 4 of 4 recordings, 4 hits
+audio: stones' knocks, 3 of 3 recordings, 52 hits
+audio: stones' falls, 5 of 5 recordings, 5 hits
+audio: stones' metal_falls, 5 of 5 recordings, 5 hits
+audio: trees' big cracks, 3 of 3 recordings, 56 hits
+audio: trees' big breaks, 2 of 2 recordings, 2 hits
+audio: trees' big thuds, 4 of 4 recordings, 4 hits
+audio: trees' small cracks, 2 of 2 recordings, 32 hits
+audio: trees' small thuds, 2 of 2 recordings, 2 hits
+audio: trees' broadleaf big thuds, 1 of 1 recordings, 1 hits
+audio: trees' broadleaf small cracks, 3 of 3 recordings, 43 hits
+audio: trees' broadleaf small thuds, 3 of 3 recordings, 3 hits
+audio: chains' rustle, 2 of 2 recordings, 83 hits
+audio: dozer tracks, 24 of 24 hits, 4 of 4 beds
+audio: excavator tracks, 24 of 24 hits, 1 of 1 beds
+audio: blasts, 2 of 2 takes
+audio: falls on dirt, 12 of 12 takes
+audio: falls on gravel, 8 of 8 takes
+audio: water hits, 3 of 3 takes
+audio: water hits by rocks, 4 of 4 takes
+audio: ground crashes on dirt, 3 of 3 takes
+audio: ground crashes on gravel, 2 of 2 takes
+audio: loose attachments' klonks, 6 of 6 takes
+audio: dirt bike landings, 2 of 2 takes
+audio: dirt bike crashes, 3 of 3 takes
+audio: delivery, 1 of 1 takes
+audio: breaker on rock, 16 of 16 takes
+audio: breaker on nothing, 16 of 16 takes
+main menu
+steam: stats received, 0 achievement(s) and 0 stat change(s) waiting
+ui: scale 1.25, display 1.00 x 125%
+1 row(s) from C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml's recipe
+recipe: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml lays 3 feature(s) of a row's kind as [[feature]]; read as recipe rows
+edits: 4 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
+recipe: 7 features, images 0 ms
+map floor: -17.91 m, from under the recipe's lowest bedrock in 2.7 ms
+stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 3 ms
+recipe: prepared 0 roads over 0 blocks in 6 ms
+cells: bare 22 ms, 4 op(s) replayed in 9 ms
+rocks: feature:3 throws 141 rocks over 256 blocks in 1 ms
+ground probe (init): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
+ground probe (init): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
+ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+rest hold: 0 seed cells of 262144 in 5 ms
+ground probe (start): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
+ground probe (start): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
+ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+physics: 15 Jolt workers
+trees: planted 137 over 16 by 16 blocks in 1 ms, 4 us a block
+feeder: hopper container 1, 12 by 21 columns, 21.31 m3 under the wings' tops and the ends' heap lines
+drill: kept off the body by 1323 hull points (`drillClear`)
+avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
+avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
+avatar: the figure's step-up leads with the left foot, its toe rising 0.95 m over 1.03 s; the walk stands the trailing toe 0.34 m ahead as it begins and the lead 0.43 m ahead as it ends, 0.50 m on
+avatar: the figure's vault was made on a 0.79 m ledge over 3.30 s; its face stands 0.74 m ahead as it begins and 0.46 m at its latest start, the hands planted -1.00--1.00 and -1.00--1.00, the walker up the ledge by 0.31, 1.55 m on at the end
+avatar: the figure's push-off Slope_Jog_Over_50, made on 50 degrees, over 1.30 s, its lip 1.26 m ahead and 1.55 m over its origin, its hips ending 0.96 m past it; it begins with the edge 1.03, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
+avatar: the figure's push-off Slope_Jog_Over, made on 60 degrees, over 1.30 s, its lip 0.97 m ahead and 1.75 m over its origin, its hips ending 0.96 m past it; it begins with the edge 1.03, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
+avatar: the tow chain's take is 1.03 s and stow is 1.03 s
+avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the side the cling rungs hold the wall with
+avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
+avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
+avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
+sheet rows: 16 x 16 blocks, 5 ms
+site 'start' loaded in 431 ms: cells 31, tiles 32, trees 1, objects 0, far 0, the rest 367
+found: feeder at tick 0
+backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the feeder and 60 ticks run in 607 ms, 1 loading frame(s) drawn, 385 ms the longest without one
+sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder is off, saved here
+sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D is right stick, saved here
+sticks: Shaul Eizikovich vJoy - Virtual Joystick is pedals, saved here
+sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D is left stick, saved here
+main menu: 9 site row(s) read in 66.2 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 41 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 8 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 9 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 40 ms
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control loader.bucket_auto_level, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder rests at 0.000
+sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 0.000 0.000 -1.000
+sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 0.000 -0.017 -1.000
+net: the welcome carries C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/sites\test\test.toml itself, 1959 byte(s) and 0 file(s) of 0 byte(s)
+net: hosting on Steam as 76561197961454165
+steam: creating a lobby
+data stamp: 84379b9ca23f615b over C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data in 4456 ms
+steam: lobby 109775243006632149 created
+12 row(s) from C:/Users/timd6/AppData/Roaming/Dirt Town/1188437/sites/test/test.toml's recipe
+edits: 11 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
+recipe: 1 features, images 0 ms
+map floor: -16.00 m, from under the recipe's lowest bedrock in 54.8 ms
+recipe: 1 of 1 logged ribbons made again
+recipe: prepared 0 roads over 0 blocks in 64 ms
+cells: bare 19 ms, 11 op(s) replayed in 75 ms
+ground probe (init): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (init): block (0, 0) slot 0: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+rest hold: 0 seed cells of 262144 in 5 ms
+ground probe (start): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (start): block (0, 0) slot 0: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+physics: 15 Jolt workers
+poles: planted 56 every 10.0 m of road
+season: summer chosen at tick 0, wetness 0.000 to 0.000, rain 0.0 mm/h, snow 0.00 m/h
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/dozer.walk.toml, 305 hulls on 3 bodies in 36.3 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.walk.toml, 292 hulls on 4 bodies in 38.3 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.bucket.walk.toml, 32 hulls on 1 bodies in 3.3 ms
+drill: kept off the body by 1323 hull points (`drillClear`)
+avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
+avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
+avatar: the figure's step-up leads with the left foot, its toe rising 0.95 m over 1.03 s; the walk stands the trailing toe 0.34 m ahead as it begins and the lead 0.43 m ahead as it ends, 0.50 m on
+avatar: the figure's vault was made on a 0.79 m ledge over 3.30 s; its face stands 0.74 m ahead as it begins and 0.46 m at its latest start, the hands planted -1.00--1.00 and -1.00--1.00, the walker up the ledge by 0.31, 1.55 m on at the end
+avatar: the figure's push-off Slope_Jog_Over_50, made on 50 degrees, over 1.30 s, its lip 1.26 m ahead and 1.55 m over its origin, its hips ending 0.96 m past it; it begins with the edge 1.03, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
+avatar: the figure's push-off Slope_Jog_Over, made on 60 degrees, over 1.30 s, its lip 0.97 m ahead and 1.75 m over its origin, its hips ending 0.96 m past it; it begins with the edge 1.03, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
+avatar: the tow chain's take is 1.03 s and stow is 1.03 s
+avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the side the cling rungs hold the wall with
+avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
+avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
+avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
+sheet rows: 16 x 16 blocks, 4 ms
+site 'test' loaded in 679 ms: cells 96, tiles 37, trees 0, objects 0, far 0, the rest 546
+memory: footprint 1288 MB of 95890 MB, 262144 cells
+net: ghosts every 6 tick(s), cell diffs every 6 and machine states every 2, 10.0, 10.0 and 30.0 Hz of the sim's 60
+net: a re-marked column already sent waits until its surface moves 5.0 mm, for at most 36 tick(s)
+net: remote machines and figures drawn 2 to 12 tick(s) behind their sender, by the arrival jitter measured
+net: a remote machine's proxy is placed whole past 3.0 m and resists a push with 1.00 of its weight across its roll and its owner's wheel hold along it, at least 0.10, and lets go of its owner's standing hold on its own speed; standing on a still stream it rights itself with its weight over 1.00 of its half track
+net: a remote machine's proxy is carried home over 1.0 s after 0.5 s off its still stream with nothing of this peer's on it
+net: a winch line's said pull holds a proxy past 250 N of this peer's own copy's, and a line this peer stops solving eases into its shapes over 0.25 s
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 45 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 8 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 9 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 40 ms
+tick 179 stick hint: Press 5 for the grade sticks
+toast: Press 5 for the grade sticks
+net: Steam connection 3118408241 sends at up to 1024 KB/s
+net: Steam connection 3118408241 is direct
+overlay: 137 byte(s) of TOML and 0 image file(s) hashed in 0 ms
+overlay: recipe stamp c8f82e35fcfc5637 over 137 byte(s) of TOML, the images and the site's rows
+net: player 7 greeted with the paint, 16 byte(s), 0 painted cell(s) and 0 piece(s)
+net: player 7 joined, drives nothing
+net: fast lane up to player 7
+toast: Player 7 joined
+net: player 7 has its records 1.9 s after it joined
+walker_8 shown at tick 654, 2 player(s)
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel_white.png, 2048 x 2048 px, 46 ms
+net: player 7 takes large_loader
+walker_8 stowed at tick 3018, 2 player(s)
+net: player 7 parks what it owned
+walker_8 shown at tick 3145, 2 player(s)
+net: player 7 leaves
+net: Steam connection 3118408241 closed by the peer, end reason 1000: Application closed connection
+net: player 7 left
+toast: Player 7 left
+walker_8 stowed at tick 3342, 1 player(s)
+clock: 2026-12-12 16:00:59 -0700
+tick cost: 3586 ticks, tick_ms 0.81/1.17/7.05, snow_ms 0.00/0.00, props_ms 0.04/0.05, soil_ms 0.18/0.25, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.01/0.01, sync_ms 0.01/0.01, draws_ms 0.12/0.17, controls_ms 0.14/0.38, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.15/0.43, gpu_wait_ms 0.01/0.04, other_ms 0.05/0.06, grains 0, fps 233.2, graphics ultra 100%, 2560x1440 px
+frame cost: 13994 frames, wall_ms 4.11/5.99/140.71, over 20 ms 2, 33 ms 2, 50 ms 2, 100 ms 1, 1 on the swapchain's watchdog
+machine cost: 3587 ticks to 3586, walker 0.05/0.11 ms awake 100%, large_loader 0.03/0.53 ms awake 11%, dozer 0.02/0.63 ms awake 1%, 1 more 0.00 ms
+state sent: 3586 ticks to 3586, 11 machines 5289 B/s a link, walker 2.4/s 646 B/s b3.av.x, large_loader 4.0/s 632 B/s b0.pos, large_loader_bucket 3.9/s 347 B/s b0.pos, dozer 2.1/s 326 B/s b2.lv.y, 7 at the heartbeat 3337 B/s
+audio cost: 13995 frames, wait 0.00/0.00/0.05 ms a frame, 0 over 2 ms, mix 0.27/0.51/0.76 ms per 10 ms of sound over 5999 callbacks, gave way 0.00 ms at most, 12 voices
+gpu cost: 13993 frames, ground_ms 0.00/0.09, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.33/2.21, post_ms 0.11/0.11, ui_ms 0.01/0.01, all_ms 1.59/2.42
+site map: 761 x 761 px, 0.17 m a pixel, relief 0.7 m, contours every 0.25 m, 23 ms, shows road grass contour index
+leave: Leave site on the esc menu's ARE YOU SURE? at tick 5573
+clock: 2026-12-12 16:01:32 -0700
+tick cost: 1987 ticks, tick_ms 0.82/1.16/1.70, snow_ms 0.00/0.00, props_ms 0.04/0.05, soil_ms 0.18/0.24, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.01/0.01, sync_ms 0.01/0.01, draws_ms 0.13/0.17, controls_ms 0.15/0.20, rocks_ms 0.00/0.00, physics_ms 0.07/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.17/0.47, gpu_wait_ms 0.02/0.05, other_ms 0.05/0.06, grains 0, fps 217.3, graphics ultra 100%, 2560x1440 px
+frame cost: 7197 frames, wall_ms 4.46/6.41/32.26, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 1986 ticks to 5573, walker 0.06/0.10 ms awake 100%, dozer 0.01/0.02 ms awake 0%, 2 more 0.01 ms
+state sent: 1987 ticks to 5573, 11 machines 4701 B/s a link, 11 at the heartbeat 4701 B/s
+audio cost: 7197 frames, wait 0.00/0.00/0.04 ms a frame, 0 over 2 ms, mix 0.27/0.51/0.77 ms per 10 ms of sound over 3312 callbacks, gave way 0.00 ms at most, 12 voices
+gpu cost: 7197 frames, ground_ms 0.00/0.09, grains_ms 0.00/0.00, shadow_ms 0.06/0.07, mirrors_ms 0.00/0.00, scene_ms 1.69/2.46, post_ms 0.11/0.13, ui_ms 0.01/0.01, all_ms 1.87/2.68
+overlay: ground stamp c8f82e35fcfc5637, the site's rows less its 0 machine, camera, track, ride, text and paint row(s)
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.54.save collects 0 block(s); 0 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.54.save at tick 5573, 11 machine(s), 0.01 MB of which 0.00 MB is ground
+save: 0 block(s) of ground, 0 redone, in 2 ms: stall 0.5 (objects 0.0, test 0.0, copy 0.0, state 0.4), redo 0.0, encode 0.0, pack 0.0, write 1.0, aside 0.0
+net: left the session, 0.00 s to send what was queued
+steam: left lobby 109775243006632149
+main menu
+1 row(s) from C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml's recipe
+recipe: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml lays 3 feature(s) of a row's kind as [[feature]]; read as recipe rows
+edits: 4 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
+recipe: 7 features, images 0 ms
+map floor: -17.91 m, from under the recipe's lowest bedrock in 2.5 ms
+stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 3 ms
+recipe: prepared 0 roads over 0 blocks in 5 ms
+cells: bare 20 ms, 4 op(s) replayed in 7 ms
+rocks: feature:3 throws 141 rocks over 256 blocks in 1 ms
+ground probe (init): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
+ground probe (init): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
+ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+rest hold: 0 seed cells of 262144 in 6 ms
+ground probe (start): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
+ground probe (start): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
+ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+physics: 15 Jolt workers
+trees: planted 137 over 16 by 16 blocks in 1 ms, 4 us a block
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/hooklift.walk.toml, 312 hulls on 4 bodies in 44.6 ms
+drill: kept off the body by 1323 hull points (`drillClear`)
+avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
+avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
+avatar: the figure's step-up leads with the left foot, its toe rising 0.95 m over 1.03 s; the walk stands the trailing toe 0.34 m ahead as it begins and the lead 0.43 m ahead as it ends, 0.50 m on
+avatar: the figure's vault was made on a 0.79 m ledge over 3.30 s; its face stands 0.74 m ahead as it begins and 0.46 m at its latest start, the hands planted -1.00--1.00 and -1.00--1.00, the walker up the ledge by 0.31, 1.55 m on at the end
+avatar: the figure's push-off Slope_Jog_Over_50, made on 50 degrees, over 1.30 s, its lip 1.26 m ahead and 1.55 m over its origin, its hips ending 0.96 m past it; it begins with the edge 1.03, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
+avatar: the figure's push-off Slope_Jog_Over, made on 60 degrees, over 1.30 s, its lip 0.97 m ahead and 1.75 m over its origin, its hips ending 0.96 m past it; it begins with the edge 1.03, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
+avatar: the tow chain's take is 1.03 s and stow is 1.03 s
+avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the side the cling rungs hold the wall with
+avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
+avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
+avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
+sheet rows: 16 x 16 blocks, 4 ms
+site 'start' loaded in 477 ms: cells 27, tiles 33, trees 1, objects 0, far 0, the rest 416
+found: hooklift at tick 0
+backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the hooklift and 60 ticks run in 588 ms, 1 loading frame(s) drawn, 426 ms the longest without one
+main menu: 9 site row(s) read in 71.7 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 43 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 13 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 6 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 43 ms
+quit: main menu

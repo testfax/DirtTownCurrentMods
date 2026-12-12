@@ -1,0 +1,5 @@
+name = "PAVER 6908 V1.4 (Machine)"
+version = "1.4"
+author = "Samuel Deveault"
+description = "Tracked commercial asphalt paver (PAVER 6908 V1.4) official Format 2 machine package."
+loader = "2.3"

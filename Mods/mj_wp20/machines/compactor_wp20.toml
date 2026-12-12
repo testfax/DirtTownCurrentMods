@@ -1,0 +1,146 @@
+# MJ WP20 - walec okolkowany 20 t (wariant "wp20" klasy compactor). Dane: Hamm H 20i P / H 20i C P (H268).
+# Pelna kopia fabrycznego machines/compactor.toml; zmienione wartosci z komentarzem. Model: rama/kabina fabryczna,
+# beben wlasny (build_walce.py), dlugosc x 1.092, przod podniesiony o 0.142 m nad bebnem.
+[mesh]
+file = "compactor_wp20.mesh"
+inside = ["cab_"]
+lit = ["cab_display"]
+[[lamp]]
+part = "rear"
+at = [0.6838, 2.7750, 0.6377]
+aim = [0.0, -0.30, 1.0]
+[[lamp]]
+part = "rear"
+at = [-0.6838, 2.7750, 0.6377]
+aim = [0.0, -0.30, 1.0]
+[[lamp]]
+kind = "backup"
+part = "rear"
+at = [0.4995, 2.7067, -1.2684]
+aim = [0.0, -0.292, -0.956]
+[[lamp]]
+kind = "backup"
+part = "rear"
+at = [-0.4995, 2.7067, -1.2684]
+aim = [0.0, -0.292, -0.956]
+[body]
+mass_front = 13682              # os przednia z karty (beben + rama)
+mass_rear = 6507               # os tylna z karty 7107 kg minus 2 kola
+front_half = [1.344, 0.30, 0.936]     # v0.2: krotsza (koniec 0.12 m przed bebnem) i wyzej od ziemi (fabr. [1.13, 0.40, 1.18]) - nos nie haczy; v0.7 szerokosc x1.189
+rear_half = [0.8919, 0.4000, 1.6162]
+cab_half = [1.1298, 0.4700, 1.8892]
+cab_offset = [0.0000, 0.6975, 0.4914]
+cab_seat = [0.0000, 1.7800, 1.3322]
+hinge_front_z = -1.7254
+hinge_rear_z = 1.8127
+color = [0.90, 0.42, 0.08]
+trim = [0.40, 0.41, 0.43]
+[paint]
+body = [0.90, 0.42, 0.08]
+roof = [0.40, 0.41, 0.43]
+frame = [0.40, 0.41, 0.43]
+bumper = [0.40, 0.41, 0.43]
+drum = [0.40, 0.41, 0.43]
+rims = [0.40, 0.41, 0.43]
+ladder = [0.4845, 0.4901, 0.4956]
+[wheels]
+rear_axle_z = 0.1966
+radius = 0.79
+width = 0.733
+track = 2.26                   # v0.6: 1,90 m (fabryczny 1,67); v0.7 x1.189 wg masy (wzorzec WP12)
+axle_y = 0.0377
+mass = 300
+suspension_min = 0.0
+suspension_max = 0.12
+suspension_freq = 2.5
+suspension_damping = 0.6
+friction = 1.0
+wear = 4
+tyre_pressure = 250
+shear_gain = 1
+color = [0.081, 0.081, 0.085]
+[drum]
+axle_z = -0.0764                 # os bebna wzgledem srodka ramy przedniej
+axle_y = 0.1397                 # os na wysokosci promienia
+radius = 0.892                  # beben z kolkami 1784 mm, kolki 100 mm, 150 szt. (tylko wyglad - fizyka bebna jak gladki)
+width = 2.54                   # karta 2.14 m; v0.7 x1.189 (szerszy jak WP12 wzgledem masy - stabilnosc)
+berm = 0.1
+[drive]
+rimpull = 136000               # fabryczny 80 kN x masa 20789 / 12225 kg
+rise_s = 0.5
+brake_rise_s = 0.1
+power = 160000                 # karta: 160 kW
+top_speed = 3.333              # 12 km/h (karta)
+ranges = [0.21, 0.31, 0.42, 0.63, 1.0]
+range_start = 4
+engine_brake = 0
+engine_drag = 40000
+engine_drag_speed = 1.0
+shuttle_brake = 0.7
+engine_min_rpm = 800
+engine_max_rpm = 2200
+start_s = 0.55
+flood_center = [0.0000, 0.7450, -0.7071]
+flood_half = [0.4757, 0.3250, 0.6863]
+stall_rpm = 1600
+gear_ratios = [4.0, 2.6, 1.6, 1.0]
+reverse_ratios = [-1.0]
+differential_ratio = 25
+steer_max_deg = 36
+steer_rate = 0.5
+steer_torque = 255000
+roll_max_deg = 12               # v0.6: wahanie przegubu +-12 st. (karta; fabryczny 10)
+[[recovery]]
+side = "front"
+at = [1.3111, 0.2131, 1.0662]
+through = [1.0, 0.0, 0.0]
+model = false
+[[recovery]]
+side = "front"
+at = [-1.3111, 0.2131, 1.0662]
+through = [1.0, 0.0, 0.0]
+model = false
+[[recovery]]
+side = "rear"
+unit = 1
+at = [1.3290, 0.2821, -1.0162]
+through = [1.0, 0.0, 0.0]
+model = false
+[[recovery]]
+side = "rear"
+unit = 1
+at = [-1.3290, 0.2821, -1.0162]
+through = [1.0, 0.0, 0.0]
+model = false
+[[recovery]]
+side = "rear"
+unit = 1
+at = [0.0000, 0.0175, -1.7396]
+through = [1.0, 0.0, 0.0]
+model = false
+[tow]
+hitch = [0.0000, 0.0175, -1.7396]
+ask_reach = 4.0
+keep_reach = 8.0
+[vibration]
+pack_s = 0.035                 # okolkowany: ubija 5.7x szybciej niz fabryczny (0.2); im ciezszy walec, tym mocniej (WP12 / WP20 / WP25: 246 / 331 / 350 kN)
+level_s = 0.20                 # v0.5: rozgniata koleiny i grzbiety; ciezszy walec szybciej (fabryczny 11,6 t: 0.3). W 0.2-0.4 okolkowane mialy 10 (nie wyrownywaly)
+drum_mm = 12                    # v0.6: jak fabryczny (silniejsze drgania wywracaly w koleinach); karta: amplituda 1.93 / 1.14 mm, 331 / 242 kN
+frame_mm = 5
+rear_mm = 1.5
+rise_s = 1.5
+fall_s = 0.5
+key_deg = 8
+press_reach_s = 0.12
+press_hold_s = 0.1
+thumb_reach_deg = 60
+thumb_bend_deg = 70
+[cab]
+fov_deg = 80
+wheel_ratio = 15
+lever_deg = 20
+lever_s = 0.12
+driver_clip = "Drive_Compactor"
+[soil]
+rolling_resistance = 0.03
+compact_depth = 0.6            # v0.7.1: jak fabryczny i wszystkie maszyny gry (0.6). W 0.3-0.7 bylo 1.0/1.4/2.0 i okolkowane ubijaly gorzej od gladkiego - glebsza warstwa prawdopodobnie rozklada ubijanie na wiecej gruntu

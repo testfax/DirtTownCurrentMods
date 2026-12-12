@@ -1,0 +1,462 @@
+name = "PAVER 6908 V1.4"
+
+[model]
+file = "paver_6908_v1.mesh"
+rig = "paver_6908_v1_rig.toml"
+offset = [0.0, -0.90, 0.0]
+color = [0.90, 0.42, 0.08]
+trim = [0.40, 0.41, 0.43]
+
+# =========================================================================
+# BODIES (High dozer-grade clearance: 0.44 m under belly, zero snagging!)
+# =========================================================================
+[[body]]
+name = "frame"
+part = "frame"
+mass = 5800
+center_of_mass = [0.0, -0.35, -0.05]
+inertia_box = [1.05, 0.65, 2.05]
+shape = [
+  # Compact PAVER 6908 V1.4 belly hull (rear ends at z=-1.09, +44 cm clearance -> 77 cm open space ahead of screed!)
+  { box = [0.68, 0.16, 0.95], at = [0.0, -0.30, -0.14] },
+  # Central engine bay (matches 1.56 m lowered PAVER 6908 V1.4 hood!)
+  { box = [0.84, 0.38, 0.52], at = [0.0, 0.24, -0.32] },
+  # Fixed front hopper (never tips/flings dirt! Front idler extends directly underneath to z=+1.30!)
+  { hopper = { floor_y = -0.26, knee_y = -0.10, rail_y = 0.30, front_z = 1.56, chute_z = 0.91, lip_z = 0.26, floor_half_width = 0.84, rail_half_width = 1.06, lip_rise = 0.14, front_lean_deg = 12.0, thickness = 0.06 } }
+]
+
+[[body]]
+name = "screed_arm"
+part = "screed_arm"
+origin = [0.0, -0.48, -0.19]
+mass = 400
+center_of_mass = [0.0, 0.0, -0.65]
+inertia = [450.0, 450.0, 250.0]
+shape = [
+  # ground = false -> ZERO ground/asphalt collision! Smooth parallel tow arms!
+  { box = [0.85, 0.08, 0.55], at = [0.0, 0.0, -0.65], ground = false }
+]
+
+[[body]]
+name = "screed_box"
+part = "screed_box"
+origin = [0.0, -0.62, -1.86]
+mass = 650
+center_of_mass = [0.0, 0.0, 0.0]
+inertia = [220.0, 480.0, 380.0]
+shape = [
+  # ground = false -> NEVER collides with dirt or asphalt!
+  # Bottom edge at y = -0.62 - 0.28 = -0.90 (EXACT visual screed sole bottom for [[grade_hold]]!)
+  { box = [1.20, 0.28, 0.14], at = [0.0, 0.0, 0.0], ground = false }
+]
+
+[[body]]
+name = "screed_ext_l"
+part = "screed_ext_l"
+origin = [0.68, -0.62, -1.90]
+mass = 160
+center_of_mass = [0.0, 0.0, 0.0]
+inertia = [60.0, 90.0, 60.0]
+shape = [
+  # ground = false + strictly behind screed_box
+  { box = [0.48, 0.14, 0.09], at = [0.0, 0.0, -0.21], ground = false }
+]
+
+[[body]]
+name = "screed_ext_r"
+part = "screed_ext_r"
+origin = [-0.68, -0.62, -1.90]
+mass = 160
+center_of_mass = [0.0, 0.0, 0.0]
+inertia = [60.0, 90.0, 60.0]
+shape = [
+  { box = [0.48, 0.14, 0.09], at = [0.0, 0.0, -0.21], ground = false }
+]
+
+
+[[body]]
+name = "pave_sync_body"
+part = "hopper_bed_null"
+origin = [0.0, -0.30, -1.46]
+mass = 6.0
+center_of_mass = [0.0, 0.0, 0.0]
+inertia = [1.0, 1.0, 1.0]
+shape = [
+  { box = [0.02, 0.02, 0.02], at = [0.0, 0.0, 0.0], ground = false }
+]
+
+# =========================================================================
+# JOINTS (True Parallel-Linkage Gimbal + Independent L/R Slider Extensions!)
+# =========================================================================
+[[joint]]
+name = "screed_lift"
+kind = "hinge"
+parent = "frame"
+child = "screed_arm"
+at = [0.0, -0.48, -0.19]
+axis = [1.0, 0.0, 0.0]
+min_deg = -6.0
+max_deg = 32.0
+
+[[joint]]
+name = "screed_pitch"
+kind = "gimbal"
+parent = "screed_arm"
+child = "screed_box"
+at = [0.0, -0.62, -1.86]
+axes = [
+  { name = "roll",  axis = [0.0, 0.0, 1.0], min_deg = -15.0, max_deg = 15.0 },
+  { name = "pitch", axis = [1.0, 0.0, 0.0], min_deg = -35.0, max_deg = 35.0 },
+]
+
+[[joint]]
+name = "ext_l"
+kind = "slider"
+parent = "screed_box"
+child = "screed_ext_l"
+at = [0.68, -0.62, -1.90]
+axis = [1.0, 0.0, 0.0]
+min = 0.0
+max = 1.07
+
+[[joint]]
+name = "ext_r"
+kind = "slider"
+parent = "screed_box"
+child = "screed_ext_r"
+at = [-0.68, -0.62, -1.90]
+axis = [-1.0, 0.0, 0.0]
+min = 0.0
+max = 1.07
+
+
+[[joint]]
+name = "pave_sync"
+kind = "slider"
+parent = "frame"
+child = "pave_sync_body"
+at = [0.0, -0.30, -1.46]
+axis = [0.0, 1.0, 0.0]
+min = 0.0
+max = 0.35
+
+# =========================================================================
+# TRACKS & HYDROSTATIC DRIVE (Extended forward 7-station wheelbase! z=-1.30..+1.30 -> 56 cm clear of screed!)
+# =========================================================================
+[[track_pair]]
+name = "tracks"
+x = 0.88
+axle_y = -0.62
+stations = 7
+spacing = 0.34
+radius = 0.28
+width = 0.48
+keyed = 0.0
+shear_gain = 0.11
+wear = 0
+flat_length = 0.45
+longitudinal_friction = 2.4
+lateral_friction = 1.1
+rolling_resistance = 0.04
+compact_depth = 0.04
+
+[[seat]]
+name = "seat"
+body = "frame"
+part = "driver_seat"
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+# Eye positioned cleanly ahead of the seated operator's eyes (100% unobstructed 1st-person view!)
+eye = [0.56, 1.25, -1.06]
+fov_deg = 82
+
+[[driver]]
+seat = "seat"
+on = "driver_seat"
+clip = "Drive_Dozer"
+hands = [
+  { part = "joy_l", mark = "grip" },
+  { part = "joy_r", mark = "grip" },
+]
+feet = [
+  { part = "foot_l", mark = "pad" },
+  { part = "foot_r", mark = "pad" },
+]
+
+# =========================================================================
+# CONTROLS (Exact Dozer bindings: Keyboard + Gamepad + Dual Joysticks)
+# =========================================================================
+[[control]]
+name = "drive_axis"
+kind = "axis"
+label = "Drive Forward / Reverse"
+ends = ["Reverse", "Forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = "-left y"
+
+[[control]]
+name = "turn"
+kind = "axis"
+label = "Steer Left / Right"
+ends = ["Left", "Right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+kind = "hold"
+label = "Brake"
+key = "Space"
+pad = "d-pad left"
+stick = "left button 2"
+
+[[control]]
+name = "speed_range"
+kind = "select"
+positions = [0.4, 0.7, 1.0]
+start = 1
+
+[[control]]
+name = "lift"
+kind = "axis"
+label = "Screed Raise / Lower"
+ends = ["Lower", "Raise"]
+key = "Down / Up"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "tilt"
+kind = "axis"
+label = "Screed Cross-Slope Tilt"
+ends = ["Tilt Left", "Tilt Right"]
+key = "Left / Right"
+stick = "right x"
+
+[[control]]
+name = "ext_left_ctl"
+kind = "axis"
+label = "Left Screed Extension"
+ends = ["Retract L", "Extend L"]
+key = "Q / E"
+pad = "-RS x"
+stick = "right hat left / right hat right"
+
+[[control]]
+name = "ext_right_ctl"
+kind = "axis"
+label = "Right Screed Extension"
+ends = ["Retract R", "Extend R"]
+key = "X / Z"
+pad = "d-pad down / d-pad up"
+stick = "right hat up / right hat down"
+
+[[control]]
+name = "pave_toggle"
+kind = "toggle"
+label = "Asphalt Paving ON / OFF"
+key = "K"
+pad = "Y"
+stick = "right button 2"
+
+[[control]]
+name = "refill_hopper"
+kind = "press"
+label = "Refill Hopper ($1)"
+key = "L"
+pad = "X"
+stick = "right button 3"
+
+[[control]]
+name = "offset_up"
+kind = "press"
+label = "Asphalt Thickness (+2 cm)"
+key = ["PageUp", "U"]
+
+[[control]]
+name = "offset_down"
+kind = "press"
+label = "Asphalt Thickness (-2 cm)"
+key = ["PageDown", "Delete"]
+
+[[filter]]
+name = "mix"
+throttle = "drive_axis.value"
+steer = "turn.value"
+
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 0.75
+idle_rpm = 850
+rated_rpm = 2200
+power = 140000
+governor = { range = "speed_range.position", range_rpm = [1300, 1800, 2100], load_rpm = 400, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "mix.left"
+right = "mix.right"
+brake = "brake.value"
+range = { share = "speed_range.value" }
+rimpull = 320000
+top_speed = 2.6
+stroke_s = 0.45
+brake_rise_s = 0.10
+pivot_speed = 0.44
+turn_speed = 0.28
+load_sense = 1.0
+
+# =========================================================================
+# HYDRAULIC RAMS
+# =========================================================================
+[[ram]]
+name = "ram_lift"
+joint = "screed_lift"
+pump = "pump"
+ask = "lift.value"
+force = 55000
+lever = 1.4
+inertia = 3200.0
+rate_deg = 20.0
+
+[[ram]]
+name = "ram_pitch"
+joint = "screed_pitch.pitch"
+pump = "pump"
+force = 45000
+lever = 0.8
+inertia = 600.0
+rate_deg = 45.0
+
+[[ram]]
+name = "ram_roll"
+joint = "screed_pitch.roll"
+pump = "pump"
+force = 45000
+lever = 1.0
+inertia = 600.0
+rate_deg = 30.0
+
+[[ram]]
+name = "ram_ext_l"
+joint = "ext_l"
+pump = "pump"
+ask = "ext_left_ctl.value"
+relief = 28000
+inertia = 180.0
+rate = 0.55
+
+[[ram]]
+name = "ram_ext_r"
+joint = "ext_r"
+pump = "pump"
+ask = "ext_right_ctl.value"
+relief = 28000
+inertia = 180.0
+rate = 0.55
+
+
+[[ram]]
+name = "ram_pave_sync"
+joint = "pave_sync"
+pump = "pump"
+relief = 5000
+inertia = 10.0
+rate = 2.0
+
+[[container]]
+name = "hopper"
+body = "frame"
+crown = 0.20
+load_rise = 0.45
+metal = true
+
+[[grade_hold]]
+name = "hold"
+engine = "engine"
+body = "frame"
+edge = { body = "screed_box", across = [1.0, 0.0, 0.0], width = 2.44 }
+step = 0.02
+offset_max = 1.50
+
+[tune]
+pave_thickness = { value = 0.10, min = 0.04, max = 0.30 }
+refill_cost    = { value = 1.0,  min = 0.0,  max = 5000.0 }
+hopper_cap_m3  = { value = 40.0, min = 5.0,  max = 100.0 }
+pave_step_m    = { value = 0.22, min = 0.18, max = 0.50 }
+
+[scripts]
+step = "step.luau"
+render = "render.luau"
+cab = "cab.luau"
+
+# =========================================================================
+# AUDIO (Authentic Diesel Engine + Hydraulic Pump + Poly Track Rumble!)
+# =========================================================================
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.28
+load_lift = 0.45
+cylinders = 6
+strokes = 4
+ignition = "compression"
+pipe_m = 1.4
+muffler_m = 0.7
+stack_m = 1.1
+knock = 1.0
+block_modes_hz = [520, 910, 1480, 2250, 3400]
+valves = 1.0
+turbo = 1.0
+spool_s = 1.0
+fan = 1.0
+wander = 0.012
+samples = [
+  { file = "engine_dozer_1.wav", rpm = 850 },
+  { file = "engine_dozer_2.wav", rpm = 966, at_rpm = 1300 },
+  { file = "engine_dozer_3.wav", rpm = 982, at_rpm = 1800 },
+  { file = "engine_dozer_4.wav", rpm = 1238 }
+]
+sample_gain = 1.35
+sample_load_db = 3.0
+
+[[pump_voice]]
+pump = "pump"
+whine = true
+relief = { file = "relief_valve_hiss.wav", gain = 0.28 }
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = [
+  "track_hit_1.wav", "track_hit_2.wav", "track_hit_3.wav",
+  "track_hit_4.wav", "track_hit_5.wav", "track_hit_6.wav"
+]
+beds = [
+  { file = "track_bed_1.wav", speed = 0.5 },
+  { file = "track_bed_2.wav", speed = 1.0 },
+  { file = "track_bed_3.wav", speed = 1.6 },
+  { file = "track_bed_4.wav", speed = 2.4 }
+]
+hit_gain = 0.55
+bed_gain = 1.60
+bed_stretch = 1.25
+full_speed = 1.5
+pick_spread = 0.35
+pitch_spread = 0.075
+level_spread_db = 2.0
+asphalt_hz = 20000
+dirt_hz = 5000
+grass_hz = 4500
+gravel_hz = 8000
+mud_hz = 2500
+snow_hz = 3000
+asphalt_gain = 1.6
+gravel_gain = 1.3

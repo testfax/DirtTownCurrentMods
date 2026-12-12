@@ -1,0 +1,408 @@
+# Autopilot: draw a route network in the world (or record it by driving), name targets, and machines drive there on
+# their own, or back and forth between two targets. Installed as mods\autopilot\ with autopilot.dll next to this file.
+# The network is kept in mods\autopilot\routes\<network>.txt, what it learned about each machine in machines.txt.
+name = "AutoDump"
+version = "0.5.1"
+author = "Fabi"
+description = "Draw routes in the world with the mouse (F7), put stations on them (load, tip, spread, wait), and machines drive there or run a plan round and round by themselves (Home). Single player."
+loader = "2.0"
+enabled = true
+needs = ["autopilot.dll"]
+events = ["frame"]
+# every game build: on one it was not made for, AutoDump checks the game's code itself and says so in modloader.log
+game = ["any"]
+
+[[setting]]
+name = "route editor"
+default = "F7"
+help = "Opens and closes the route editor: the routes show in the world and the mouse draws them."
+
+[[setting]]
+name = "autopilot menu"
+default = "Home"
+help = "In a machine: pick a station to drive to, or a plan of stations to run round and round, or stop it."
+
+[[setting]]
+name = "send by horn"
+default = "H"
+help = "Honk (the game's horn key) and the machine waiting at a Load (or Wait) station nearest to you (within 80 m) goes on: honk in the excavator when the truck is full. In a machine the game's own horn does it too, whatever key it is on."
+
+[[setting]]
+name = "send on"
+default = "PageDown"
+help = "The old key for the same: the waiting machine nearest to you goes on, however far."
+
+[[setting]]
+name = "stop all"
+default = "End"
+help = "Every machine on autopilot stops."
+
+[[setting]]
+name = "record route"
+default = "Ctrl+F7"
+help = "In a machine: drive, and a two-way route is laid behind you. The same key stops it."
+
+[[setting]]
+name = "record one-way route"
+default = "Alt+F7"
+help = "Like record route, but machines may only drive it the way you drove it."
+
+[[setting]]
+name = "delete point"
+default = "Delete"
+help = "In the route editor: deletes the point under the mouse (or the selected one)."
+
+[[setting]]
+name = "keep driving when you leave"
+default = true
+help = "True: a machine keeps driving when you get out or switch to another one. false: it stops."
+
+[[setting]]
+name = "max speed"
+default = 25
+help = "Top speed on autopilot in km/h."
+
+[[setting]]
+name = "reverse speed limit"
+default = 0
+help = "Top speed on reverse links in km/h. 0: no limit of its own, it backs up as fast as max speed, bends, speed zones and the stop at the end allow."
+
+[[setting]]
+name = "curve speed"
+default = 1.0
+help = "How fast it takes bends: 1 normal, 0.5 careful, 1.5 brave."
+
+[[setting]]
+name = "invert steering"
+default = false
+help = "Only if a machine steers away from the route: true turns the steering round for every machine."
+
+[[setting]]
+name = "obstacle check"
+default = true
+help = "True: machines on autopilot stop for other machines and people on their way, and drive on once it is clear."
+
+[[setting]]
+name = "keep distance"
+default = 8
+help = "The gap (m, bumper to bumper) a machine keeps to the machine or person ahead of it: it stops this far short of one that stands and follows a moving one a little further back the faster it goes. 1 to 30."
+
+[[setting]]
+name = "single lane control"
+default = true
+help = "True: on links set to Single lane (route editor) the trucks take turns, one way at a time. A truck asks for the stretch up to the next passing place or junction before it drives on, trucks the same way may follow, one coming the other way waits before the start until it is free. False: single-lane links are plain two-way links."
+
+[[setting]]
+name = "single lane hold distance"
+default = 12
+help = "How far (m) before the start of a single-lane stretch a truck stops and waits when it is not free (so the junction stays clear). At a passing place's end it waits where that passing place was made for instead (worked out from its own tracks so the waiting hauler stands clear of the other way; this setting does not change it)."
+
+[[setting]]
+name = "single lane clear distance"
+default = 15
+help = "A truck counts as off a single-lane stretch once its front is this far (m) past it (an articulated hauler's rear frame out of it too). Longer trucks: more."
+
+[[setting]]
+name = "single lane follow time"
+default = 30
+help = "Trucks going the same way may follow each other onto a single lane, but once a truck coming the other way has waited this long (s), no more follow: it is its turn next. 0: strictly one after the other, first come first served."
+
+[[setting]]
+name = "single lane max wait"
+default = 300
+help = "A truck that has waited this long (s) for a single lane says so (a message and modloader.log). Two trucks that wait for each other say so after 12 s. So nothing stands still unnoticed."
+
+[[setting]]
+name = "passing place offset"
+default = 7
+help = "Route editor, Passing place: how far (m, 6 to 15) the side track runs beside the road's middle. Its bends in and out are 3 times as long (at least 19 m). Round a bend the road needs a radius of 2.5 times this with the side track on the inside of the bend, 1.5 times on the outside."
+
+[[setting]]
+name = "passing place length"
+default = 30
+help = "Route editor, Passing place: how long (m) the side track's straight part is at most (one hauler fits in 20 m, two in 35 m). Where the road has less room between junctions, or bends too much, it gets shorter, down to 15 m. With the bends in and out it is this plus 6 times the offset long. It follows the road round bends (up to 120 degrees along it)."
+
+[[setting]]
+name = "show single lane holds"
+default = true
+help = "Shows which truck is on which single-lane stretch (a green band with arrows the way it goes, red: one truck alone at a station on it) and where a truck waits (a red dot), in the editor and with the driving info."
+
+[[setting]]
+name = "tip roll on"
+default = 5
+help = "Tipping: with the bed up it rolls this far (m) forward off its heap and brakes hard, rolls a little back (never back into the heap) and brakes, then forward again a bit further each time, so the rest slides out and it works its way off a growing heap. It lowers the bed on the last roll forward (below 1.5: it stands, no rolling)."
+
+[[setting]]
+name = "tip shakes"
+default = 4
+help = "Tipping: at most this many times back and forth with the bed up. Still not empty after that: it lowers the bed on the last roll forward anyway and goes on."
+
+[[setting]]
+name = "tip leftover kg"
+default = 10
+help = "Tipping: it keeps rocking until less than this much (kg) is left, then lowers the bed on its next roll forward. After the last of the tip shakes it goes on anyway (usually 0.1 t or less is left then)."
+
+[[setting]]
+name = "honk on arrival"
+default = true
+help = "A truck honks once when it comes to a Load station (instead of a message)."
+
+[[setting]]
+name = "loader honks to send"
+default = true
+help = "A wheel loader on Digging honks once when the truck is loaded and it sends it on."
+
+[[setting]]
+name = "point spacing"
+default = 4
+help = "Metres between route points when recording and along curves."
+
+[[setting]]
+name = "start distance"
+default = 40
+help = "How far (m) a machine may be from the route when you start it."
+
+[[setting]]
+name = "off course distance"
+default = 20
+help = "When a machine is this far (m) off its route, its autopilot stops."
+
+[[setting]]
+name = "draw distance"
+default = 300
+help = "How far (m) the editor draws routes."
+
+[[setting]]
+name = "always show routes"
+default = false
+help = "True: the routes show in the world also when the editor is closed."
+
+[[setting]]
+name = "filter station lists"
+default = true
+help = "True: the Load at list shows only Load stations and the Unload at list only Tip and Spread stations. False: both lists show every station (the matching ones first), so you can for example load at a Wait station. The wheel loader's Dig and Trucks wait at lists stay filtered. Also on the Settings tab of the window."
+
+[[setting]]
+name = "show driving info"
+default = true
+help = "Shows speed, gas, brake and steering over each machine on autopilot (helps when something drives oddly)."
+
+[[setting]]
+name = "show loader ways"
+default = true
+help = "Show the wheel loader's planned way (the lines it follows to the truck and back). Also on the Settings tab of the window."
+
+[[setting]]
+name = "network"
+default = "default"
+help = "The name of the route network. Use one name per site, e.g. network = quarry, so each site keeps its own routes."
+
+[[setting]]
+name = "loader probe"
+default = false
+help = "When you sit in a wheel loader, show and log what the mod reads (bucket angles, fill, edge, the nearest truck's bed)."
+
+[[setting]]
+name = "loader bucket kg"
+default = 5000
+help = "The bucket's full load (kg). At a quarter of it the loader starts rolling the bucket in slowly while it pushes on; at 85 % it stops pushing and fills (boom up, bucket rolled right in, short shoves)."
+
+[[setting]]
+name = "loader push speed"
+default = 4
+help = "How fast the loader pushes into the pile (km/h)."
+
+[[setting]]
+name = "loader push length"
+default = 10
+help = "The loader pushes at most this far into the pile (m)."
+
+[[setting]]
+name = "loader back out"
+default = 6
+help = "After filling, the loader backs out along the dig line until it stands this far (m) behind the Dig station."
+
+[[setting]]
+name = "loader grade sticks"
+default = true
+help = "Dig along your grade sticks near the Dig station with the game's own grade hold (J): the bucket edge follows the sticks' line. Off: along the ground."
+
+[[setting]]
+name = "dozer keeps grade hold"
+default = true
+help = "A dozer on a route keeps your grade hold (J) on the grade sticks: when the game lets it go because the blade left the sticks (a route turning round past their end), it goes on again once the blade is back over them. Turned off with J or a blade lever, it stays off."
+
+[[setting]]
+name = "dozer grade in its own range"
+default = true
+help = "While a dozer on a route has the grade hold (J) on, it drives in the speed range you drive it in by hand, not the top one, so the blade and its tilt keep up with the grade."
+
+[[setting]]
+name = "loader stick reach"
+default = 15
+help = "Grade sticks count for a Dig station when one stands within this many metres of it."
+
+[[setting]]
+name = "loader roll curl"
+default = 0.08
+help = "Once material comes in, how slowly (0.03..1) the bucket rolls in while it keeps driving into the pile."
+
+[[setting]]
+name = "loader fill creep"
+default = 1
+help = "While the boom rises and the bucket rolls right in at the end, it drives on at most this far (m)."
+
+[[setting]]
+name = "loader fill roll"
+default = 0.25
+help = "At the end of a push, how fast (0.05..1) the bucket rolls in while it keeps pushing and the boom rises, so it comes out full."
+
+[[setting]]
+name = "loader fill lift"
+default = 0.3
+help = "At the end of a push, how fast (0.05..1) the boom rises while the bucket rolls in."
+
+[[setting]]
+name = "loader back lift"
+default = 12
+help = "After filling (the grade hold lets go when it curls up), the boom rises this many degrees over the angle it dug at and it backs out like that, clear of the cut."
+
+[[setting]]
+name = "loader grade max"
+default = 2
+help = "Grade sticks whose line lies more than this (m) over or under the ground at the bucket are not used there (sticks meant for another cut); it digs along the ground."
+
+[[setting]]
+name = "loader carry lift"
+default = 8
+help = "With a full bucket, after the first metre backing out, the boom goes down to this many degrees over its lowest (low and steady, the bucket rolled in, clear of the ground)."
+
+[[setting]]
+name = "loader travel speed"
+default = 8
+help = "How fast (km/h) the loader drives between the pile and the truck."
+
+[[setting]]
+name = "loader truck straight"
+default = 2
+help = "The loader comes to the truck on a curve and drives the last this many metres (m) straight at the bed, then up to where it dumps (its front about 2.4 m off the bed's side)."
+
+[[setting]]
+name = "loader dump clearance"
+default = 0.5
+help = "The bucket edge stays this high (m) over the truck's rim as it comes over the bed."
+
+[[setting]]
+name = "loader wheel lift relief deg"
+default = 0
+help = "When its nose comes up this many degrees against the ground while digging (the front wheels off the ground), the grade hold gives a little and the bucket rides higher until it sits on its wheels again. 0 = off: the hold keeps your stick height (try 2)."
+
+[[setting]]
+name = "loader dump first tipped past middle"
+default = 0.2
+help = "The first bucket: where the edge should be once the bucket is tipped right out, this far (m) past the bed's middle line (it swings back about 0.65 m as it tips, it learns how far). It goes in at most as close as its front wheels may (with the hauler that is about 0.3 m short of the middle once tipped): past the middle is then not reached."
+
+[[setting]]
+name = "loader dump last tipped before middle"
+default = 0.5
+help = "The last bucket: the tipped-out edge this far (m) short of the middle line (at most the bed's half width less 0.45, its lip's corner inside the near rim)."
+
+[[setting]]
+name = "loader dump speed"
+default = 0.6
+help = "How fast (0.1..1) the bucket tips out over the truck."
+
+[[setting]]
+name = "loader trace"
+default = false
+help = "While you drive a wheel loader yourself, write how you drive (both frames, inputs, boom, bucket, the truck's bed) to loader_trace.csv, 5 times a second."
+
+[[setting]]
+name = "loader turn forward"
+default = 0.16
+help = "How tight the wheel loader turns at full lock going forward (1/m; measured 0.16, a 6.3 m circle). Its manoeuvres are planned with this."
+
+[[setting]]
+name = "loader turn back"
+default = 0.21
+help = "The same backing up (1/m; measured 0.21, a 4.8 m circle)."
+
+[[setting]]
+name = "loader learn ways"
+default = true
+help = "The loader keeps the ways that worked (to the truck, back to the pile) in learned_ways.txt and drives the fastest again; every 4th time it tries a new way and keeps it if it is faster."
+
+# ---- store rows: buy a machine again. Each row is one more stock machine under its own name (the game keeps one per
+# row). Buy it in the store, then bring it out on the forward station's board. Public 0.1.0 (9b728dc85f75) only:
+# on game 0.2.0 the loader leaves store rows out (the game has its own mods). Row names: at most 13 characters, never <class>_<digits>.
+
+# ---- articulated haulers: 3 more (the 2nd, 3rd and 4th) ----
+[[catalog]]
+name = "hauler_b"
+display = "Articulated hauler (2nd)"
+class = "hauler"
+type = "machine"
+price = 150000
+tagline = "Another articulated hauler for your fleet."
+
+[[catalog]]
+name = "hauler_c"
+display = "Articulated hauler (3rd)"
+class = "hauler"
+type = "machine"
+price = 150000
+tagline = "Another articulated hauler for your fleet."
+
+[[catalog]]
+name = "hauler_d"
+display = "Articulated hauler (4th)"
+class = "hauler"
+type = "machine"
+price = 150000
+tagline = "Another articulated hauler for your fleet."
+
+# ---- hook-lift trucks: 2 more, each with its dump body on the hook (like the stock one) ----
+[[catalog]]
+name = "hooklift_b"
+display = "Hooklift truck (2nd)"
+class = "hooklift"
+type = "machine"
+carried = "tipper"              # comes with a stock tipper body (counts as one of the site's 16 buckets/beds/hoppers)
+price = 120000
+tagline = "Another hook truck, with a dump body."
+
+[[catalog]]
+name = "hooklift_c"
+display = "Hooklift truck (3rd)"
+class = "hooklift"
+type = "machine"
+carried = "tipper"
+price = 120000
+tagline = "Another hook truck, with a dump body."
+
+# ---- wheel loader: 1 more (the store's wheel loader is class large_loader; AutoDump's loader logic is for it) ----
+[[catalog]]
+name = "loader_b"
+display = "Wheel loader (2nd)"
+class = "large_loader"
+type = "machine"
+price = 130000
+tagline = "Another wheel loader."
+
+# ---- excavator: 1 more ----
+[[catalog]]
+name = "excavator_b"
+display = "Excavator (2nd)"
+class = "excavator"
+type = "machine"
+price = 140000
+tagline = "Another excavator."
+
+# ---- crawler dozer: 1 more ----
+[[catalog]]
+name = "dozer_b"
+display = "Crawler dozer (2nd)"
+class = "dozer"
+type = "machine"
+price = 140000
+tagline = "Another crawler dozer."

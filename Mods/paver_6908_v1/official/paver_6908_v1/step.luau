@@ -1,0 +1,364 @@
+-- PAVER 6908 V1.4 - High-Performance Asphalt Paving Script (step.luau)
+-- Powered by paver_6908_bridge.dll (auto-scanning C++ bridge: paver.*)
+-- Features:
+--   1. Crisp, wide hot-asphalt mat (2.44 m -> 4.58 m following independent L/R extensions)
+--   2. Exact 40% pre-compaction on every cell (finished to 100% solid road by Compactor roller)
+--   3. 2-axis world-horizon self-leveling screed + Grade Hold servo + manual cross-slope tilt
+--   4. $1 instant hopper refill ([L] / Pad X / Right Stick Btn 3) + dump-truck grain refill
+--   5. Multiplayer Guest Paving Relay via synced `pave_sync` joint (host lays asphalt for guests!)
+
+local hopper_m3 = 0.0
+local thickness = 0.10
+local asphalt_mat_id = 3
+local last_pave_x = nil
+local last_pave_z = nil
+local last_lx = nil
+local last_lz = nil
+local last_rx = nil
+local last_rz = nil
+local last_target_y = nil
+local last_slope_f = 0.0
+local target_roll_deg = 0.0
+local was_grade_active = false
+local tick_counter = 0
+local was_occupied = false
+local was_pave_on = false
+local pave_count = 0
+
+local function notify(msg)
+    if #msg > 62 then msg = string.sub(msg, 1, 62) end
+    if machine.toast then machine.toast(msg) end
+end
+
+local function get_money()
+    if paver and paver.money then
+        local v = paver.money()
+        if v ~= nil then return v end
+    end
+    if world and world.money then return world.money() end
+    return nil
+end
+
+local function add_money(delta)
+    if paver and paver.add_money then
+        local v = paver.add_money(delta)
+        if v ~= nil then return v end
+    end
+    if world and world.add_money then return world.add_money(delta) end
+    return nil
+end
+
+function start()
+    thickness = (tune and tune.pave_thickness) or 0.10
+    hopper_m3 = 0.0
+    if loader and loader.log then
+        local rdy = (paver and paver.ready and paver.ready()) and true or false
+        loader.log("PAVER 6908 V1.4 started | paver.ready=", tostring(rdy), "thickness=", thickness)
+    end
+end
+
+function step(dt)
+    tick_counter = tick_counter + 1
+
+    local cap_m3 = (tune and tune.hopper_cap_m3) or 40.0
+    local refill_cost = (tune and tune.refill_cost) or 1.0
+    local step_m = (tune and tune.pave_step_m) or 0.22
+
+    local sess = loader and loader.session and loader.session()
+    local is_guest = (sess and sess.online and not sess.host) and true or false
+
+    local frame_body = machine.body("frame")
+    local occupied = machine.occupied()
+    if occupied and not was_occupied then
+        notify("PAVER 6908 V1.4: [K] Pave [L] Refill $1 [Q/E] ExtL [X/Z] ExtR")
+    end
+    was_occupied = occupied
+
+    -- 1. Thickness offset (PageUp/U, PageDown/Delete)
+    if machine.pressed("offset_up") then
+        thickness = math.min(0.30, thickness + 0.02)
+        notify(string.format("Asphalt thickness: %d cm", math.floor(thickness * 100 + 0.5)))
+    end
+    if machine.pressed("offset_down") then
+        thickness = math.max(0.04, thickness - 0.02)
+        notify(string.format("Asphalt thickness: %d cm", math.floor(thickness * 100 + 0.5)))
+    end
+
+    -- 2. Hopper refill ($1) on [L] / Pad X / Right Stick Btn 3
+    if machine.pressed("refill_hopper") then
+        if hopper_m3 < cap_m3 - 0.05 then
+            if is_guest then
+                -- Multiplayer guest: host owns wallet, so fill guest's hopper cleanly for host-synced paving
+                hopper_m3 = cap_m3
+                notify(string.format("Hopper refilled (%.1f m3)", cap_m3))
+            else
+                local bal = get_money()
+                if bal ~= nil then
+                    if bal >= refill_cost then
+                        local nb = add_money(-refill_cost)
+                        hopper_m3 = cap_m3
+                        notify(string.format("Hopper refilled (%.1f m3) - $%.0f", cap_m3, refill_cost))
+                        if loader and loader.log then
+                            loader.log(string.format("PAVER 6908 V1.4 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
+                        end
+                    else
+                        notify("Insufficient funds to refill hopper!")
+                    end
+                else
+                    hopper_m3 = cap_m3
+                    notify(string.format("Hopper refilled (%.1f m3)", cap_m3))
+                end
+            end
+        else
+            notify("Hopper is already full!")
+        end
+    end
+
+    -- 3. Physical dump-truck grain refill into front hopper
+    if tick_counter % 15 == 0 and frame_body and hopper_m3 < cap_m3 then
+        local contacts = frame_body:contacts()
+        if contacts then
+            for _, c in ipairs(contacts) do
+                if c.kind == "grain" then
+                    hopper_m3 = math.min(cap_m3, hopper_m3 + 0.20)
+                    break
+                end
+            end
+        end
+    end
+
+    -- 4. Active World-Horizon Self-Leveling Screed (`screed_pitch.pitch` + `screed_pitch.roll`) + Grade Hold Servo (`screed_lift`)
+    local screed_deg = machine.joint("screed_lift") or 0.0
+    local ext_l_m = math.max(0.0, machine.joint("ext_l") or 0.0)
+    local ext_r_m = math.max(0.0, machine.joint("ext_r") or 0.0)
+    local total_width = 2.44 + ext_l_m + ext_r_m
+
+    local box_body = machine.body("screed_box")
+    local pitch_deg = 0.0
+    local roll_deg = 0.0
+
+    -- Closed-loop 60 Hz Pitch Leveling: keep screed_box & both extensions 0.0 deg horizontal front-to-back!
+    local ram_pitch = machine.ram("ram_pitch")
+    if ram_pitch and box_body then
+        local bf = box_body:forward()
+        if bf then
+            local bfy = math.max(-0.99, math.min(0.99, bf.y))
+            pitch_deg = math.deg(math.asin(bfy))
+            local pask = 0.0
+            if math.abs(pitch_deg) > 0.15 then
+                pask = math.max(-1.0, math.min(1.0, pitch_deg / 8.0))
+            end
+            ram_pitch:ask(pask)
+        end
+    end
+
+    -- Closed-loop 60 Hz Roll / Cross-Slope Leveling (+/-15 deg)
+    local tilt_in = machine.lever("tilt") or 0.0
+    if math.abs(tilt_in) > 0.10 then
+        target_roll_deg = math.max(-12.0, math.min(12.0, target_roll_deg + tilt_in * 10.0 * dt))
+    end
+    local ram_roll = machine.ram("ram_roll")
+    if ram_roll and box_body then
+        local br = box_body:right()
+        if br then
+            local bry = math.max(-0.99, math.min(0.99, br.y))
+            roll_deg = math.deg(math.asin(bry))
+            local rerr = roll_deg - target_roll_deg
+            local rask = 0.0
+            if math.abs(rerr) > 0.15 then
+                rask = math.max(-1.0, math.min(1.0, rerr / 8.0))
+            end
+            ram_roll:ask(rask)
+        end
+    end
+
+    local lift_in = machine.lever("lift") or 0.0
+    local ram_lift = machine.ram("ram_lift")
+    local grade = machine.grade("hold")
+    local grade_active = grade and grade:engaged()
+    local grade_err = 0.0
+
+    if grade_active and not was_grade_active then
+        target_roll_deg = 0.0
+    end
+    was_grade_active = grade_active and true or false
+
+    if math.abs(lift_in) > 0.08 then
+        if grade_active then
+            grade:let_go()
+            grade_active = false
+        end
+    elseif grade_active and ram_lift then
+        grade_err = (grade:error() or 0.0) + 0.28 + thickness
+        local ask_val = 0.0
+        if math.abs(grade_err) > 0.004 then
+            ask_val = math.max(-1.0, math.min(1.0, grade_err * 3.0))
+            if (ask_val < 0 and screed_deg <= -5.5) or (ask_val > 0 and screed_deg >= 31.5) then
+                ask_val = 0.0
+            end
+        end
+        ram_lift:ask(ask_val)
+    end
+
+    -- 5. Smooth Rectangular Asphalt Ribbon Deposition (Host/Single-Player Direct + Guest Host-Synced Relay)
+    local pave_on = (machine.lever("pave_toggle") or 0) > 0.5
+    if pave_on ~= was_pave_on then
+        was_pave_on = pave_on
+        if pave_on then
+            if is_guest then
+                if hopper_m3 <= 0.01 then
+                    notify("Paving ON - Press [L] to refill hopper")
+                else
+                    notify(string.format("Asphalt Paving ON (%.2f m | %d cm)", total_width, math.floor(thickness * 100 + 0.5)))
+                end
+            else
+                local bridge_ok = paver and paver.ready and paver.ready()
+                if not bridge_ok then
+                    notify("Paving unavailable (paver bridge DLL not loaded)")
+                elseif hopper_m3 <= 0.01 then
+                    notify("Paving ON - Press [L] to refill hopper ($1)")
+                else
+                    notify(string.format("Asphalt Paving ON (%.2f m | %d cm)", total_width, math.floor(thickness * 100 + 0.5)))
+                end
+            end
+        else
+            notify("Asphalt Paving: OFF")
+        end
+    end
+
+    local screed_lowered = (screed_deg <= 16.0)
+
+    -- Multiplayer Guest -> Host sync joint (`pave_sync`):
+    -- Strictly 0.0 for single-player & host drivers; encodes `thickness` (0.04..0.30 m) ONLY while a guest is paving!
+    local ram_sync = machine.ram("ram_pave_sync")
+    if ram_sync then
+        local cur_sync = machine.joint("pave_sync") or 0.0
+        local want_sync = (is_guest and occupied and pave_on and hopper_m3 > 0.01 and screed_lowered) and thickness or 0.0
+        local serr = want_sync - cur_sync
+        if math.abs(serr) > 0.003 then
+            ram_sync:ask(math.max(-1.0, math.min(1.0, serr * 15.0)))
+        else
+            ram_sync:ask(0.0)
+        end
+    end
+
+    local can_pave_local = (not is_guest) and paver and paver.pave_strip and paver.ready()
+    local can_pave_guest = is_guest and occupied
+
+    if pave_on and (can_pave_local or can_pave_guest) and frame_body and hopper_m3 > 0.01 and screed_lowered then
+        local fp  = frame_body:position()
+        local fwd = frame_body:forward()
+        local rgt = frame_body:right()
+        local up  = frame_body:up()
+        if fp and fwd and rgt and up then
+            local rad = math.rad(screed_deg)
+            local cs = math.cos(rad)
+            local sn = math.sin(rad)
+            local loc_z = -0.19 - 1.67 * cs - 0.14 * sn
+            local loc_y_org = -0.48 + 1.67 * sn - 0.14 * cs
+
+            local cx = fp.x + fwd.x * loc_z + up.x * loc_y_org
+            local cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
+            local cz = fp.z + fwd.z * loc_z + up.z * loc_y_org
+
+            local fx, fz = fwd.x, fwd.z
+            local flen = math.sqrt(fx * fx + fz * fz)
+            local lx, lz = -rgt.x, -rgt.z
+            local llen = math.sqrt(lx * lx + lz * lz)
+
+            if flen > 0.2 and llen > 0.2 then
+                fx, fz = fx / flen, fz / flen
+                lx, lz = lx / llen, lz / llen
+
+                local left_reach  = 1.22 + ext_l_m
+                local right_reach = 1.22 + ext_r_m
+                local rx_end = cx - lx * right_reach
+                local rz_end = cz - lz * right_reach
+                local lx_end = cx + lx * left_reach
+                local lz_end = cz + lz * left_reach
+
+                local dist_moved = step_m
+                local moved = true
+                if last_pave_x and last_pave_z then
+                    local dx = cx - last_pave_x
+                    local dz = cz - last_pave_z
+                    local dc = math.sqrt(dx * dx + dz * dz)
+                    local dl = last_lx and math.sqrt((lx_end - last_lx)^2 + (lz_end - last_lz)^2) or dc
+                    local dr = last_rx and math.sqrt((rx_end - last_rx)^2 + (rz_end - last_rz)^2) or dc
+                    dist_moved = math.max(dc, dl, dr)
+                    moved = (dist_moved >= step_m)
+                end
+
+                if moved then
+                    local target_y = (grade_active and (cy + grade_err) or cy) - 0.01
+                    local slope_f = math.max(-0.35, math.min(0.35, fwd.y))
+                    if last_pave_x and last_pave_z and last_target_y then
+                        local ds_fwd = (cx - last_pave_x) * fx + (cz - last_pave_z) * fz
+                        if math.abs(ds_fwd) >= 0.10 then
+                            local raw_slope = (target_y - last_target_y) / ds_fwd
+                            raw_slope = math.max(-0.35, math.min(0.35, raw_slope))
+                            last_slope_f = last_slope_f * 0.35 + raw_slope * 0.65
+                            slope_f = last_slope_f
+                        else
+                            slope_f = last_slope_f
+                        end
+                    else
+                        last_slope_f = slope_f
+                    end
+
+                    last_pave_x = cx
+                    last_pave_z = cz
+                    last_lx, last_lz = lx_end, lz_end
+                    last_rx, last_rz = rx_end, rz_end
+                    last_target_y = target_y
+
+                    local vol_used = 0.0
+                    if can_pave_local then
+                        local br = box_body and box_body:right() or nil
+                        local slope_r = br and math.max(-0.35, math.min(0.35, br.y)) or 0.0
+                        local target_y_r = target_y + slope_r * right_reach
+                        local target_y_l = target_y - slope_r * left_reach
+
+                        vol_used = paver.pave_strip(
+                            rx_end, rz_end,
+                            lx_end, lz_end,
+                            fx, fz,
+                            math.min(1.05, math.max(step_m, dist_moved)),
+                            target_y_r,
+                            thickness,
+                            1,
+                            asphalt_mat_id,
+                            target_y_l,
+                            slope_f
+                        ) or 0.0
+                    else
+                        -- Guest: host's render.luau executes pave_strip; drain guest's hopper smoothly
+                        vol_used = math.min(1.05, dist_moved) * total_width * thickness
+                    end
+
+                    if vol_used > 0.0 then
+                        hopper_m3 = math.max(0.0, hopper_m3 - vol_used)
+                        pave_count = pave_count + 1
+                        if hopper_m3 <= 0.01 then
+                            notify(is_guest and "Hopper empty! Press [L] to refill" or "Hopper empty! Press [L] to refill ($1)")
+                        end
+                    end
+                end
+            end
+        end
+    else
+        last_pave_x = nil
+        last_pave_z = nil
+        last_lx, last_lz = nil, nil
+        last_rx, last_rz = nil, nil
+        last_target_y = nil
+    end
+
+    -- 6. Periodic telemetry log (every 2 s while driving)
+    if loader and loader.log and occupied and tick_counter % 120 == 0 and frame_body then
+        local fp = frame_body:position()
+        local spd = machine.forward_speed and machine.forward_speed() or 0
+        loader.log(string.format("PAVER 6908 V1.4: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s",
+            fp.x, fp.y, fp.z, spd, screed_deg, pitch_deg, roll_deg, ext_l_m, ext_r_m, tostring(grade_active), grade_err, hopper_m3, tostring(pave_on), pave_count, tostring(is_guest)))
+    end
+end
