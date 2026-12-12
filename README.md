@@ -6,7 +6,7 @@
 
 2. Navigate to your install directory, default is:
 
-## C:\Program Files (x86)\Steam\steamapps\common\Dirt Town
+### C:\Program Files (x86)\Steam\steamapps\common\Dirt Town
 
 3. Extract the 
 ## version.dll
