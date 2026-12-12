@@ -7,7 +7,7 @@
 `C:\Program Files (x86)\Steam\steamapps\common\Dirt Town`
 
 # Extract the 
-### version.dll
-### Mods Folder
+- version.dll
+- Mods Folder
 
 ### Into the same folder that the dirttown.exe is in and you're done.
