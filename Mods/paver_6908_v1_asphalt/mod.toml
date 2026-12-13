@@ -1,7 +1,7 @@
-name = "PAVER 6908 V1.4 - Hot Asphalt Paver"
-version = "1.4"
+name = "PAVER 6908 V1.7 - Hot Asphalt Paver"
+version = "1.7"
 author = "Samuel Deveault"
-description = "Tracked heavy commercial asphalt paver (PAVER 6908 V1.4) with 2-axis self-leveling screed, independent L/R extensions (2.44 m - 4.58 m), Grade Hold auto-leveling, 40% pre-compacted hot asphalt laying, and Screener hot-mix production."
+description = "Tracked heavy commercial asphalt paver (PAVER 6908 V1.6) with 2-axis self-leveling screed, independent L/R extensions (2.44 m - 4.58 m), Grade Hold auto-leveling, 40% pre-compacted hot asphalt laying, and Screener hot-mix production."
 loader = "2.3"
 events = ["tick"]
 

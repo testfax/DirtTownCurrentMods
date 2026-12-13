@@ -1,5 +1,5 @@
-name = "PAVER 6908 V1.4 (Machine)"
-version = "1.4"
+name = "PAVER 6908 V1.7 (Machine)"
+version = "1.7"
 author = "Samuel Deveault"
-description = "Tracked commercial asphalt paver (PAVER 6908 V1.4) official Format 2 machine package."
+description = "Tracked commercial asphalt paver (PAVER 6908 V1.6) official Format 2 machine package."
 loader = "2.3"

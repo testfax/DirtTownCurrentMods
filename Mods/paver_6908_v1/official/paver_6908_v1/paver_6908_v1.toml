@@ -1,4 +1,4 @@
-name = "PAVER 6908 V1.4"
+name = "PAVER 6908 V1.7"
 
 [model]
 file = "paver_6908_v1.mesh"
@@ -95,7 +95,7 @@ parent = "frame"
 child = "screed_arm"
 at = [0.0, -0.48, -0.19]
 axis = [1.0, 0.0, 0.0]
-min_deg = -6.0
+min_deg = -1.5
 max_deg = 32.0
 
 [[joint]]
@@ -223,7 +223,7 @@ kind = "axis"
 label = "Screed Raise / Lower"
 ends = ["Lower", "Raise"]
 key = "Down / Up"
-pad = "RS y"
+pad = "LB + RS y"
 stick = "right y"
 
 [[control]]
@@ -280,6 +280,14 @@ kind = "press"
 label = "Asphalt Thickness (-2 cm)"
 key = ["PageDown", "Delete"]
 
+[[control]]
+name = "hold"
+kind = "toggle"
+label = "Screed Grade Hold"
+key = "/"
+pad = "A"
+stick = "right button 7"
+
 [[filter]]
 name = "mix"
 throttle = "drive_axis.value"
@@ -321,7 +329,6 @@ load_sense = 1.0
 name = "ram_lift"
 joint = "screed_lift"
 pump = "pump"
-ask = "lift.value"
 force = 55000
 lever = 1.4
 inertia = 3200.0
@@ -380,12 +387,13 @@ load_rise = 0.45
 metal = true
 
 [[grade_hold]]
-name = "hold"
+name = "grade"
 engine = "engine"
 body = "frame"
 edge = { body = "screed_box", across = [1.0, 0.0, 0.0], width = 2.44 }
 step = 0.02
-offset_max = 1.50
+offset_max = 3.00
+releases = "hold"
 
 [tune]
 pave_thickness = { value = 0.10, min = 0.04, max = 0.30 }

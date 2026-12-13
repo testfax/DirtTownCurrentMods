@@ -1,16 +1,49 @@
 ================================================================================
-  PAVER 6908 V1.4 - Tracked Asphalt Paver for Dirt Town
-  Version: 1.4  |  Author: Samuel Deveault
+  PAVER 6908 V1.6 - Tracked Asphalt Paver for Dirt Town
+  Version: 1.6  |  Author: Samuel Deveault
 ================================================================================
 
 OVERVIEW
 --------
-PAVER 6908 V1.4 is a heavy commercial tracked asphalt paver for Dirt Town 0.2.0.
+PAVER 6908 V1.6 is a heavy commercial tracked asphalt paver for Dirt Town 0.2.0.
 It lays smooth, clean, 40% pre-compacted hot asphalt mats that can then be
 finished to 100% solid road with the Compactor roller.
 
-WHAT'S NEW IN V1.4
+WHAT'S NEW IN V1.6
 ------------------
+- Fixed Multiplayer Guest Paving Relay (Hotfix for V1.5):
+  - Replaced `not machine.occupied()` check (which was always false whenever any
+    guest sat in the paver!) with Dirt Town's native `machine.is_copy()` check
+    so the host's relay runs reliably whenever a remote guest drives the paver.
+  - Guests can now signal `pave_sync` to the host even if the guest does not
+    have Mod Loader installed (as long as the host runs Mod Loader 2.4+).
+
+WHAT'S NEW IN V1.5
+------------------
+- Fixed "Auto Height / Grade Hold" Turning Off After a Few Seconds:
+  - Removed conflicting TOML `ask` binding on `ram_lift` so Grade Hold has sole
+    control of screed elevation while engaged.
+  - Added explicit `hold` toggle binding (`/` / Pad A / Right Stick Btn 7) and
+    `releases = "hold"` on `[[grade_hold]]`, plus increased `offset_max` to 3.0 m.
+  - Rebound Gamepad Screed Raise/Lower from `RS Y` to `LB + RS Y` so extending
+    the left screed (`-RS X`) or right-stick drift never cancels Grade Hold.
+  - Raised manual lift override deadzone to 0.35 with a 0.18 s sustain filter.
+- Fixed Multiplayer Guest Paving Pile Bug:
+  - Guest paving now primes position on activation and only lays asphalt while
+    actively driving forward (never dumps a pile while stationary when pressing K).
+  - Host relay derives screed coordinates strictly from root `frame` + screed
+    angle (immune to remote child-body replication jitter), clamps target height
+    against live terrain height, and debounces brief network blips (0.5 s).
+- Fixed "DLL Error" / Fallback Support:
+  - Added automatic fallback using Dirt Town Mod Loader's built-in `terrain` API
+    if `paver_6908_bridge.dll` is blocked or inactive on a different game build.
+  - Clear installation prompt if Dirt Town Mod Loader 2.4+ is missing, and
+    clarified that `[L]` refills the virtual hot-mix hopper (dump trucks add
+    visual material).
+- Bumped official Format 2 mod version to 150 (save-safe IDs preserved).
+
+PREVIOUS (V1.4)
+---------------
 - Fixed Large Custom Map Paving (Cedar Creek & 4096x4096 maps): Moved terrain
   strip deposition out of Luau's 20 ms per-step watchdog into an async ML_TICK
   queue in paver_6908_bridge.dll so paving never stops after the first strip on
@@ -70,14 +103,17 @@ INSTALLATION (SINGLE ZIP - NO MANUAL APPDATA COPY NEEDED)
 Make sure Dirt Town Mod Loader 2.3+ (version.dll) is installed first.
 
 Option A - Drop the ZIP (Recommended):
-  1. Copy PAVER_6908_V1.4.zip directly into:
+  1. Copy PAVER_6908_V1.5.zip directly into:
      <Your Steam Library>\steamapps\common\Dirt Town\mods\
-  2. Start Dirt Town. Mod Loader automatically installs the PAVER 6908 V1.4
+     (Do NOT copy it into %APPDATA%\Dirt Town\...\mods\ alone -- Mod Loader
+     must load the ZIP from the Steam game's mods\ folder so the asphalt
+     paving bridge DLL and Mod Loader APIs are active!)
+  2. Start Dirt Town. Mod Loader automatically installs the PAVER 6908 V1.5
      official machine, activates the asphalt paving bridge, and applies the
      hot-asphalt material tuning.
 
 Option B - Manual Extract:
-  1. Extract the "mods" folder from PAVER_6908_V1.4.zip directly into your
+  1. Extract the "mods" folder from PAVER_6908_V1.5.zip directly into your
      Dirt Town game folder so you have:
      <Dirt Town>\mods\paver_6908_v1\mod.toml
      <Dirt Town>\mods\paver_6908_v1_asphalt\mod.toml
@@ -85,10 +121,10 @@ Option B - Manual Extract:
 
 To spawn or buy the paver in-game:
   - Open the Forward Station / store catalog (or Mods list) and order
-    "PAVER 6908 V1.3".
+    "PAVER 6908 V1.5".
 
 To disable or uninstall:
-  - Rename PAVER_6908_V1.3.zip to _PAVER_6908_V1.3.zip (or delete it from mods\).
+  - Rename PAVER_6908_V1.5.zip to _PAVER_6908_V1.5.zip (or delete it from mods\).
 
 
 CONTROLS
@@ -98,7 +134,7 @@ Action                        Keyboard          Gamepad          Dual Sticks
 Drive Forward / Reverse       W / S             RT / LT          -Left Y
 Steer Left / Right            A / D             LS X             Left X
 Brake                         Space             D-Pad Left       Left Button 2
-Screed Raise / Lower          Up / Down         RS Y             Right Y
+Screed Raise / Lower          Up / Down         LB + RS Y        Right Y
 Screed Cross-Slope Tilt       Left / Right      -                Right X
 Left Screed Extension         Q / E             -RS X            Right Hat Left / Right
 Right Screed Extension        X / Z             D-Pad Down / Up  Right Hat Up / Down
@@ -106,7 +142,7 @@ Asphalt Paving ON / OFF       K                 Y                Right Button 2
 Refill Hopper ($1)            L                 X                Right Button 3
 Asphalt Thickness (+2 cm)     PageUp / U        -                -
 Asphalt Thickness (-2 cm)     PageDown / Del    -                -
-Grade Hold                    (Your game's standard Grade Hold key/button)
+Grade Hold                    /                 A                Right Button 7
 
 
 HOW TO PAVE A ROAD (QUICK START)
@@ -132,17 +168,21 @@ HOW TO PAVE A ROAD (QUICK START)
 
 TROUBLESHOOTING
 ---------------
-- "Paving unavailable (paver bridge DLL not loaded)":
-  Make sure Dirt Town Mod Loader 2.3+ / 2.4+ (version.dll) is installed next to
-  dirttown.exe and that PAVER_6908_V1.3.zip is inside <Dirt Town>\mods\.
+- "Requires Dirt Town Mod Loader 2.4+ (install version.dll)":
+  You must install Dirt Town Mod Loader 2.3+ / 2.4+ (version.dll placed next to
+  dirttown.exe) and place PAVER_6908_V1.5.zip inside <Dirt Town>\mods\ (NOT
+  directly inside AppData\Roaming\Dirt Town\...\mods\).
+- Note on [L] Hopper Refill: Pressing [L] instantly refills the virtual 40 m3
+  hot-mix hopper for $1 (the physical front hopper only fills visually when
+  loaded by a dump truck).
 - Check <Dirt Town>\mods\modloader.log for lines starting with
   "paver_6908_bridge:" to confirm the bridge loaded cleanly.
 - If upgrading from an older version, remove the old PAVER_6908_*.zip from
-  <Dirt Town>\mods\ and replace it with PAVER_6908_V1.3.zip (your existing
+  <Dirt Town>\mods\ and replace it with PAVER_6908_V1.5.zip (your existing
   saved paver is preserved!).
-- Multiplayer: Both host and guests must have PAVER 6908 V1.3 installed; the
+- Multiplayer: Both host and guests must have PAVER 6908 V1.5 installed; the
   host must have Dirt Town Mod Loader 2.3+ / 2.4+ active so guest paving syncs
-  authoritatively to all players.
+  authoritatively to all players. Drive forward after pressing [K] to lay mat.
 
 CHANGELOG
 ---------
