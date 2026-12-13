@@ -1,17 +1,6 @@
-# MJ WG20 - walec gladki 20 t (wariant klasy "compactor", kind "wg20"). Dane: Hamm H 20i (H268).
+# MJ WG20 - walec gladki 20 t. Od 0.10.2 w formacie modow gry 2: official\mj_wg20 (gra 0.2.0, 5c25db8fe242).
+# Loader 2.4.0 / 3.0.0 kopiuje official\mj_wg20 do folderu modow gry; bez loadera skopiuj go tam recznie.
 name = "MJ WG20 roller"
-version = "0.8.0"
+version = "0.10.2"
 author = "MJ"
-description = "walec gladki 20 t: single drum roller, 20.1 t, drum 1600 x 2140 mm, smooth."
-loader = "2.0"
-enabled = true
-needs = ["machines/compactor_wg20.toml", "machines/compactor_wg20.mesh", "machines/compactor_wg20.coarse"]
-
-[[catalog]]
-name = "mj_wg20"                # v0.7.2: max 12 znakow (gra: 15 z dopiskiem _2.._99); bylo "compactor_wg20"
-display = "MJ WG20"
-class = "compactor"
-kind = "wg20"
-type = "machine"
-price = 230000                 # v0.7.3: cena z tabeli ekonomii MJ (jedna cena w sklepie i w modzie MJ Ekonomia)
-tagline = "Walec gladki 20 t, 20.1 t, 2.14 m drum."
+description = "single drum roller, 20.1 t, drum 1600 x 2140 mm, smooth (manufacturer spec sheet data), 160 kW, 12 km/h, drum as two road wheels. Original model. Game mod format 2."

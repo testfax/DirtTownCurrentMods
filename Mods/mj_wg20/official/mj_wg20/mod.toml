@@ -1,0 +1,9 @@
+format = 2
+id = "mj_wg20"
+name = "MJ WG20"
+author = "MJ"
+version = 3
+
+[[item]]
+id = "mj_wg20"
+file = "compactor_wg20.toml"

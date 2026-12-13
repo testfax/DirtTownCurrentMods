@@ -1,7 +1,7 @@
 name = "Bucket Angle"
-version = "1.3.2"
-loader = "2.4.0"
-game = ["5c25db8fe242"]
+version = "2.0.1"
+loader = "4.0.0"
+game = ["any"]
 needs = ["BucketAngle.dll"]
 events = ["tick"]
 

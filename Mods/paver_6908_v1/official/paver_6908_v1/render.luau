@@ -1,9 +1,9 @@
--- PAVER 6908 V1.6 - Render Script (render.luau)
+-- PAVER 6908 V1.8 - Render Script (render.luau)
 -- 1. Smoothly animates both operator joysticks (with live IK driver hands!) in 1st & 3rd person.
 -- 2. Safe Multiplayer Host-Authoritative Guest Paving Relay:
 --    - Only runs on host for a guest-driven paver (`machine.is_copy() == true` and `pave_sync >= 0.03`).
 --    - Computes screed position strictly from root `frame` + `screed_lift` (immune to remote child-body jitter).
---    - Primes position on activation and ONLY paves when moving forward >= step_m (ZERO stationary piles!).
+--    - Primes position on activation and paves when moving in either direction >= step_m (ZERO stationary piles!).
 --    - Sanity-clamps target elevation against live terrain height and rate-limits calls for smooth MP paving.
 
 local sm_lx = 0.0
@@ -92,14 +92,16 @@ function render(dt)
     --    `machine.is_copy()` is true on the host ONLY when a remote guest is simulating/driving this paver!
     local sess = loader and loader.session and loader.session()
     local is_remote = (machine.is_copy and machine.is_copy()) or false
-    if sess and sess.online and sess.host and is_remote and paver and paver.pave_strip and paver.ready and paver.ready() then
+    local native = not sess and not (paver and paver.pave_strip)
+    local legacy = sess and sess.online and sess.host and paver and paver.pave_strip and paver.ready and paver.ready()
+    if is_remote and (native or legacy) then
         local sync_thick = (machine.joint and machine.joint("pave_sync")) or 0.0
         local screed_deg = (machine.joint and machine.joint("screed_lift")) or 0.0
         if sync_thick >= 0.03 and screed_deg <= 16.0 and fb then
             mp_off_time = 0.0
             if not mp_logged and loader and loader.log then
                 mp_logged = true
-                loader.log(string.format("PAVER 6908 V1.6 MP relay active: is_copy=true sync=%.3f lift=%.1fdeg", sync_thick, screed_deg))
+                loader.log(string.format("PAVER 6908 V1.8 MP relay active: is_copy=true sync=%.3f lift=%.1fdeg", sync_thick, screed_deg))
             end
             local thickness = math.max(0.04, math.min(0.30, sync_thick))
             local step_m = (tune and tune.pave_step_m) or 0.22
@@ -141,7 +143,7 @@ function render(dt)
 
                     -- Sanity-clamp target_y against live terrain height so MP jitter can NEVER build a pile!
                     local target_y = cy - 0.01
-                    if paver.height then
+                    if paver and paver.height then
                         local gy = paver.height(cx, cz)
                         if gy ~= nil then
                             target_y = math.max(gy - 0.12, math.min(gy + thickness + 0.14, target_y))
@@ -165,13 +167,13 @@ function render(dt)
                         local dr = mp_last_rx and math.sqrt((rx_end - mp_last_rx)^2 + (rz_end - mp_last_rz)^2) or dc
                         local dist_moved = math.max(dc, dl, dr)
 
-                        if dist_moved > 2.5 then
+                        if dc > 1.05 or dist_moved > 2.5 then
                             -- Reject network warp/teleport: re-prime without paving
                             mp_last_x, mp_last_z = cx, cz
                             mp_last_lx, mp_last_lz = lx_end, lz_end
                             mp_last_rx, mp_last_rz = rx_end, rz_end
                             mp_last_target_y = target_y
-                        elseif ds_fwd >= step_m and dist_moved >= step_m then
+                        elseif math.abs(ds_fwd) >= step_m and dist_moved >= step_m then
                             local slope_f = math.max(-0.35, math.min(0.35, fwd.y))
                             if mp_last_target_y and math.abs(ds_fwd) >= 0.10 then
                                 local raw_slope = math.max(-0.35, math.min(0.35, (target_y - mp_last_target_y) / ds_fwd))
@@ -191,6 +193,12 @@ function render(dt)
                             local target_y_r = target_y + slope_r * right_reach
                             local target_y_l = target_y - slope_r * left_reach
 
+                            local sign = ds_fwd < 0 and -1 or 1
+                            if native then
+                                print(string.format("MP18 %.4f %.4f %.4f %.4f %.5f %.5f %.3f %.4f %.4f %.3f %.4f",
+                                    rx_end,rz_end,lx_end,lz_end,sign*fx,sign*fz,math.min(1.05,math.abs(ds_fwd)),
+                                    target_y_r,target_y_l,thickness,sign*slope_f))
+                            else
                             paver.pave_strip(
                                 rx_end, rz_end,
                                 lx_end, lz_end,
@@ -203,6 +211,7 @@ function render(dt)
                                 target_y_l,
                                 slope_f
                             )
+                            end
                         end
                     end
                 end

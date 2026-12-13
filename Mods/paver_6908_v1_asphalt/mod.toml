@@ -1,8 +1,8 @@
-name = "PAVER 6908 V1.7 - Hot Asphalt Paver"
-version = "1.7"
+name = "PAVER 6908 V1.8 - Hot Asphalt Paver"
+version = "1.8"
 author = "Samuel Deveault"
-description = "Tracked heavy commercial asphalt paver (PAVER 6908 V1.6) with 2-axis self-leveling screed, independent L/R extensions (2.44 m - 4.58 m), Grade Hold auto-leveling, 40% pre-compacted hot asphalt laying, and Screener hot-mix production."
-loader = "2.3"
+description = "Tracked heavy commercial asphalt paver (PAVER 6908 V1.8) with 2-axis self-leveling screed, independent L/R extensions (2.44 m - 4.58 m), Grade Hold auto-leveling, 40% pre-compacted hot asphalt laying, and Screener hot-mix production. Requires Dirt Town Mod Loader 4.0.0 with default settings. Supported builds: Public 5c25db8fe242 or staging2 3c3449b46d64."
+loader = "4.0"
 events = ["tick"]
 
 [[site_edit]]
@@ -89,3 +89,16 @@ overs_share = 0.90
 overs = "asphalt"
 fines = "asphalt"
 overs_share = 0.90"""
+
+[[setting]]
+name = "pave"
+default = "K"
+help = "Toggle native asphalt placement in either direction."
+
+[[setting]]
+name = "forward"
+default = "W"
+
+[[setting]]
+name = "reverse"
+default = "S"

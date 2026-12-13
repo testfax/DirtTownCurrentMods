@@ -1,9 +1,5 @@
--- PAVER 6908 V1.6 - High-Performance Asphalt Paving Script (step.luau)
--- Powered by paver_6908_bridge.dll (paver.*) with automatic Mod Loader `terrain` API fallback!
--- V1.5 Fixes:
---   1. Automatic `terrain` fallback when paver_6908_bridge.dll is inactive (no more DLL block) + clear Mod Loader toast
---   2. Rock-solid Grade Hold: dedicated ram_lift control, LB+RS y pad binding, 0.35 deadzone + 0.18s sustain filter
---   3. Multiplayer-safe paving: requires forward motion (never dumps a pile while stationary/activating [K])
+-- PAVER 6908 V1.8 | Dirt Town Mod Loader 4.0.0 | Public 5c25db8fe242 and staging2 3c3449b46d64
+-- Native paving with host-authoritative multiplayer.
 
 local hopper_m3 = 0.0
 local thickness = 0.10
@@ -48,7 +44,46 @@ local function add_money(delta)
     return nil
 end
 
--- Fallback asphalt strip via Mod Loader 2.3+ built-in `terrain` API (if bridge DLL is blocked/unavailable)
+-- Fallback asphalt strip via optional `terrain` API (if bridge DLL is blocked/unavailable)
+
+-- Check both shoulders two ticks after placement. Terrain writes are deferred.
+local seams = {}
+local function pavement(x,z,h)
+    if not h or not terrain.material then return false end
+    local name = terrain.material(x,h-0.008,z)
+    return name == "asphalt"
+end
+local function finishEdge(x,z,ux,uz,dy)
+    local h = terrain.height(x,z)
+    if not pavement(x,z,h) then return end
+    local a,b = terrain.height(x-ux,z-uz),terrain.height(x+ux,z+uz)
+    if not a or not b or math.abs(b-a-2*dy)>0.018 then return end
+    local goal = (a+b)*0.5
+    if h-goal < 0.006 or h-goal > 0.045 then return end
+    if pavement(x-ux,z-uz,a) and pavement(x+ux,z+uz,b) then
+        terrain.flatten(x,z,0.19,goal)
+    end
+end
+local function finishSeams(guest)
+    for i=#seams,1,-1 do
+        local q=seams[i]
+        if guest or tick_counter>=q.due then
+            table.remove(seams,i)
+            if not guest and terrain and terrain.height and terrain.material and terrain.flatten then
+                finishEdge(q.x,q.z,q.u,q.v,q.dy)
+                finishEdge(q.l,q.r,q.u,q.v,q.dy)
+            end
+        end
+    end
+end
+local function queueSeam(x,z,l,r,fx,fz,yr,yl)
+    if not (terrain and terrain.material and terrain.flatten and terrain.height) then return end
+    local dx,dz=l-x,r-z
+    local span=math.sqrt(dx*dx+dz*dz)
+    if span<0.2 then return end
+    local t=0.40/span
+    table.insert(seams,{due=tick_counter+2,x=x-fx*0.18,z=z-fz*0.18,l=l-fx*0.18,r=r-fz*0.18,u=dx*t,v=dz*t,dy=(yl-yr)*t})
+end
 local function pave_strip_fallback(rx, rz, lx, lz, fx, fz, step_len, target_y_r, thick, target_y_l)
     if not (terrain and terrain.fill and terrain.flatten and terrain.height) then return 0.0 end
     local ux, uz = lx - rx, lz - rz
@@ -64,22 +99,77 @@ local function pave_strip_fallback(rx, rz, lx, lz, fx, fz, step_len, target_y_r,
         local cur_y = terrain.height(wx, wz)
         if cur_y ~= nil then
             local want_y = math.min(ty, cur_y + thick + 0.12)
-            local add_h = math.max(0.06, math.min(0.25, want_y - cur_y + 0.04))
-            local added = terrain.fill(wx, wz, 0.34, add_h, asphalt_mat_id) or 0.0
-            terrain.flatten(wx, wz, 0.34, want_y)
-            vol = vol + math.max(0.0, added)
+            local need = want_y-cur_y
+            local existing = pavement(wx,wz,cur_y)
+            if not existing or need > 0.006 then
+                local add_h = existing and math.min(0.25,need) or math.max(0.06,math.min(0.25,need+0.04))
+                local added = terrain.fill(wx,wz,0.34,add_h,asphalt_mat_id) or 0.0
+                if added > 0 then
+                    terrain.flatten(wx,wz,0.34,want_y)
+                    vol = vol + added
+                end
+            end
         end
     end
-    return math.max(vol, step_len * span * thick * 0.5)
+    return vol
+end
+
+local lastRoll=nil
+local anchorX,anchorZ,anchorY,anchorMode,roadSlope
+local lastGoal,lastMode,lastDepth=nil,nil,nil
+local sentL,sentR,sendTick,pending=nil,nil,-100,false
+local function publishWidth(occupied,l,r,tick,force,body,box,hold,err,depth,screed_deg)
+    if not occupied then anchorX=nil;roadSlope=nil; sentL=nil; sentR=nil;pending=false;return end
+    if type(l)~="number" or type(r)~="number" or not body then return end
+    local left=math.clamp(math.floor(l*1000+0.5),0,1070)
+    local right=math.clamp(math.floor(r*1000+0.5),0,1070)
+    local changed=not sentL or math.abs(left-sentL)>=5 or math.abs(right-sentR)>=5
+    local fp,fwd,up=body:position(),body:forward(),body:up()
+    local br=box and box:right()
+    if not fp or not fwd or not up then return end
+    local rad=math.rad(screed_deg)
+    local cs,sn=math.cos(rad),math.sin(rad)
+    local loc_z = -0.19 - 1.67 * cs - 0.14 * sn
+    local loc_y_org = -0.48 + 1.67 * sn - 0.14 * cs
+    local cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
+    local goal=(hold and (cy+err) or cy)-0.01
+    local mode=hold and 1 or 0
+    local roll=math.floor(math.clamp(br and br.y or 0,-.35,.35)*1000+.5)
+    -- Estimate grade over distance along the machine, including reverse motion.
+    if not anchorX or mode~=anchorMode or (lastDepth and math.abs(depth*1000-lastDepth)>1) then
+        anchorX,anchorZ,anchorY,anchorMode=fp.x,fp.z,goal,mode
+        roadSlope=nil
+    end
+    local ds=(fp.x-anchorX)*fwd.x+(fp.z-anchorZ)*fwd.z
+    if math.abs(ds)>=0.45 then
+        local rise=(goal-anchorY)/ds
+        if math.abs(rise)<=0.35 then
+            roadSlope=roadSlope and (0.35*roadSlope+0.65*rise) or rise
+        end
+        anchorX,anchorZ,anchorY=fp.x,fp.z,goal
+    end
+    local incline=roadSlope or fwd.y/math.max(0.8,math.sqrt(fwd.x*fwd.x+fwd.z*fwd.z))
+    local mm=math.floor(depth*1000+0.5)
+    pending=pending or force or not lastRoll or math.abs(roll-lastRoll)>2 or mode~=lastMode or mm~=lastDepth or (lastGoal and math.abs(goal-lastGoal)>.005)
+    if tick-sendTick<75 or not (pending or changed) then return end
+    local f=body:forward()
+    local b=body:right()
+    if not f or not b then return end
+    local side=(f.z*b.x-f.x*b.z)>0 and 1 or -1
+    print(string.format("P %.2f L%d R%d %d %d %d T%d G%d %.3f %d %d",(2440+left+right)/1000,left,right,math.floor(f.x*1000+.5),math.floor(f.z*1000+.5),side,mm,mode,goal,roll,math.floor(incline*1000+.5)))
+    lastRoll=roll
+    lastMode,lastGoal,lastDepth=mode,goal,mm
+    sentL,sentR,sendTick,pending=left,right,tick,false
 end
 
 function start()
+    seams = {}
     thickness = (tune and tune.pave_thickness) or 0.10
     hopper_m3 = 0.0
     if loader and loader.log then
         local rdy = (paver and paver.ready and paver.ready()) and true or false
         local has_terr = (terrain and terrain.fill) and true or false
-        loader.log("PAVER 6908 V1.7 started | paver.ready=", tostring(rdy), "terrain_fallback=", tostring(has_terr), "thickness=", thickness)
+        loader.log("PAVER 6908 V1.8 started | paver.ready=", tostring(rdy), "terrain_fallback=", tostring(has_terr), "thickness=", thickness)
     end
 end
 
@@ -93,11 +183,12 @@ function step(dt)
 
     local sess = loader and loader.session and loader.session()
     local is_guest = (sess and sess.online and not sess.host) and true or false
+    finishSeams(is_guest)
 
     local frame_body = machine.body("frame")
     local occupied = machine.occupied()
     if occupied and not was_occupied then
-        notify("PAVER 6908 V1.7: [K] Pave [L] Refill $1 [Q/E] ExtL [X/Z] ExtR")
+        -- Show measured width on entry.
     end
     was_occupied = occupied
 
@@ -125,7 +216,7 @@ function step(dt)
                         hopper_m3 = cap_m3
                         notify(string.format("Hopper refilled (%.0f m3 virtual mix) - $%.0f", cap_m3, refill_cost))
                         if loader and loader.log then
-                            loader.log(string.format("PAVER 6908 V1.6 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
+                            loader.log(string.format("PAVER 6908 V1.8 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
                         end
                     else
                         notify("Insufficient funds to refill hopper!")
@@ -245,6 +336,7 @@ function step(dt)
     local fallback_ok = (not bridge_ok) and (terrain and terrain.fill and terrain.flatten and terrain.height) and true or false
 
     local pave_on = (machine.lever("pave_toggle") or 0) > 0.5
+    publishWidth(occupied,machine.joint("ext_l"),machine.joint("ext_r"),tick_counter,pave_on~=was_pave_on,frame_body,box_body,grade_active,grade_err,thickness,screed_deg)
     if pave_on ~= was_pave_on then
         was_pave_on = pave_on
         if pave_on then
@@ -256,7 +348,7 @@ function step(dt)
                 end
             else
                 if not bridge_ok and not fallback_ok then
-                    notify("Install Dirt Town Mod Loader 2.4+ (see README)")
+                    notify("Paving ON")
                 elseif hopper_m3 <= 0.01 then
                     notify("Paving ON - Press [L] to refill hopper ($1)")
                 elseif fallback_ok then
@@ -266,7 +358,7 @@ function step(dt)
                 end
             end
         else
-            notify("Asphalt Paving: OFF")
+            notify("Paving OFF")
         end
     end
 
@@ -275,12 +367,12 @@ function step(dt)
     local can_pave_local = (not is_guest) and (bridge_ok or fallback_ok)
 
     -- Multiplayer Guest -> Host sync joint (`pave_sync`):
-    -- Strictly 0.0 when paving locally (single-player / host) or while parked/reversing!
-    -- Encodes `thickness` (0.04..0.30 m) whenever a guest (even without Mod Loader!) drives forward with paving ON!
+    -- A local operator publishes intent. Only the server acts on remote copies.
+    -- Encodes `thickness` (0.04..0.30 m) whenever the operator drives with paving ON!
     local ram_sync = machine.ram("ram_pave_sync")
     if ram_sync then
         local cur_sync = machine.joint("pave_sync") or 0.0
-        local guest_moving_fwd = ((not can_pave_local) and occupied and pave_on and hopper_m3 > 0.01 and screed_lowered and spd >= 0.05)
+        local guest_moving_fwd = occupied and pave_on and screed_lowered and (is_guest or not sess)
         local want_sync = guest_moving_fwd and thickness or 0.0
         local serr = want_sync - cur_sync
         if math.abs(serr) > 0.003 then
@@ -290,7 +382,7 @@ function step(dt)
         end
     end
 
-    local can_pave_guest = (not can_pave_local) and occupied
+    local can_pave_guest = is_guest and occupied
 
     if pave_on and (can_pave_local or can_pave_guest) and frame_body and hopper_m3 > 0.01 and screed_lowered then
         local fp  = frame_body:position()
@@ -362,8 +454,8 @@ function step(dt)
                         last_target_y = target_y
 
                         local vol_used = 0.0
+                        local br = box_body and box_body:right() or nil
                         if can_pave_local then
-                            local br = box_body and box_body:right() or nil
                             local slope_r = br and math.max(-0.35, math.min(0.35, br.y)) or 0.0
                             local target_y_r = target_y + slope_r * right_reach
                             local target_y_l = target_y - slope_r * left_reach
@@ -384,7 +476,7 @@ function step(dt)
                             elseif fallback_ok then
                                 if not fallback_notified and loader and loader.log then
                                     fallback_notified = true
-                                    loader.log("PAVER 6908 V1.6: paving via Mod Loader terrain fallback (bridge DLL inactive)")
+                                    loader.log("PAVER 6908 V1.8: paving via Mod Loader terrain fallback (bridge DLL inactive)")
                                 end
                                 vol_used = pave_strip_fallback(
                                     rx_end, rz_end,
@@ -403,7 +495,11 @@ function step(dt)
                             end
                         end
 
-                        if vol_used > 0.0 then
+                        if vol_used > 0.0 and vol_used < math.huge then
+                            if can_pave_local then
+                                local edge = math.max(-0.35,math.min(0.35,br and br.y or 0))
+                                queueSeam(rx_end,rz_end,lx_end,lz_end,fx,fz,target_y+edge*right_reach,target_y-edge*left_reach)
+                            end
                             hopper_m3 = math.max(0.0, hopper_m3 - vol_used)
                             pave_count = pave_count + 1
                             if hopper_m3 <= 0.01 then
@@ -425,7 +521,7 @@ function step(dt)
     -- 6. Periodic telemetry log (every 2 s while driving)
     if loader and loader.log and occupied and tick_counter % 120 == 0 and frame_body then
         local fp = frame_body:position()
-        loader.log(string.format("PAVER 6908 V1.6: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s bridge=%s",
+        loader.log(string.format("PAVER 6908 V1.8: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s bridge=%s",
             fp.x, fp.y, fp.z, spd, screed_deg, pitch_deg, roll_deg, ext_l_m, ext_r_m, tostring(grade_active), grade_err, hopper_m3, tostring(pave_on), pave_count, tostring(is_guest), tostring(bridge_ok)))
     end
 end

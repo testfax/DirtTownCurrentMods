@@ -1,0 +1,255 @@
+# MJ WP20 - walec jednobebnowy, format modow gry 2 (gra 0.2.0, build 5c25db8fe242).
+# Wygenerowany przez wydania/f2/port_walce.py z compactor_wp20.toml 0.9.0 (format 1): te same liczby, zrodlo: karta producenta.
+# Jednostki: m, kg, s, N, stopnie. +x lewo, +y gora, +z przod. Uklad wspolny = uklad tylny z formatu 1 (siatka + offset), y 0 = wysokosc przegubu.
+# Bryly: rear w (0,0,0) (pierwsza, niesie fotel), front (rama bebna) w z = 3.5381 (przegub w z = 1.8127).
+# Beben = kola 2-3 osi 1 (polowki siatki drum_r / drum_l), opony tylne = kola 0-1 osi 0.
+name = "MJ WP20"
+
+[model]
+file = "compactor_wp20.mesh"
+rig = "compactor_wp20_rig.toml"
+coarse = "compactor_wp20.coarse"
+walk = "compactor_wp20.walk.toml"
+offset = [0.0, -0.7523, 1.8127]
+frames = [{ body = "rear", at = [0.0, -0.7523, 1.8127] }, { body = "front", at = [0.0, -0.7523, 1.8127] }, { body = "rear" }]
+inside = ["cab_"]
+lit = ["cab_display"]
+color = [0.9, 0.42, 0.08]
+trim = [0.4, 0.41, 0.43]
+
+[model.paint]
+body = [0.9, 0.42, 0.08]
+roof = [0.4, 0.41, 0.43]
+frame = [0.4, 0.41, 0.43]
+bumper = [0.4, 0.41, 0.43]
+drum = [0.4, 0.41, 0.43]
+rims = [0.4, 0.41, 0.43]
+ladder = [0.4845, 0.4901, 0.4956]
+
+# ---------------------------------------------------------------- bodies (pierwsze to korzen; kolejnosc = indeksy walk: rear, front)
+[[body]]
+name = "rear"
+mass = 6507  # 0.9.0 mass_rear 6507 (os tylna z karty minus 2 kola)
+center_of_mass = [0.0, 0.0377, 0.1966]  # na osi tylnej (hipoteza); sprawdzic w logu "axle loads"
+inertia_box = [{ box = [0.8919, 0.4, 1.6162], at = [0.0, 0.0, 0.0] }]
+hull = true
+grains = true
+shape = [{ box = [0.8919, 0.4, 1.6162], at = [0.0, 0.0, 0.0] }, { box = [1.1298, 0.47, 1.8892], at = [0.0, 0.6975, 0.4914] }]
+
+[[body]]
+name = "front"
+origin = [0.0, 0.0, 3.5381]
+mass = 13082  # 0.9.0 mass_front 13682 minus 2 x 300 kg kol bebna (suma 20789 kg bez zmian)
+center_of_mass = [0.0, 0.1397, 3.4617]  # na osi bebna (hipoteza): masa przednia to obciazenie osi przedniej
+inertia_box = [{ box = [1.344, 0.3, 0.936], at = [0.0, 0.0, 3.5381] }]
+hull = true
+grains = true
+shape = [{ box = [1.344, 0.3, 0.936], at = [0.0, 0.0, 3.5381] }]
+
+# ---------------------------------------------------------------- joint
+# Przegub: skret +-36 st., przechyl +-12 st. (0.9.0 karta). Os skretu [0,-1,0]: znak to HIPOTEZA
+# (dziecko = przod, w DL50 dziecko = tyl z osia +y); hz/damping osi skretu: wybrane jak w DL50 (hipoteza).
+[[joint]]
+name = "pivot"
+kind = "articulation"
+parent = "rear"
+child = "front"
+at = [0.0, 0.0, 1.8127]
+axes = [{ name = "roll", axis = [0.0, 0.0, 1.0], min_deg = -12, max_deg = 12 }, { name = "steer", axis = [0.0, -1.0, 0.0], min_deg = -36, max_deg = 36, hz = 3.0, damping = 1.0 }]
+
+[[steer]]
+name = "steering"
+joint = "pivot.steer"
+engine = "engine"
+ask = "steer.value"
+held = true
+torque = 255000
+rate_deg = 28.6479  # 0.9.0 steer_rate 0.5 rad/s
+
+[[roll_spring]]
+name = "roll_spring"
+joint = "pivot.roll"
+# game rule: the spring's axle is on the first axle line (its standing load is the lever); the first [[axle]] is the rear one (see wheels)
+body = "rear"
+axle = "rear_axle"
+k = 10.0
+from_deg = 0.5
+to_deg = 3
+max = 0.3  # 0.9.0 nie ma sprezyny przechylu; wartosci jak DA45 0.7.1 (hipoteza)
+
+# ---------------------------------------------------------------- wheels and axles
+# JEDNA figura kol dla bebna i opon: promien i szerokosc bebna (polowa szerokosci), masa kola z 0.9.0. Opony tylne (r 0.79, szer. 0.733)
+# dostaja ta sama figure (hipoteza, patrz README). Opona: suspension_* gra ignoruje (kola na "tyre"); tyre_freq/tyre_damping z 0.9.0
+# suspension_*, rim_radius = promien - 0.02 (beben stalowy, prawie bez ugiecia; hipoteza).
+[wheels]
+radius = 0.892
+width = 1.27
+mass = 300
+suspension_min = 0.0
+suspension_max = 0.12
+suspension_freq = 2.5
+suspension_damping = 0.6
+tyre_freq = 2.5
+tyre_damping = 0.6
+rim_radius = 0.872
+friction = 1.0
+wear = 4
+tyre_pressure = 250
+shear_gain = 1
+color = [0.081, 0.081, 0.085]
+rolling_resistance = 0.03
+compact_depth = 0.6
+
+# os 0 (pierwsza, na pierwszej bryle, jak w DA45/DL50: inaczej gra rysuje beben z tylu): opony tylne; y piasty = y osi bebna (promien wspolny: obie osie stoja na tej samej ziemi; 0.9.0 axle_y 0.0377 przy promieniu 0.79)
+[[axle]]
+name = "rear_axle"
+body = "rear"
+z = 0.1966
+y = 0.1397
+track = 2.26
+mount = "tyre"
+
+# os 1: dwie polowki bebna na osi bebna (z = front origin + 0.9.0 drum.axle_z), rozstaw = polowa szerokosci bebna
+[[axle]]
+name = "drum_axle"
+body = "front"
+z = 3.4617
+y = 0.1397
+track = 1.27
+mount = "tyre"
+
+# ---------------------------------------------------------------- seat, controls, engine, drive
+[[seat]]
+name = "cab"
+body = "rear"
+eye = [0.0, 1.78, 1.3322]
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }  # jak DA45 0.7.1 (0.9.0 nie ma siedzenia na sprezynie; hipoteza)
+part = "cab_seat"
+fov_deg = 80
+
+[[control]]
+name = "throttle"
+label = "Drive"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+label = "Steer"
+kind = "axis"
+ends = ["right", "left"]
+key = "A / D"
+pad = "-LS x"
+stick = "-left x"
+
+[[control]]
+name = "brake"
+label = "Brake / handbrake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+stick = "left button 2"
+
+[[control]]
+name = "park"
+label = "Parking brake"
+kind = "hold"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.21, 0.31, 0.42, 0.63, 1.0]
+start = 4
+
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 0.55
+idle_rpm = 800
+rated_rpm = 2200
+power = 160000  # karta: 160 kW
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[wheel_drive]]
+name = "drive"
+engine = "engine"
+axles = ["drum_axle", "rear_axle"]
+throttle = "throttle.value"
+brake = "brake.value"
+park = "park.value"
+rimpull = 136000  # 0.9.0 drive.rimpull; limit gry 1000..2e6 N (nie przekroczony)
+rise_s = 0.5
+brake_rise_s = 0.1
+top_speed = 3.333
+engine_brake = 0
+engine_drag = 40000
+engine_drag_speed = 1.0
+shuttle_brake = 0.7
+stall_rpm = 1600
+gear_ratios = [5.9048, 4.0, 2.6, 1.6, 1.0]  # 0.9.0 ma 4 przelozenia na 5 zakresow: dolne dolozone = 4.0 x 0.31 / 0.21 (iloczyn przelozenia i zakresu jak u sasiada; hipoteza)
+reverse_ratios = [-1.0]
+differential_ratio = 25
+
+[[recovery]]
+body = "front"
+side = "front"
+at = [1.3111, 0.2131, 4.6043]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[[recovery]]
+body = "front"
+side = "front"
+at = [-1.3111, 0.2131, 4.6043]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[[recovery]]
+body = "rear"
+side = "rear"
+at = [1.329, 0.2821, -1.0162]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[[recovery]]
+body = "rear"
+side = "rear"
+at = [-1.329, 0.2821, -1.0162]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[[recovery]]
+body = "rear"
+side = "rear"
+at = [0.0, 0.0175, -1.7396]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+# ---------------------------------------------------------------- lamps (wspolrzedne z 0.9.0 = uklad tylny = uklad wspolny)
+[[lamp]]
+part = "rear"
+at = [0.6838, 2.775, 0.6377]
+aim = [0.0, -0.3, 1.0]
+
+[[lamp]]
+part = "rear"
+at = [-0.6838, 2.775, 0.6377]
+aim = [0.0, -0.3, 1.0]
+
+[[lamp]]
+part = "rear"
+kind = "backup"
+at = [0.4995, 2.7067, -1.2684]
+aim = [0.0, -0.292, -0.956]
+
+[[lamp]]
+part = "rear"
+kind = "backup"
+at = [-0.4995, 2.7067, -1.2684]
+aim = [0.0, -0.292, -0.956]

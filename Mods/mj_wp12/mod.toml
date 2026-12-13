@@ -1,17 +1,6 @@
-# MJ WP12 - walec okolkowany 12 t (wariant klasy "compactor", kind "wp12"). Dane: Hamm H 12i P (H284), karta 2023.
+# MJ WP12 - walec okolkowany 12 t. Od 0.10.2 w formacie modow gry 2: official\mj_wp12 (gra 0.2.0, 5c25db8fe242).
+# Loader 2.4.0 / 3.0.0 kopiuje official\mj_wp12 do folderu modow gry; bez loadera skopiuj go tam recznie.
 name = "MJ WP12 roller"
-version = "0.8.0"
+version = "0.10.2"
 author = "MJ"
-description = "walec okolkowany 12 t: single drum roller, 12.4 t, drum 1684 x 2140 mm, padfoot."
-loader = "2.0"
-enabled = true
-needs = ["machines/compactor_wp12.toml", "machines/compactor_wp12.mesh", "machines/compactor_wp12.coarse"]
-
-[[catalog]]
-name = "mj_wp12"                # v0.7.2: max 12 znakow (gra: 15 z dopiskiem _2.._99); bylo "compactor_wp12"
-display = "MJ WP12"
-class = "compactor"
-kind = "wp12"
-type = "machine"
-price = 160000                 # v0.7.3: cena z tabeli ekonomii MJ (jedna cena w sklepie i w modzie MJ Ekonomia)
-tagline = "Walec okolkowany 12 t, 12.4 t, 2.14 m drum."
+description = "single drum roller, 12.4 t, drum 1684 x 2140 mm, padfoot (manufacturer spec sheet data), 85 kW, 12 km/h, drum as two road wheels. Original model. Game mod format 2."

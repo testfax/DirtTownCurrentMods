@@ -1,0 +1,61 @@
+[[road_wheel]]
+part = "wheel_fr"
+wheel = 0
+[[road_wheel]]
+part = "wheel_fl"
+wheel = 1
+[[road_wheel]]
+part = "wheel_rr"
+wheel = 2
+[[road_wheel]]
+part = "wheel_rl"
+wheel = 3
+[[cylinder]]
+base = "lift_left_base"
+end = "lift_left_end"
+barrel = "lift_left_barrel"
+shaft = "lift_left_shaft"
+barrel_length_m = 1.75
+pin_axis = [1, 0, 0]
+[[cylinder]]
+base = "apron_left_base"
+end = "apron_left_end"
+barrel = "apron_left_barrel"
+shaft = "apron_left_shaft"
+barrel_length_m = 1.05
+pin_axis = [1, 0, 0]
+[[cylinder]]
+base = "steer_left_base"
+end = "steer_left_end"
+barrel = "steer_left_barrel"
+shaft = "steer_left_shaft"
+barrel_length_m = 0.55
+pin_axis = [0, 1, 0]
+[[cylinder]]
+base = "lift_right_base"
+end = "lift_right_end"
+barrel = "lift_right_barrel"
+shaft = "lift_right_shaft"
+barrel_length_m = 1.75
+pin_axis = [1, 0, 0]
+[[cylinder]]
+base = "apron_right_base"
+end = "apron_right_end"
+barrel = "apron_right_barrel"
+shaft = "apron_right_shaft"
+barrel_length_m = 1.05
+pin_axis = [1, 0, 0]
+[[cylinder]]
+base = "steer_right_base"
+end = "steer_right_end"
+barrel = "steer_right_barrel"
+shaft = "steer_right_shaft"
+barrel_length_m = 0.55
+pin_axis = [0, 1, 0]
+[[cylinder]]
+base = "bail_base"
+end = "bail_end"
+barrel = "bail_barrel"
+shaft = "bail_shaft"
+barrel_length_m = 0.547
+pin_axis = [1, 0, 0]
