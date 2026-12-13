@@ -1,0 +1,1194 @@
+# Small strip miner (Bagger-style): a bucket-wheel excavator. Base machine, model, script and sounds made for this mod.
+name = "Strip Miner (small)"
+
+[scripts]
+step = "strip_miner.luau"
+render = "strip_miner_render.luau"
+cab = "strip_miner_cab.luau"
+
+[model]
+file = "strip_miner.mesh"
+rig = "strip_miner_rig.toml"
+inside = ["cab_"]
+
+[model.paint]
+wheel = [0.92, 0.66, 0.08]
+conveyor = [0.30, 0.31, 0.34]
+belt = [0.10, 0.10, 0.11]
+frame = [0.88, 0.62, 0.10]
+steel = [0.26, 0.27, 0.30]
+cable = [0.08, 0.08, 0.08]
+house = [0.88, 0.62, 0.10]
+hood = [0.31, 0.32, 0.35]
+counterweight = [0.27, 0.28, 0.31]
+undercarriage = [0.25, 0.26, 0.28]
+track_wheels = [0.30, 0.31, 0.33]
+
+[[body]]
+name = "chassis"
+part = "base"
+mass = 30000
+center_of_mass = [0.000, -0.600, 0.000]
+friction = 0.05
+shape = [
+  { ground = false, box = [0.720, 0.240, 0.350], at = [0.000, 0.740, -1.550] },
+  { ground = false, box = [0.720, 0.250, 0.600], at = [0.000, 0.750, -0.600] },
+  { ground = false, box = [0.720, 0.250, 0.600], at = [0.000, 0.750, 0.600] },
+  { ground = false, box = [0.720, 0.240, 0.350], at = [0.000, 0.740, 1.550] },
+  # outrigger cross beams
+  { ground = false, box = [2.000, 0.090, 0.100], at = [0.000, 0.900, 2.700] },
+  { ground = false, box = [2.000, 0.090, 0.100], at = [0.000, 0.900, -2.700] },
+]
+
+[[body]]
+name = "house"
+part = "house"
+mass = 36000
+center_of_mass = [0.465, 0.500, -3.155]
+friction = 0.05
+shape = [
+  # cut round the rear conveyor's tunnel (v6)
+  { ground = false, box = [0.551, 0.710, 0.250], at = [0.839, 1.910, -3.450] },
+  { ground = false, box = [0.328, 0.710, 0.250], at = [-1.062, 1.910, -3.450] },
+  { ground = false, box = [0.510, 0.710, 0.250], at = [-0.223, 1.910, -3.450] },
+  { ground = false, box = [0.551, 0.830, 0.440], at = [0.839, 1.970, -2.760] },
+  { ground = false, box = [0.328, 0.830, 0.440], at = [-1.062, 1.970, -2.760] },
+  { ground = false, box = [0.510, 0.790, 0.440], at = [-0.223, 1.930, -2.760] },
+  { ground = false, box = [0.551, 0.830, 0.435], at = [0.839, 1.970, -1.885] },
+  { ground = false, box = [0.328, 0.830, 0.435], at = [-1.062, 1.970, -1.885] },
+  { ground = false, box = [0.510, 0.642, 0.435], at = [-0.223, 1.782, -1.885] },
+  { ground = false, box = [0.551, 0.630, 0.725], at = [0.839, 1.770, -0.725] },
+  { ground = false, box = [0.328, 0.630, 0.725], at = [-1.062, 1.770, -0.725] },
+  { ground = false, box = [0.510, 0.396, 0.725], at = [-0.223, 1.536, -0.725] },
+  { ground = false, box = [0.551, 0.630, 0.710], at = [0.839, 1.770, 0.710] },
+  { ground = false, box = [0.328, 0.630, 0.710], at = [-1.062, 1.770, 0.710] },
+  { ground = false, box = [0.510, 0.156, 0.710], at = [-0.223, 1.296, 0.710] },
+  # counterweight at the end of the counterweight boom
+  { ground = false, box = [0.800, 0.600, 0.500], at = [-0.223, 2.800, -5.300] },
+  # house conveyor, from under the boom conveyor's drop to past the counterweight
+  { box = [0.450, 0.050, 4.594], at = [-0.223, 2.877, -2.466], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.040, 0.500, 4.594], at = [0.187, 3.398, -2.289], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.040, 0.500, 4.594], at = [-0.633, 3.398, -2.289], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.040, 0.040], at = [-0.223, 1.499, 1.875], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.030, 4.705], at = [-0.223, 4.156, -2.875], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.410, 0.030, 1.000], at = [-0.223, 3.180, 2.000], grains = true, ground = false },
+  { box = [0.020, 0.725, 1.000], at = [0.167, 2.425, 2.000], grains = true, ground = false },
+  { box = [0.020, 0.725, 1.000], at = [-0.613, 2.425, 2.000], grains = true, ground = false },
+  { box = [0.410, 0.180, 0.020], at = [-0.223, 2.970, 0.980], grains = true, ground = false },
+  { box = [0.450, 0.600, 0.030], at = [-0.223, 5.062, -7.505], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.040, 0.600, 0.455], at = [0.187, 4.925, -7.102], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.040, 0.600, 0.455], at = [-0.633, 4.925, -7.102], rot_deg = [18.741, 0.000, 0.000], grains = true, ground = false },
+]
+
+[[body]]
+name = "boom"
+part = "sm_boom"
+mass = 6000
+center_of_mass = [-0.223, 2.600, 4.200]
+shape = [
+  { box = [0.350, 0.050, 3.175], at = [-0.223, 1.650, 4.775], grains = true, ground = false },
+  { box = [0.040, 0.200, 3.175], at = [0.087, 1.900, 4.775], grains = true, ground = false },
+  { box = [0.040, 0.200, 0.100], at = [-0.533, 1.900, 7.850], grains = true, ground = false },
+  { box = [0.040, 0.200, 2.240], at = [-0.533, 1.900, 3.840], grains = true, ground = false },
+  { box = [0.350, 0.500, 0.040], at = [-0.223, 2.200, 7.910], grains = true, ground = false },
+  { box = [0.040, 0.300, 2.700], at = [0.087, 2.400, 5.250], grains = true, ground = false },
+  { box = [0.040, 0.300, 0.100], at = [-0.533, 2.400, 7.850], grains = true, ground = false },
+  { box = [0.040, 0.300, 1.765], at = [-0.533, 2.400, 4.315], grains = true, ground = false },
+  { box = [0.040, 0.060, 0.835], at = [-0.533, 1.760, 6.915], grains = true, ground = false },
+  { box = [0.040, 0.155, 1.075], at = [0.087, 2.855, 6.875], grains = true, ground = false },
+  { box = [0.350, 0.155, 0.040], at = [-0.223, 2.855, 7.910], grains = true, ground = false },
+  { box = [0.040, 0.155, 1.115], at = [-0.533, 2.855, 6.835], grains = true, ground = false },
+  { box = [0.350, 0.155, 0.040], at = [-0.223, 2.855, 5.760], grains = true, ground = false },
+  { box = [0.350, 0.030, 2.100], at = [-0.223, 2.730, 3.700], grains = true, ground = false },
+  { box = [0.350, 0.170, 0.030], at = [-0.223, 2.930, 1.630], grains = true, ground = false },
+  { box = [0.440, 0.040, 1.100], at = [-0.313, 3.050, 6.850], grains = true, ground = false },
+  { box = [0.450, 0.114, 0.030], at = [-1.223, 2.078, 7.904], rot_deg = [19.583, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.114, 0.030], at = [-1.223, 2.254, 7.949], rot_deg = [8.750, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.114, 0.030], at = [-1.223, 2.435, 7.959], rot_deg = [-2.083, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.114, 0.030], at = [-1.223, 2.615, 7.936], rot_deg = [-12.917, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.114, 0.030], at = [-1.223, 2.787, 7.879], rot_deg = [-23.750, 0.000, 0.000], grains = true, ground = false },
+  { box = [0.450, 0.114, 0.030], at = [-1.223, 2.945, 7.790], rot_deg = [-34.583, 0.000, 0.000], grains = true, ground = false },
+]
+
+[[body]]
+name = "wheel_h1"
+part = "nul_wheel_h1"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h2"
+part = "nul_wheel_h2"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h3"
+part = "nul_wheel_h3"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h4"
+part = "nul_wheel_h4"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h5"
+part = "nul_wheel_h5"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h6"
+part = "nul_wheel_h6"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h7"
+part = "nul_wheel_h7"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h8"
+part = "nul_wheel_h8"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h9"
+part = "nul_wheel_h9"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h10"
+part = "nul_wheel_h10"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel_h11"
+part = "nul_wheel_h11"
+mass = 818
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 6000, 6000]   # v2: as hard to turn as the wheel (v1's light links, 250 kg, shook the 16-joint chain)
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-1.223, 2.400, 7.000] }]
+
+[[body]]
+name = "wheel"
+part = "sm_wheel"
+mass = 3000
+center_of_mass = [-1.223, 2.400, 7.000]
+inertia = [6000, 3500, 3500]
+shape = [
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 2.400, 8.250], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 2.827, 8.407], rot_deg = [-16.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 2.763, 8.196], rot_deg = [-16.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 2.763, 8.196], rot_deg = [-16.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 3.284, 7.884], rot_deg = [-45.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 3.696, 7.693], rot_deg = [-61.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 3.502, 7.589], rot_deg = [-61.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 3.502, 7.589], rot_deg = [-61.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 3.650, 7.000], rot_deg = [-90.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 3.807, 6.573], rot_deg = [-106.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 3.596, 6.637], rot_deg = [-106.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 3.596, 6.637], rot_deg = [-106.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 3.284, 6.116], rot_deg = [-135.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 3.093, 5.704], rot_deg = [-151.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 2.989, 5.898], rot_deg = [-151.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 2.989, 5.898], rot_deg = [-151.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 2.400, 5.750], rot_deg = [-180.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 1.973, 5.593], rot_deg = [-196.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 2.037, 5.804], rot_deg = [-196.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 2.037, 5.804], rot_deg = [-196.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 1.516, 6.116], rot_deg = [-225.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 1.104, 6.307], rot_deg = [-241.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 1.298, 6.411], rot_deg = [-241.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 1.298, 6.411], rot_deg = [-241.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 1.150, 7.000], rot_deg = [-270.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 0.993, 7.427], rot_deg = [-286.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 1.204, 7.363], rot_deg = [-286.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 1.204, 7.363], rot_deg = [-286.875, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.030, 0.250], at = [-1.223, 1.516, 7.884], rot_deg = [-315.000, 0.000, 0.000], grains = true },
+  { box = [0.450, 0.435, 0.030], at = [-1.223, 1.707, 8.296], rot_deg = [-331.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-1.643, 1.811, 8.102], rot_deg = [-331.875, 0.000, 0.000], grains = true },
+  { box = [0.030, 0.363, 0.250], at = [-0.803, 1.811, 8.102], rot_deg = [-331.875, 0.000, 0.000], grains = true },
+]
+cut = { sharpness = 0.03 }
+
+[[body]]
+name = "chute"
+part = "sm_chute"
+mass = 150
+friction = 0.05   # slick, so dirt does not stall on it (v4)
+center_of_mass = [-1.058, 2.410, 7.150]
+inertia = [200, 200, 200]
+shape = [
+  { box = [0.817, 0.030, 0.600], at = [-1.080, 2.389, 7.150], rot_deg = [0.000, 0.000, -46.240], grains = true, ground = false },
+  { box = [0.541, 0.250, 0.030], at = [-1.068, 2.782, 6.520], rot_deg = [0.000, 0.000, -46.240], grains = true, ground = false },
+  { box = [0.541, 0.250, 0.030], at = [-1.068, 2.782, 7.780], rot_deg = [0.000, 0.000, -46.240], grains = true, ground = false },
+  { box = [0.030, 0.250, 0.600], at = [-1.442, 3.173, 7.150], rot_deg = [0.000, 0.000, -46.240], grains = true, ground = false },
+  { box = [0.592, 0.030, 0.175], at = [-0.924, 2.227, 6.315], rot_deg = [0.000, 0.000, -46.240], grains = true, ground = false },
+  { box = [0.316, 0.250, 0.030], at = [-0.913, 2.620, 6.110], rot_deg = [0.000, 0.000, -46.240], grains = true, ground = false },
+  { box = [0.218, 0.432, 0.030], at = [-0.717, 2.152, 7.780], grains = true, ground = false },
+  { box = [0.218, 0.432, 0.030], at = [-0.717, 2.152, 6.110], grains = true, ground = false },
+]
+
+[[body]]
+name = "rake_lift_a"
+part = "nul_rake_lift_a"
+mass = 300
+center_of_mass = [-0.223, 2.000, 4.775]
+inertia = [3000, 3000, 3000]
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-0.223, 2.000, 4.775] }]
+
+[[body]]
+name = "rake_a"
+part = "nul_rake_a"
+mass = 400
+center_of_mass = [-0.223, 1.880, 4.775]
+inertia = [4000, 4000, 1000]
+friction = 0.02   # nearly slick: a lifting paddle slides up past the dirt instead of dragging it along
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 7.850], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 6.950], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 6.050], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 5.150], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 4.250], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 3.350], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 2.450], grains = true },
+]
+
+[[body]]
+name = "rake_lift_b"
+part = "nul_rake_lift_b"
+mass = 300
+center_of_mass = [-0.223, 2.000, 4.775]
+inertia = [3000, 3000, 3000]
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-0.223, 2.000, 4.775] }]
+
+[[body]]
+name = "rake_b"
+part = "nul_rake_b"
+mass = 400
+center_of_mass = [-0.223, 1.880, 4.775]
+inertia = [4000, 4000, 1000]
+friction = 0.02   # nearly slick: a lifting paddle slides up past the dirt instead of dragging it along
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 7.400], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 6.500], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 5.600], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 4.700], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 3.800], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 2.900], grains = true },
+  { box = [0.270, 0.160, 0.040], at = [-0.223, 1.880, 2.000], grains = true },
+]
+
+[[body]]
+name = "rake_lift_c"
+part = "nul_rake_lift_c"
+mass = 300
+center_of_mass = [-0.223, 3.208, -2.354]
+inertia = [3000, 3000, 3000]
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-0.223, 3.208, -2.354] }]
+
+[[body]]
+name = "rake_c"
+part = "nul_rake_c"
+mass = 400
+center_of_mass = [-0.223, 3.095, -2.392]
+inertia = [4000, 4000, 1000]
+friction = 0.02   # nearly slick: a lifting paddle slides up past the dirt instead of dragging it along
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 1.651, 1.863], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 1.940, 1.011], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.229, 0.159], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.518, -0.694], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.807, -1.546], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.097, -2.398], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.386, -3.251], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.675, -4.103], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.964, -4.955], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 4.253, -5.807], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 4.542, -6.660], rot_deg = [18.741, 0.000, 0.000], grains = true },
+]
+
+[[body]]
+name = "rake_lift_d"
+part = "nul_rake_lift_d"
+mass = 300
+center_of_mass = [-0.223, 3.208, -2.354]
+inertia = [3000, 3000, 3000]
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-0.223, 3.208, -2.354] }]
+
+[[body]]
+name = "rake_d"
+part = "nul_rake_d"
+mass = 400
+center_of_mass = [-0.223, 3.095, -2.392]
+inertia = [4000, 4000, 1000]
+friction = 0.02   # nearly slick: a lifting paddle slides up past the dirt instead of dragging it along
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 1.795, 1.437], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.085, 0.585], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.374, -0.268], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.663, -1.120], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 2.952, -1.972], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.241, -2.824], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.530, -3.677], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 3.820, -4.529], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 4.109, -5.381], rot_deg = [18.741, 0.000, 0.000], grains = true },
+  { box = [0.370, 0.160, 0.040], at = [-0.223, 4.398, -6.234], rot_deg = [18.741, 0.000, 0.000], grains = true },
+]
+
+[[body]]
+name = "slew_ring"
+part = "slew_ring"
+mass = 300
+center_of_mass = [0.000, 1.070, 0.000]
+inertia = [20000, 60000, 20000]
+shape = [{ ground = false, box = [0.300, 0.030, 0.300], at = [0.000, 1.030, 0.000] }]
+
+[[body]]
+name = "leg_fl_arm"
+part = "sm_leg_fl_arm"
+mass = 120
+center_of_mass = [2.000, 0.900, 2.700]
+inertia = [1200, 1200, 1200]
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [2.000, 0.900, 2.700] }]
+
+[[body]]
+name = "leg_fl"
+part = "sm_leg_fl"
+mass = 300
+center_of_mass = [2.000, 0.900, 1.835]
+inertia = [2500, 2500, 2500]
+friction = 0.9
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { ground = true, box = [0.070, 0.080, 0.705], at = [2.000, 0.900, 1.835] },
+  { box = [0.210, 0.035, 0.210], at = [2.000, 0.815, 1.057], rot_deg = [31.843, 0.000, 0.000], ground = true },
+]
+
+[[body]]
+name = "leg_fr_arm"
+part = "sm_leg_fr_arm"
+mass = 120
+center_of_mass = [-2.000, 0.900, 2.700]
+inertia = [1200, 1200, 1200]
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-2.000, 0.900, 2.700] }]
+
+[[body]]
+name = "leg_fr"
+part = "sm_leg_fr"
+mass = 300
+center_of_mass = [-2.000, 0.900, 1.835]
+inertia = [2500, 2500, 2500]
+friction = 0.9
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { ground = true, box = [0.070, 0.080, 0.705], at = [-2.000, 0.900, 1.835] },
+  { box = [0.210, 0.035, 0.210], at = [-2.000, 0.815, 1.057], rot_deg = [31.843, 0.000, 0.000], ground = true },
+]
+
+[[body]]
+name = "leg_rl_arm"
+part = "sm_leg_rl_arm"
+mass = 120
+center_of_mass = [2.000, 0.900, -2.700]
+inertia = [1200, 1200, 1200]
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [2.000, 0.900, -2.700] }]
+
+[[body]]
+name = "leg_rl"
+part = "sm_leg_rl"
+mass = 300
+center_of_mass = [2.000, 0.900, -1.835]
+inertia = [2500, 2500, 2500]
+friction = 0.9
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { ground = true, box = [0.070, 0.080, 0.705], at = [2.000, 0.900, -1.835] },
+  { box = [0.210, 0.035, 0.210], at = [2.000, 0.815, -1.057], rot_deg = [-31.843, 0.000, 0.000], ground = true },
+]
+
+[[body]]
+name = "leg_rr_arm"
+part = "sm_leg_rr_arm"
+mass = 120
+center_of_mass = [-2.000, 0.900, -2.700]
+inertia = [1200, 1200, 1200]
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [-2.000, 0.900, -2.700] }]
+
+[[body]]
+name = "leg_rr"
+part = "sm_leg_rr"
+mass = 300
+center_of_mass = [-2.000, 0.900, -1.835]
+inertia = [2500, 2500, 2500]
+friction = 0.9
+solver = { velocity_steps = 30, position_steps = 10 }
+shape = [
+  { ground = true, box = [0.070, 0.080, 0.705], at = [-2.000, 0.900, -1.835] },
+  { box = [0.210, 0.035, 0.210], at = [-2.000, 0.815, -1.057], rot_deg = [-31.843, 0.000, 0.000], ground = true },
+]
+
+[[joint]]
+name = "slew"
+kind = "hinge"
+parent = "chassis"
+child = "slew_ring"
+at = [0.000, 1.070, 0.000]
+axis = [0.000, 1.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "slew2"
+kind = "hinge"
+parent = "slew_ring"
+child = "house"
+at = [0.000, 1.070, 0.000]
+axis = [0.000, 1.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "boom"
+kind = "hinge"
+parent = "house"
+child = "boom"
+at = [-0.223, 1.650, 1.600]
+axis = [-1.000, 0.000, 0.000]
+min_deg = -20.0
+max_deg = 15.0
+
+[[joint]]
+name = "w1"
+kind = "hinge"
+parent = "boom"
+child = "wheel_h1"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w2"
+kind = "hinge"
+parent = "wheel_h1"
+child = "wheel_h2"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w3"
+kind = "hinge"
+parent = "wheel_h2"
+child = "wheel_h3"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w4"
+kind = "hinge"
+parent = "wheel_h3"
+child = "wheel_h4"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w5"
+kind = "hinge"
+parent = "wheel_h4"
+child = "wheel_h5"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w6"
+kind = "hinge"
+parent = "wheel_h5"
+child = "wheel_h6"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w7"
+kind = "hinge"
+parent = "wheel_h6"
+child = "wheel_h7"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w8"
+kind = "hinge"
+parent = "wheel_h7"
+child = "wheel_h8"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w9"
+kind = "hinge"
+parent = "wheel_h8"
+child = "wheel_h9"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w10"
+kind = "hinge"
+parent = "wheel_h9"
+child = "wheel_h10"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w11"
+kind = "hinge"
+parent = "wheel_h10"
+child = "wheel_h11"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "w12"
+kind = "hinge"
+parent = "wheel_h11"
+child = "wheel"
+at = [-1.223, 2.400, 7.000]
+axis = [1.000, 0.000, 0.000]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "chute"
+kind = "hinge"
+parent = "boom"
+child = "chute"
+at = [-1.058, 2.410, 7.150]
+axis = [0.000, 0.000, 1.000]
+min_deg = -0.5
+max_deg = 0.5
+
+[[joint]]
+name = "rake_lift_a"
+kind = "slider"
+parent = "boom"
+child = "rake_lift_a"
+at = [-0.223, 1.700, 4.775]
+axis = [0.000, 1.000, 0.000]
+min = -0.02
+max = 0.55
+
+[[joint]]
+name = "rake_a"
+kind = "slider"
+parent = "rake_lift_a"
+child = "rake_a"
+at = [-0.223, 1.700, 4.775]
+axis = [0.000, 0.000, -1.000]
+min = -0.02
+max = 0.74
+
+[[joint]]
+name = "rake_lift_b"
+kind = "slider"
+parent = "boom"
+child = "rake_lift_b"
+at = [-0.223, 1.700, 4.775]
+axis = [0.000, 1.000, 0.000]
+min = -0.02
+max = 0.55
+
+[[joint]]
+name = "rake_b"
+kind = "slider"
+parent = "rake_lift_b"
+child = "rake_b"
+at = [-0.223, 1.700, 4.775]
+axis = [0.000, 0.000, -1.000]
+min = -0.02
+max = 0.74
+
+[[joint]]
+name = "rake_lift_c"
+kind = "slider"
+parent = "house"
+child = "rake_lift_c"
+at = [-0.223, 2.924, -2.450]
+axis = [0.000, 0.947, 0.321]
+min = -0.02
+max = 0.55
+
+[[joint]]
+name = "rake_c"
+kind = "slider"
+parent = "rake_lift_c"
+child = "rake_c"
+at = [-0.223, 2.924, -2.450]
+axis = [0.000, 0.321, -0.947]
+min = -0.02
+max = 0.74
+
+[[joint]]
+name = "rake_lift_d"
+kind = "slider"
+parent = "house"
+child = "rake_lift_d"
+at = [-0.223, 2.924, -2.450]
+axis = [0.000, 0.947, 0.321]
+min = -0.02
+max = 0.55
+
+[[joint]]
+name = "rake_d"
+kind = "slider"
+parent = "rake_lift_d"
+child = "rake_d"
+at = [-0.223, 2.924, -2.450]
+axis = [0.000, 0.321, -0.947]
+min = -0.02
+max = 0.74
+
+[[joint]]
+name = "leg_fl_swing"
+kind = "hinge"
+parent = "chassis"
+child = "leg_fl_arm"
+at = [2.000, 0.900, 2.700]
+axis = [0.000, -1.000, 0.000]
+min_deg = 0
+max_deg = 135.0
+
+[[joint]]
+name = "leg_fl_tilt"
+kind = "hinge"
+parent = "leg_fl_arm"
+child = "leg_fl"
+at = [2.000, 0.900, 2.560]
+axis = [-1.000, 0.000, 0.000]
+min_deg = 0
+max_deg = 45.0
+
+[[joint]]
+name = "leg_fr_swing"
+kind = "hinge"
+parent = "chassis"
+child = "leg_fr_arm"
+at = [-2.000, 0.900, 2.700]
+axis = [0.000, 1.000, 0.000]
+min_deg = 0
+max_deg = 135.0
+
+[[joint]]
+name = "leg_fr_tilt"
+kind = "hinge"
+parent = "leg_fr_arm"
+child = "leg_fr"
+at = [-2.000, 0.900, 2.560]
+axis = [-1.000, 0.000, 0.000]
+min_deg = 0
+max_deg = 45.0
+
+[[joint]]
+name = "leg_rl_swing"
+kind = "hinge"
+parent = "chassis"
+child = "leg_rl_arm"
+at = [2.000, 0.900, -2.700]
+axis = [0.000, 1.000, 0.000]
+min_deg = 0
+max_deg = 135.0
+
+[[joint]]
+name = "leg_rl_tilt"
+kind = "hinge"
+parent = "leg_rl_arm"
+child = "leg_rl"
+at = [2.000, 0.900, -2.560]
+axis = [1.000, 0.000, 0.000]
+min_deg = 0
+max_deg = 45.0
+
+[[joint]]
+name = "leg_rr_swing"
+kind = "hinge"
+parent = "chassis"
+child = "leg_rr_arm"
+at = [-2.000, 0.900, -2.700]
+axis = [0.000, -1.000, 0.000]
+min_deg = 0
+max_deg = 135.0
+
+[[joint]]
+name = "leg_rr_tilt"
+kind = "hinge"
+parent = "leg_rr_arm"
+child = "leg_rr"
+at = [-2.000, 0.900, -2.560]
+axis = [1.000, 0.000, 0.000]
+min_deg = 0
+max_deg = 45.0
+
+[[ram]]
+name = "slew"
+joint = "slew"
+pump = "pump"
+rate_deg = 31
+relief = 900000
+
+[[ram]]
+name = "slew2"
+joint = "slew2"
+pump = "pump"
+rate_deg = 31
+relief = 900000
+
+[[ram]]
+name = "boom"
+joint = "boom"
+pump = "pump"
+rate_deg = 8
+relief = 2500000
+
+[[ram]]
+name = "w1"
+joint = "w1"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w2"
+joint = "w2"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w3"
+joint = "w3"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w4"
+joint = "w4"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w5"
+joint = "w5"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w6"
+joint = "w6"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w7"
+joint = "w7"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w8"
+joint = "w8"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w9"
+joint = "w9"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w10"
+joint = "w10"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w11"
+joint = "w11"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "w12"
+joint = "w12"
+pump = "pump"
+rate_deg = 120
+relief = 1500000
+
+[[ram]]
+name = "rake_lift_a"
+joint = "rake_lift_a"
+pump = "pump"
+rate = 10.0
+relief = 200000
+
+[[ram]]
+name = "rake_a"
+joint = "rake_a"
+pump = "pump"
+rate = 9.0
+relief = 200000
+
+[[ram]]
+name = "rake_lift_b"
+joint = "rake_lift_b"
+pump = "pump"
+rate = 10.0
+relief = 200000
+
+[[ram]]
+name = "rake_b"
+joint = "rake_b"
+pump = "pump"
+rate = 9.0
+relief = 200000
+
+[[ram]]
+name = "rake_lift_c"
+joint = "rake_lift_c"
+pump = "pump"
+rate = 10.0
+relief = 200000
+
+[[ram]]
+name = "rake_c"
+joint = "rake_c"
+pump = "pump"
+rate = 9.0
+relief = 200000
+
+[[ram]]
+name = "rake_lift_d"
+joint = "rake_lift_d"
+pump = "pump"
+rate = 10.0
+relief = 200000
+
+[[ram]]
+name = "rake_d"
+joint = "rake_d"
+pump = "pump"
+rate = 9.0
+relief = 200000
+
+[[ram]]
+name = "leg_fl_swing"
+joint = "leg_fl_swing"
+pump = "pump"
+rate_deg = 90.0
+relief = 300000
+
+[[ram]]
+name = "leg_fl_tilt"
+joint = "leg_fl_tilt"
+pump = "pump"
+rate_deg = 36.0
+relief = 190000
+
+[[ram]]
+name = "leg_fr_swing"
+joint = "leg_fr_swing"
+pump = "pump"
+rate_deg = 90.0
+relief = 300000
+
+[[ram]]
+name = "leg_fr_tilt"
+joint = "leg_fr_tilt"
+pump = "pump"
+rate_deg = 36.0
+relief = 190000
+
+[[ram]]
+name = "leg_rl_swing"
+joint = "leg_rl_swing"
+pump = "pump"
+rate_deg = 90.0
+relief = 300000
+
+[[ram]]
+name = "leg_rl_tilt"
+joint = "leg_rl_tilt"
+pump = "pump"
+rate_deg = 36.0
+relief = 190000
+
+[[ram]]
+name = "leg_rr_swing"
+joint = "leg_rr_swing"
+pump = "pump"
+rate_deg = 90.0
+relief = 300000
+
+[[ram]]
+name = "leg_rr_tilt"
+joint = "leg_rr_tilt"
+pump = "pump"
+rate_deg = 36.0
+relief = 190000
+
+[[track_pair]]
+name = "tracks"
+x = 1.3
+axle_y = 0.38
+radius = 0.38
+width = 0.9
+stations = 7
+spacing = 0.66
+keyed = 1.0
+shear_gain = 1
+wear = 3
+flat_length = 0.66
+longitudinal_friction = 2.25
+lateral_friction = 0.85
+rolling_resistance = 0.05
+compact_depth = 0.6
+
+[[seat]]
+name = "seat"
+body = "boom"
+part = "cab_seat_sprung"
+eye = [0.836, 4.002, 5.988]
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+fov_deg = 80
+
+# v27: the seated driver. Each hand holds a part at its mark: the model has a part <part>_grip on each stick.
+# v28: clip is the figure's seated pose (the game refused v27 with "clip is missing"); the feet rest on the pedals.
+[[driver]]
+seat = "seat"
+on = "cab_seat_sprung"
+clip = "Sit"
+feet = [{ part = "cab_pedal_l", mark = "face" }, { part = "cab_pedal_r", mark = "face" }]
+hands = [{ part = "cab_stick_l", mark = "grip" }, { part = "cab_stick_r", mark = "grip" }]
+
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 1.0
+idle_rpm = 900
+rated_rpm = 1900
+power = 480000
+governor = { range = "range.position", range_rpm = [1500, 1500], demand = "pump.ask", load_rpm = 400, demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "track_left.value"
+right = "track_right.value"
+range = { share = "range.value" }
+rimpull = 1900000
+top_speed = 3.6
+stroke_s = 0.5
+brake_rise_s = 0.1
+pivot_speed = 1.0
+turn_speed = 0.65
+
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [0.720, 0.740, 1.250]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [-0.720, 0.740, 1.250]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [0.720, 0.740, -1.250]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [-0.720, 0.740, -1.250]
+through = [1.0, 0.0, 0.0]
+
+[[control]]
+name = "horn"
+kind = "hold"
+label = "Horn"
+key = "M"
+pad = "d-pad right"
+
+[[control]]
+name = "track_left"
+kind = "axis"
+label = "Left track"
+key = ["Up / Down", "Right / Left"]
+pad = "LT / LB"
+stick = "left button 1 / left button 2"
+
+[[control]]
+name = "track_right"
+kind = "axis"
+label = "Right track"
+key = ["Up / Down", "Left / Right"]
+pad = "RT / RB"
+stick = "right button 1 / right button 2"
+
+[[control]]
+name = "boom_ctl"
+kind = "axis"
+label = "Boom"
+ends = ["lower", "raise"]
+key = "W / S"
+pad = "RS click + RS y"
+stick = "right y"
+
+[[control]]
+name = "swing_ctl"
+kind = "axis"
+label = "Swing"
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "bucket_ctl"
+kind = "hold"
+label = "Wheel on / off"
+key = "LMB"
+
+[[control]]
+name = "legs_ctl"
+kind = "press"
+label = "Stabilizers down / up"
+key = "J"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.5, 0.75]
+start = 0
+
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+samples = [{ file = "sm_engine_low.wav", rpm = 950 }, { file = "sm_engine_mid.wav", rpm = 1400 }, { file = "sm_engine_high.wav", rpm = 1750 }]
+gain = 0.25
+load_lift = 0.45
+sample_gain = 1.5
+sample_load_db = 0.0
+start = { file = "sm_engine_start.wav", gain = 1.5, fade_s = 0.5 }
+
+[[pump_voice]]
+pump = "pump"
+relief = { file = "sm_hiss.wav", gain = 0.275 }
+whine = true
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["sm_track_hit_5.wav", "sm_track_hit_6.wav", "sm_track_hit_7.wav", "sm_track_hit_8.wav"]
+beds = [{ file = "sm_track_bed.wav", speed = 1.5 }]
+hit_gain = 1.0
+bed_gain = 2.0
+bed_stretch = 1.25
+full_speed = 1.5
+pick_spread = 0.35
+pitch_spread = 0.075
+level_spread_db = 2.0
+asphalt_hz = 20000
+dirt_hz = 5000
+grass_hz = 4500
+gravel_hz = 8000
+mud_hz = 2500
+snow_hz = 3000
+asphalt_gain = 2.0
+gravel_gain = 1.4
+
+[[klonk]]
+name = "klonk"
+files = ["sm_klonk_1.wav", "sm_klonk_2.wav", "sm_klonk_3.wav", "sm_klonk_4.wav", "sm_klonk_5.wav"]
+spread = 0.35
+rattle_s = 0.12
+gain = 2.0
+pitch = 0.2
+
+[[horn]]
+control = "horn"
+file = "sm_horn.wav"
+release_s = 2.80

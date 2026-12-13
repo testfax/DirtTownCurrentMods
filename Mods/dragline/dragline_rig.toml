@@ -1,0 +1,714 @@
+[path]
+points = [[-3.4631, 0.0513], [-3.0986, 0.0513], [-2.7340, 0.0513], [-2.3695, 0.0513], [-2.0050, 0.0513], [-1.6404, 0.0513], [-1.2759, 0.0513], [-0.9113, 0.0513], [-0.5468, 0.0513], [-0.1823, 0.0513], [0.1823, 0.0513], [0.5468, 0.0513], [0.9113, 0.0513], [1.2759, 0.0513], [1.6404, 0.0513], [2.0050, 0.0513], [2.3695, 0.0513], [2.7340, 0.0513], [3.0986, 0.0513], [3.4631, 0.1179], [3.7185, 0.1863], [3.9055, 0.3732], [3.9739, 0.6287], [3.9055, 0.8841], [3.7185, 1.0711], [3.4631, 1.1395], [3.0988, 1.1527], [2.7345, 1.1660], [2.3702, 1.1791], [2.0059, 1.1924], [1.6416, 1.2056], [1.2773, 1.2188], [0.9130, 1.2302], [0.5482, 1.2302], [0.1836, 1.2302], [-0.1811, 1.2302], [-0.5459, 1.2302], [-0.9106, 1.2294], [-1.2752, 1.2234], [-1.6398, 1.2176], [-2.0045, 1.2116], [-2.3691, 1.2056], [-2.7338, 1.1998], [-3.0984, 1.1938], [-3.4631, 1.1878], [-3.7306, 1.1162], [-3.9264, 0.9204], [-3.9980, 0.6529], [-3.9264, 0.3853], [-3.7306, 0.1895]]
+length = 17.1326
+[[track]]
+node = "shoe_l_00"
+side = 1
+phase_m = 0.0000
+[[track]]
+node = "shoe_l_01"
+side = 1
+phase_m = 0.3415
+[[track]]
+node = "shoe_l_02"
+side = 1
+phase_m = 0.6830
+[[track]]
+node = "shoe_l_03"
+side = 1
+phase_m = 1.0245
+[[track]]
+node = "shoe_l_04"
+side = 1
+phase_m = 1.3660
+[[track]]
+node = "shoe_l_05"
+side = 1
+phase_m = 1.7075
+[[track]]
+node = "shoe_l_06"
+side = 1
+phase_m = 2.0490
+[[track]]
+node = "shoe_l_07"
+side = 1
+phase_m = 2.3906
+[[track]]
+node = "shoe_l_08"
+side = 1
+phase_m = 2.7321
+[[track]]
+node = "shoe_l_09"
+side = 1
+phase_m = 3.0736
+[[track]]
+node = "shoe_l_10"
+side = 1
+phase_m = 3.4151
+[[track]]
+node = "shoe_l_11"
+side = 1
+phase_m = 3.7566
+[[track]]
+node = "shoe_l_12"
+side = 1
+phase_m = 4.0981
+[[track]]
+node = "shoe_l_13"
+side = 1
+phase_m = 4.4396
+[[track]]
+node = "shoe_l_14"
+side = 1
+phase_m = 4.7811
+[[track]]
+node = "shoe_l_15"
+side = 1
+phase_m = 5.1226
+[[track]]
+node = "shoe_l_16"
+side = 1
+phase_m = 5.4641
+[[track]]
+node = "shoe_l_17"
+side = 1
+phase_m = 5.8056
+[[track]]
+node = "shoe_l_18"
+side = 1
+phase_m = 6.1471
+[[track]]
+node = "shoe_l_19"
+side = 1
+phase_m = 6.4988
+[[track]]
+node = "shoe_l_20"
+side = 1
+phase_m = 6.8334
+[[track]]
+node = "shoe_l_21"
+side = 1
+phase_m = 7.1682
+[[track]]
+node = "shoe_l_22"
+side = 1
+phase_m = 7.5029
+[[track]]
+node = "shoe_l_23"
+side = 1
+phase_m = 7.8376
+[[track]]
+node = "shoe_l_24"
+side = 1
+phase_m = 8.1723
+[[track]]
+node = "shoe_l_25"
+side = 1
+phase_m = 8.5069
+[[track]]
+node = "shoe_l_26"
+side = 1
+phase_m = 8.8486
+[[track]]
+node = "shoe_l_27"
+side = 1
+phase_m = 9.1903
+[[track]]
+node = "shoe_l_28"
+side = 1
+phase_m = 9.5320
+[[track]]
+node = "shoe_l_29"
+side = 1
+phase_m = 9.8737
+[[track]]
+node = "shoe_l_30"
+side = 1
+phase_m = 10.2153
+[[track]]
+node = "shoe_l_31"
+side = 1
+phase_m = 10.5570
+[[track]]
+node = "shoe_l_32"
+side = 1
+phase_m = 10.8986
+[[track]]
+node = "shoe_l_33"
+side = 1
+phase_m = 11.2404
+[[track]]
+node = "shoe_l_34"
+side = 1
+phase_m = 11.5820
+[[track]]
+node = "shoe_l_35"
+side = 1
+phase_m = 11.9238
+[[track]]
+node = "shoe_l_36"
+side = 1
+phase_m = 12.2654
+[[track]]
+node = "shoe_l_37"
+side = 1
+phase_m = 12.6070
+[[track]]
+node = "shoe_l_38"
+side = 1
+phase_m = 12.9488
+[[track]]
+node = "shoe_l_39"
+side = 1
+phase_m = 13.2904
+[[track]]
+node = "shoe_l_40"
+side = 1
+phase_m = 13.6321
+[[track]]
+node = "shoe_l_41"
+side = 1
+phase_m = 13.9738
+[[track]]
+node = "shoe_l_42"
+side = 1
+phase_m = 14.3155
+[[track]]
+node = "shoe_l_43"
+side = 1
+phase_m = 14.6572
+[[track]]
+node = "shoe_l_44"
+side = 1
+phase_m = 14.9989
+[[track]]
+node = "shoe_l_45"
+side = 1
+phase_m = 15.3493
+[[track]]
+node = "shoe_l_46"
+side = 1
+phase_m = 15.7000
+[[track]]
+node = "shoe_l_47"
+side = 1
+phase_m = 16.0505
+[[track]]
+node = "shoe_l_48"
+side = 1
+phase_m = 16.4010
+[[track]]
+node = "shoe_l_49"
+side = 1
+phase_m = 16.7515
+[[track]]
+node = "shoe_r_00"
+side = -1
+phase_m = 0.0000
+[[track]]
+node = "shoe_r_01"
+side = -1
+phase_m = 0.3415
+[[track]]
+node = "shoe_r_02"
+side = -1
+phase_m = 0.6830
+[[track]]
+node = "shoe_r_03"
+side = -1
+phase_m = 1.0245
+[[track]]
+node = "shoe_r_04"
+side = -1
+phase_m = 1.3660
+[[track]]
+node = "shoe_r_05"
+side = -1
+phase_m = 1.7075
+[[track]]
+node = "shoe_r_06"
+side = -1
+phase_m = 2.0490
+[[track]]
+node = "shoe_r_07"
+side = -1
+phase_m = 2.3906
+[[track]]
+node = "shoe_r_08"
+side = -1
+phase_m = 2.7321
+[[track]]
+node = "shoe_r_09"
+side = -1
+phase_m = 3.0736
+[[track]]
+node = "shoe_r_10"
+side = -1
+phase_m = 3.4151
+[[track]]
+node = "shoe_r_11"
+side = -1
+phase_m = 3.7566
+[[track]]
+node = "shoe_r_12"
+side = -1
+phase_m = 4.0981
+[[track]]
+node = "shoe_r_13"
+side = -1
+phase_m = 4.4396
+[[track]]
+node = "shoe_r_14"
+side = -1
+phase_m = 4.7811
+[[track]]
+node = "shoe_r_15"
+side = -1
+phase_m = 5.1226
+[[track]]
+node = "shoe_r_16"
+side = -1
+phase_m = 5.4641
+[[track]]
+node = "shoe_r_17"
+side = -1
+phase_m = 5.8056
+[[track]]
+node = "shoe_r_18"
+side = -1
+phase_m = 6.1471
+[[track]]
+node = "shoe_r_19"
+side = -1
+phase_m = 6.4988
+[[track]]
+node = "shoe_r_20"
+side = -1
+phase_m = 6.8334
+[[track]]
+node = "shoe_r_21"
+side = -1
+phase_m = 7.1682
+[[track]]
+node = "shoe_r_22"
+side = -1
+phase_m = 7.5029
+[[track]]
+node = "shoe_r_23"
+side = -1
+phase_m = 7.8376
+[[track]]
+node = "shoe_r_24"
+side = -1
+phase_m = 8.1723
+[[track]]
+node = "shoe_r_25"
+side = -1
+phase_m = 8.5069
+[[track]]
+node = "shoe_r_26"
+side = -1
+phase_m = 8.8486
+[[track]]
+node = "shoe_r_27"
+side = -1
+phase_m = 9.1903
+[[track]]
+node = "shoe_r_28"
+side = -1
+phase_m = 9.5320
+[[track]]
+node = "shoe_r_29"
+side = -1
+phase_m = 9.8737
+[[track]]
+node = "shoe_r_30"
+side = -1
+phase_m = 10.2153
+[[track]]
+node = "shoe_r_31"
+side = -1
+phase_m = 10.5570
+[[track]]
+node = "shoe_r_32"
+side = -1
+phase_m = 10.8986
+[[track]]
+node = "shoe_r_33"
+side = -1
+phase_m = 11.2404
+[[track]]
+node = "shoe_r_34"
+side = -1
+phase_m = 11.5820
+[[track]]
+node = "shoe_r_35"
+side = -1
+phase_m = 11.9238
+[[track]]
+node = "shoe_r_36"
+side = -1
+phase_m = 12.2654
+[[track]]
+node = "shoe_r_37"
+side = -1
+phase_m = 12.6070
+[[track]]
+node = "shoe_r_38"
+side = -1
+phase_m = 12.9488
+[[track]]
+node = "shoe_r_39"
+side = -1
+phase_m = 13.2904
+[[track]]
+node = "shoe_r_40"
+side = -1
+phase_m = 13.6321
+[[track]]
+node = "shoe_r_41"
+side = -1
+phase_m = 13.9738
+[[track]]
+node = "shoe_r_42"
+side = -1
+phase_m = 14.3155
+[[track]]
+node = "shoe_r_43"
+side = -1
+phase_m = 14.6572
+[[track]]
+node = "shoe_r_44"
+side = -1
+phase_m = 14.9989
+[[track]]
+node = "shoe_r_45"
+side = -1
+phase_m = 15.3493
+[[track]]
+node = "shoe_r_46"
+side = -1
+phase_m = 15.7000
+[[track]]
+node = "shoe_r_47"
+side = -1
+phase_m = 16.0505
+[[track]]
+node = "shoe_r_48"
+side = -1
+phase_m = 16.4010
+[[track]]
+node = "shoe_r_49"
+side = -1
+phase_m = 16.7515
+[[wheel]]
+node = "wheel_l_00"
+side = 1
+radius_m = 0.4594
+[[wheel]]
+node = "wheel_l_01"
+side = 1
+radius_m = 0.4836
+[[wheel]]
+node = "wheel_l_02"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_03"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_04"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_05"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_06"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_07"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_08"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_09"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_10"
+side = 1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_l_11"
+side = 1
+radius_m = 0.1451
+[[wheel]]
+node = "wheel_l_12"
+side = 1
+radius_m = 0.1451
+[[wheel]]
+node = "wheel_r_00"
+side = -1
+radius_m = 0.4594
+[[wheel]]
+node = "wheel_r_01"
+side = -1
+radius_m = 0.4836
+[[wheel]]
+node = "wheel_r_02"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_03"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_04"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_05"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_06"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_07"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_08"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_09"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_10"
+side = -1
+radius_m = 0.1693
+[[wheel]]
+node = "wheel_r_11"
+side = -1
+radius_m = 0.1451
+[[wheel]]
+node = "wheel_r_12"
+side = -1
+radius_m = 0.1451
+
+[[hose]]
+anchors = ["rope_arm", "hanger"]
+points = [[-0.04000, 17.24407, 17.63510], [0.04000, 4.40565, 17.63510]]
+weight_min = -0.040000
+weight_max = 0.040000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -17.244071, -17.635100, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -3.855650, -17.635100, 1]
+
+[[hose]]
+anchors = ["house", "cb_drag1_n"]
+points = [[-0.04100, 2.01500, 2.27500], [-0.03100, -0.61035, 1.32247]]
+weight_min = -0.041000
+weight_max = -0.031000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.390350, -0.000000, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, 0.610355, -1.322472, 1]
+
+[[hose]]
+anchors = ["cb_drag1_n", "cb_drag2_n"]
+points = [[-0.03300, -0.61035, 1.32247], [-0.02300, 1.33130, -1.08296]]
+weight_min = -0.033000
+weight_max = -0.023000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, 0.610355, -1.322472, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.331296, 1.082959, 1]
+
+[[hose]]
+anchors = ["cb_drag2_n", "cb_drag3_n"]
+points = [[-0.02500, 1.33130, -1.08296], [-0.01500, 1.04944, -2.52890]]
+weight_min = -0.025000
+weight_max = -0.015000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.331296, 1.082959, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.049445, 2.528905, 1]
+
+[[hose]]
+anchors = ["cb_drag3_n", "cb_drag4_n"]
+points = [[-0.01700, 1.04944, -2.52890], [-0.00700, 0.80759, -3.95328]]
+weight_min = -0.017000
+weight_max = -0.007000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.049445, 2.528905, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.807593, 3.953278, 1]
+
+[[hose]]
+anchors = ["cb_drag4_n", "cb_drag5_n"]
+points = [[-0.00900, 0.80759, -3.95328], [0.00100, 0.60574, -5.35642]]
+weight_min = -0.009000
+weight_max = 0.001000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.807593, 3.953278, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.605741, 5.356423, 1]
+
+[[hose]]
+anchors = ["cb_drag5_n", "cb_drag6_n"]
+points = [[-0.00100, 0.60574, -5.35642], [0.00900, 0.44389, -6.73869]]
+weight_min = -0.001000
+weight_max = 0.009000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.605741, 5.356423, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.443889, 6.738690, 1]
+
+[[hose]]
+anchors = ["cb_drag6_n", "cb_drag7_n"]
+points = [[0.00700, 0.44389, -6.73869], [0.01700, 0.32204, -8.10043]]
+weight_min = 0.007000
+weight_max = 0.017000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.443889, 6.738690, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.322038, 8.100432, 1]
+
+[[hose]]
+anchors = ["cb_drag7_n", "cb_drag8_n"]
+points = [[0.01500, 0.32204, -8.10043], [0.02500, 0.24019, -9.44201]]
+weight_min = 0.015000
+weight_max = 0.025000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.322038, 8.100432, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.240186, 9.442011, 1]
+
+[[hose]]
+anchors = ["cb_drag8_n", "cb_drag9_n"]
+points = [[0.02300, 0.24019, -9.44201], [0.03300, 0.19833, -10.76379]]
+weight_min = 0.023000
+weight_max = 0.033000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.240186, 9.442011, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.198334, 10.763793, 1]
+
+[[hose]]
+anchors = ["cb_drag9_n", "dl_bucket"]
+points = [[0.03100, 0.19833, -10.76379], [0.04100, 1.33498, 13.96010]]
+weight_min = 0.031000
+weight_max = 0.041000
+radius = 0.045
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -0.198334, 10.763793, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -3.855650, -17.635100, 1]
+
+[[hose]]
+anchors = ["house", "cb_hau1_n"]
+points = [[-0.49100, 10.61370, 0.09995], [-0.48150, 10.58513, 4.19262]]
+weight_min = -0.491000
+weight_max = -0.481500
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.390350, -0.000000, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -10.585129, -4.192619, 1]
+
+[[hose]]
+anchors = ["cb_hau1_n", "cb_hau2_n"]
+points = [[-0.48350, 10.58513, 4.19262], [-0.47400, 11.16088, 8.28529]]
+weight_min = -0.483500
+weight_max = -0.474000
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -10.585129, -4.192619, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.160884, -8.285288, 1]
+
+[[hose]]
+anchors = ["cb_hau2_n", "cb_hau3_n"]
+points = [[-0.47600, 11.16088, 8.28529], [-0.46650, 11.93755, 12.37796]]
+weight_min = -0.476000
+weight_max = -0.466500
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.160884, -8.285288, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.937546, -12.377956, 1]
+
+[[hose]]
+anchors = ["cb_hau3_n", "dl_boom"]
+points = [[-0.46850, 11.93755, 12.37796], [-0.45900, 17.74340, 17.03510]]
+weight_min = -0.468500
+weight_max = -0.459000
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.937546, -12.377956, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -2.781350, -0.399100, 1]
+
+[[hose]]
+anchors = ["house", "cb_hau1_n"]
+points = [[0.40900, 10.61370, 0.09995], [0.44350, 10.58513, 4.19262]]
+weight_min = 0.409000
+weight_max = 0.443500
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.390350, -0.000000, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -10.585129, -4.192619, 1]
+
+[[hose]]
+anchors = ["cb_hau1_n", "cb_hau2_n"]
+points = [[0.44150, 10.58513, 4.19262], [0.47600, 11.16088, 8.28529]]
+weight_min = 0.441500
+weight_max = 0.476000
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -10.585129, -4.192619, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.160884, -8.285288, 1]
+
+[[hose]]
+anchors = ["cb_hau2_n", "cb_hau3_n"]
+points = [[0.47400, 11.16088, 8.28529], [0.50850, 11.93755, 12.37796]]
+weight_min = 0.474000
+weight_max = 0.508500
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.160884, -8.285288, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.937546, -12.377956, 1]
+
+[[hose]]
+anchors = ["cb_hau3_n", "dl_boom"]
+points = [[0.50650, 11.93755, 12.37796], [0.54100, 17.74340, 17.03510]]
+weight_min = 0.506500
+weight_max = 0.541000
+radius = 0.036
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.937546, -12.377956, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -2.781350, -0.399100, 1]
+
+[[hose]]
+anchors = ["house", "cb_drum1_n"]
+points = [[-0.04100, 5.23770, -2.01500], [-0.01900, 6.49027, 2.61087]]
+weight_min = -0.041000
+weight_max = -0.019000
+radius = 0.040
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -1.390350, -0.000000, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -6.490268, -2.610870, 1]
+
+[[hose]]
+anchors = ["cb_drum1_n", "cb_drum2_n"]
+points = [[-0.02100, 6.49027, 2.61087], [0.00100, 8.41703, 7.23674]]
+weight_min = -0.021000
+weight_max = 0.001000
+radius = 0.040
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -6.490268, -2.610870, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -8.417025, -7.236740, 1]
+
+[[hose]]
+anchors = ["cb_drum2_n", "cb_drum3_n"]
+points = [[-0.00100, 8.41703, 7.23674], [0.02100, 11.76199, 9.08696]]
+weight_min = -0.001000
+weight_max = 0.021000
+radius = 0.040
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -8.417025, -7.236740, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.761991, -9.086963, 1]
+
+[[hose]]
+anchors = ["cb_drum3_n", "dl_boom"]
+points = [[0.01900, 11.76199, 9.08696], [0.04100, 17.93290, 17.05660]]
+weight_min = 0.019000
+weight_max = 0.041000
+radius = 0.040
+inverse0 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -11.761991, -9.086963, 1]
+inverse1 = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.000000, -2.781350, -0.399100, 1]

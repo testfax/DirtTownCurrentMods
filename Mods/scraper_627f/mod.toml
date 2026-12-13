@@ -1,9 +1,0 @@
-format = 2
-id = "scraper_627f"
-name = "627F-style Scraper"
-author = "hedge"
-version = 28
-
-[[item]]
-id = "scraper_627f"
-file = "scraper_627f.toml"

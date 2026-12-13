@@ -1,0 +1,9 @@
+format = 2
+id = "strip_miner"
+name = "Strip Miner (small)"
+author = "Stell"
+version = 35
+
+[[item]]
+id = "strip_miner"
+file = "strip_miner.toml"

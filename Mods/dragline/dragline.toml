@@ -1,0 +1,438 @@
+# Dragline : base de la pelle longue, fleche treillis fixe, godet suspendu a deux cables
+name = "Dragline"
+
+[scripts]
+step = "dragline.luau"
+render = "dragline_render.luau"
+cab = "dragline_cab.luau"
+
+[model]
+file = "dragline.mesh"
+rig = "dragline_rig.toml"
+inside = ["cab_"]
+
+[model.paint]
+house = [0.88, 0.62, 0.10]
+hood = [0.33, 0.34, 0.37]
+counterweight = [0.33, 0.34, 0.37]
+undercarriage = [0.33, 0.34, 0.37]
+track_wheels = [0.33, 0.34, 0.37]
+
+[[body]]
+name = "chassis"
+part = "base"
+mass = 100000
+center_of_mass = [0.000, -0.845, -0.012]
+friction = 0.05
+shape = [
+  { ground = false, box = [0.910, 0.308, 0.436], at = [0.000, 0.984, -2.034] },
+  { ground = false, box = [0.910, 0.339, 0.792], at = [0.000, 1.015, -0.805] },
+  { ground = false, box = [0.910, 0.339, 0.790], at = [0.000, 1.015, 0.781] },
+  { ground = false, box = [0.910, 0.299, 0.447], at = [0.000, 0.975, 2.023] },
+]
+
+[[body]]
+name = "house"
+part = "house"
+mass = 100000
+center_of_mass = [0.180, 0.900, -1.600]
+friction = 0.05
+shape = [
+  { ground = false, box = [1.807, 1.111, 0.667], at = [0.000, 2.502, -4.159] },
+  { ground = false, box = [1.820, 1.228, 0.659], at = [0.012, 2.958, -2.833] },
+  { ground = false, box = [1.820, 1.197, 0.667], at = [0.012, 2.527, -1.490] },
+  { ground = false, box = [1.855, 1.616, 0.666], at = [0.048, 2.946, -0.155] },
+  { ground = false, box = [1.941, 1.368, 0.667], at = [0.134, 2.698, 1.178] },
+]
+
+[[body]]
+name = "boom"
+part = "dl_boom"
+mass = 6000
+center_of_mass = [0.000, 9.289, 8.155]
+inertia = [260000, 260000, 20000]
+friction = 0.05
+shape = [
+  { box = [0.950, 0.850, 0.850], at = [0.000, 4.516, 2.467], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 5.456, 3.588], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 6.396, 4.708], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 7.336, 5.828], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 8.277, 6.949], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 9.217, 8.069], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 10.157, 9.189], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 11.097, 10.310], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 12.037, 11.430], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 12.977, 12.550], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 13.917, 13.671], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 14.857, 14.791], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 15.797, 15.911], ground = false },
+  { box = [0.950, 0.850, 0.850], at = [0.000, 16.737, 17.032], ground = false },
+]
+
+[[body]]
+name = "slew_ring"
+part = "slew_ring"
+mass = 1000
+center_of_mass = [0.000, 1.390, 0.000]
+inertia = [200000, 600000, 200000]
+shape = [{ box = [1.600, 0.090, 1.600], at = [0.000, 4.940, 0.000] }]
+
+# pendule au bout de la fleche : son angle = cable de traction
+[[body]]
+name = "rope_arm"
+part = "rope_arm"
+mass = 800
+center_of_mass = [0.000, 17.243, 17.635]
+inertia = [20000, 20000, 20000]
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [0.000, 17.243, 17.635] }]
+
+# glissiere le long du pendule : longueur du cable de levage
+[[body]]
+name = "hanger"
+part = "hanger"
+mass = 600
+center_of_mass = [0.000, 3.855, 17.635]
+inertia = [10000, 10000, 10000]
+shape = [{ ground = false, box = [0.060, 0.060, 0.060], at = [0.000, 3.855, 17.635] }]
+
+[[body]]
+name = "bucket"
+part = "dl_bucket"
+mass = 12000
+center_of_mass = [0.000, 1.200, 17.735]
+grains = true
+shape = [
+  { hopper = { floor_half_width = 1.3003, rail_half_width = 1.5120, floor_y = 0.7200, knee_y = 1.7550, rail_y = 2.2800, front_z = 19.4201, chute_z = 16.0401, lip_z = 15.6401, lip_rise = 0.05, front_lean_deg = 0.0, thickness = 0.12 } },
+  # lame : mord le sol devant la bouche
+  { box = [1.300, 0.060, 0.250], at = [0.000, 0.660, 15.540] },
+]
+cut = { sharpness = 0.015, face = { width = 2.8406, height = 0.9, thickness = 0.12, at = [0.000, 1.050, 15.640] } }
+
+# la benne du godet : le jeu compte la terre dedans et affiche la charge en tonnes
+[[container]]
+name = "load"
+body = "bucket"
+crown = 0.6
+load_rise = 0.4
+metal = true
+sells = false
+
+[[joint]]
+name = "slew"
+kind = "hinge"
+parent = "chassis"
+child = "slew_ring"
+at = [0.000, 1.390, 0.000]
+axis = [0.0, 1.0, 0.0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "slew2"
+kind = "hinge"
+parent = "slew_ring"
+child = "house"
+at = [0.000, 1.390, 0.000]
+axis = [0.0, 1.0, 0.0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "dl_boom"
+kind = "hinge"
+parent = "house"
+child = "boom"
+at = [0.000, 2.781, 0.399]
+axis = [1.0, 0.0, 0.0]
+min_deg = -12
+max_deg = 10
+
+[[joint]]
+name = "dl_drag"
+kind = "hinge"
+parent = "boom"
+child = "rope_arm"
+at = [0.000, 17.243, 17.635]
+axis = [1.0, 0.0, 0.0]
+min_deg = -30
+max_deg = 45
+
+[[joint]]
+name = "dl_hoist"
+kind = "slider"
+parent = "rope_arm"
+child = "hanger"
+at = [0.000, 3.855, 17.635]
+axis = [0.0, -1.0, 0.0]
+min = -4.194210608973567
+max = 15.0
+
+[[joint]]
+name = "dl_tilt"
+kind = "hinge"
+parent = "hanger"
+child = "bucket"
+at = [0.000, 3.855, 17.635]
+axis = [1.0, 0.0, 0.0]
+min_deg = -170
+max_deg = 90
+
+[[ram]]
+name = "slew"
+joint = "slew"
+pump = "pump"
+rate_deg = 20
+relief = 6000000
+
+[[ram]]
+name = "slew2"
+joint = "slew2"
+pump = "pump"
+rate_deg = 20
+relief = 6000000
+
+[[ram]]
+name = "dl_boom"
+joint = "dl_boom"
+pump = "pump"
+rate_deg = 4
+relief = 10000000
+
+[[ram]]
+name = "dl_drag"
+joint = "dl_drag"
+pump = "pump"
+rate_deg = 9
+relief = 5000000
+
+[[ram]]
+name = "dl_hoist"
+joint = "dl_hoist"
+pump = "pump"
+rate = 2.0
+relief = 400000
+
+[[ram]]
+name = "dl_tilt"
+joint = "dl_tilt"
+pump = "pump"
+rate_deg = 40
+relief = 800000
+
+[[track_pair]]
+name = "tracks"
+x = 2.4500
+axle_y = 0.4836
+radius = 0.4836
+width = 1.6322
+stations = 7
+spacing = 1.1544
+keyed = 1.0
+shear_gain = 1
+wear = 3
+flat_length = 1.1544
+longitudinal_friction = 2.25
+lateral_friction = 0.45
+rolling_resistance = 0.05
+compact_depth = 0.6
+
+[[seat]]
+name = "seat"
+body = "house"
+part = "cab_seat_sprung"
+eye = [1.182, 3.357, 0.608]
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+fov_deg = 80
+chase_distance_scale = 2.0
+
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 0.95
+idle_rpm = 1500
+rated_rpm = 1900
+power = 900000
+governor = { range = "range.position", range_rpm = [1500, 1500], demand = "drive.push", load_rpm = 400, demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "track_left.value"
+right = "track_right.value"
+range = { share = "range.value" }
+rimpull = 2000000
+top_speed = 2.2
+stroke_s = 0.52
+brake_rise_s = 0.1
+pivot_speed = 0.5
+turn_speed = 0.5
+
+
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [0.907, 1.010, 1.475]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [-0.907, 1.010, 1.475]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [0.907, 1.010, -1.475]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [-0.907, 1.010, -1.475]
+through = [1.0, 0.0, 0.0]
+
+[[control]]
+name = "horn"
+kind = "hold"
+label = "Horn"
+key = "M"
+
+[[control]]
+name = "track_left"
+kind = "axis"
+label = "Left track"
+ends = ["backward", "forward"]
+key = ["Up / Down", "Right / Left"]
+pad = "LT / LB"
+stick = "left button 1 / left button 2"
+
+[[control]]
+name = "track_right"
+kind = "axis"
+label = "Right track"
+ends = ["backward", "forward"]
+key = ["Up / Down", "Left / Right"]
+pad = "RT / RB"
+stick = "right button 1 / right button 2"
+
+[[control]]
+name = "hoist_ctl"
+kind = "axis"
+label = "Hoist"
+ends = ["lower bucket", "raise bucket"]
+key = "K / I"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "swing_ctl"
+kind = "axis"
+label = "Swing"
+ends = ["swing left", "swing right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "drag_ctl"
+kind = "axis"
+label = "Drag"
+ends = ["release bucket", "pull bucket in"]
+key = "S / W"
+pad = "LS y"
+stick = "left y"
+
+[[control]]
+name = "bucket_ctl"
+kind = "axis"
+label = "Bucket"
+ends = ["tip down (dump)", "tip up (curl)"]
+key = ["J / L", "LMB / RMB"]
+pad = "-RS x"
+stick = "-right x"
+
+[[control]]
+name = "mast_ctl"
+kind = "axis"
+label = "Boom angle"
+ends = ["lower boom", "raise boom"]
+key = "O / U"
+pad = "B + -LS y"
+stick = "right hat up / right hat down"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.5, 0.75]
+start = 0
+
+[warning_light]
+part = "house"
+at = [1.573, 2.821, -0.533]
+
+[exhaust]
+part = "house"
+at = [-1.235, 4.839, -3.315]
+aim = [0.0, 0.91, -0.42]
+
+[[driver]]
+seat = "seat"
+clip = "Drive_Excavator"
+on = "cab_seat_sprung"
+hands = [{ part = "cab_stick_l", mark = "grip" }, { part = "cab_stick_r", mark = "grip" }]
+feet = [{}, {}]
+
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+samples = [{ file = "engine_excavator_1.wav", rpm = 1000 }, { file = "engine_excavator_2.wav", rpm = 1473, at_rpm = 1500 }, { file = "engine_excavator_3.wav", rpm = 1745 }]
+gain = 0.25
+load_lift = 0.45
+sample_gain = 1.57
+sample_load_db = 6.0
+start = { file = "excavator_start.wav", gain = 1.6, fade_s = 0.5 }
+
+[[pump_voice]]
+pump = "pump"
+relief = { file = "relief_valve_hiss.wav", gain = 2.0, pitch = 1.0 }
+whine = true
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["excavator_track_hit_1.wav", "excavator_track_hit_2.wav", "excavator_track_hit_3.wav", "excavator_track_hit_4.wav", "excavator_track_hit_5.wav", "excavator_track_hit_6.wav", "excavator_track_hit_7.wav", "excavator_track_hit_8.wav", "excavator_track_hit_9.wav", "excavator_track_hit_10.wav", "excavator_track_hit_11.wav", "excavator_track_hit_12.wav", "excavator_track_hit_13.wav", "excavator_track_hit_14.wav", "excavator_track_hit_15.wav", "excavator_track_hit_16.wav", "excavator_track_hit_17.wav", "excavator_track_hit_18.wav", "excavator_track_hit_19.wav", "excavator_track_hit_20.wav", "excavator_track_hit_21.wav", "excavator_track_hit_22.wav", "excavator_track_hit_23.wav", "excavator_track_hit_24.wav"]
+beds = [{ file = "excavator_track_bed_1.wav", speed = 1.5 }]
+hit_gain = 1.0
+bed_gain = 2.0
+bed_stretch = 1.25
+full_speed = 1.5
+pick_spread = 0.35
+pitch_spread = 0.075
+level_spread_db = 2.0
+asphalt_hz = 20000
+dirt_hz = 5000
+grass_hz = 4500
+gravel_hz = 8000
+mud_hz = 2500
+snow_hz = 3000
+asphalt_gain = 2.0
+gravel_gain = 1.4
+
+[[klonk]]
+name = "klonk"
+files = ["excavator_klonk_3.wav", "excavator_klonk_8.wav", "excavator_klonk_7.wav", "excavator_klonk_1.wav", "excavator_klonk_6.wav", "excavator_klonk_2.wav", "excavator_klonk_4.wav", "excavator_klonk_on_hard.wav", "excavator_klonk_5.wav"]
+spread = 0.35
+rattle_s = 0.12
+gain = 1.5
+pitch = 0.2
+
+[[horn]]
+control = "horn"
+file = "horn_2.wav"
+release_s = 3.71
+pitch = 0.972
