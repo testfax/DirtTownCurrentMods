@@ -1,0 +1,27 @@
+CZ 580 PAVER 1.0.0
+Pour Dirt Town 0.2.0 (version 3c3449b46d64) avec Dirt Town Mod Loader 2.4 ou plus
+
+Un finisher sur chenilles, le CZ 580. Les camions versent l'asphalte dans sa trémie, et il pose la route.
+
+INSTALLATION
+1. Ferme le jeu.
+2. Copie les DEUX dossiers, cz_580_paver (la machine) et cz_580_asphalt (la pose), dans :
+   C:\Program Files (x86)\Steam\steamapps\common\Dirt Town\mods\
+   Ne les mets pas dans %APPDATA% : le chargeur s'en occupe tout seul.
+3. Dans mod_configs\mod_loader.ini, mets : extended luau = true
+4. Lance le jeu. La machine est dans le menu des engins.
+En multijoueur, tout le monde doit avoir les deux dossiers, dans la même version.
+
+POSER DE L'ASPHALTE
+1. Verse de l'asphalte dans la trémie (10 m3). Le surplus va dans la réserve (30 m3). L : en acheter, 50 $ par m3.
+2. Descends la table et règle l'épaisseur (4 à 30 cm).
+3. K démarre la pose. Avance. K l'arrête. Elle s'arrête aussi quand tu descends de la machine.
+La liste des touches s'affiche en jeu avec F1. Elles se changent dans le menu des commandes.
+
+CONSEILLÉ
+- Motorway Construction Site : ma carte, sur le Steam Workshop (objet 3855731561).
+- Son mod de silo et de bâtiments, sur Nexus Mods : le silo charge tes camions en asphalte.
+- CZ Spray Shapes, sur Nexus Mods : les marquages au sol, une fois l'asphalte posé.
+
+SI ÇA NE MARCHE PAS
+Ouvre mods\modloader.log et cherche « cz_580_asphalt ».

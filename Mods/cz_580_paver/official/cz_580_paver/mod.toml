@@ -1,0 +1,9 @@
+format = 2
+id = "cz_580_paver"
+name = "CZ 580 Paver"
+author = "CZ"
+version = 4
+
+[[item]]
+id = "cz_580_paver"
+file = "cz_580_paver.toml"
