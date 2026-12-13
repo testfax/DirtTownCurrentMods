@@ -1,0 +1,17 @@
+format = 2
+id = "zx870"
+name = "Hitachi ZX870"
+author = "gabri"
+version = 35
+
+[[item]]
+id = "zx870"
+file = "zx870.toml"
+
+[[item]]
+id = "zx870_gros"
+file = "zx870_gros.toml"
+
+[[item]]
+id = "zx870_nivellement"
+file = "zx870_nivellement.toml"

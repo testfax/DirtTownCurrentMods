@@ -1,0 +1,3 @@
+name = "Hitachi ZX870"
+version = "2.1.0"
+loader = "2.4.0"

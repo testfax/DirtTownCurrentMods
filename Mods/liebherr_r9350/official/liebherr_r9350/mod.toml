@@ -1,0 +1,9 @@
+format = 2
+id = "liebherr_r9350"
+name = "Liebherr R 9350"
+author = "Mezzgo"
+version = 3
+
+[[item]]
+id = "liebherr_r9350"
+file = "liebherr_r9350.toml"

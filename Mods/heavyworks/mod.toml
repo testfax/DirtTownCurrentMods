@@ -1,0 +1,480 @@
+# HeavyWorks (ancien Engins+) : mod code (heavyworks.dll) pour le Dirt Town Mod Loader 2.3 ou plus, jeu 9b728dc85f75.
+# Remplace le dossier engins_plus (a desactiver ou supprimer : les deux ensemble se generaient).
+#  - pelles sur pneus : mode travail / mode route (F2), direction 2 roues / 4 roues / crabe (F3), volee variable de la 12MTX ;
+#  - camions rigides (Komatsu 930E) : direction a roues avant, cabine fixe, freinage, verins de benne, escaliers ;
+#  - accessoires : godets en plus de ceux du jeu (tables [[accessoire]] des mods), menu Ctrl+G ;
+#  - menu des commandes (F7) : toutes les touches, la manette / le joystick, l'aide a l'ecran (Ctrl+H pour la masquer) ;
+#  - couleurs : les machines de mod gardent les couleurs de leur modele (l atelier de peinture du jeu ne les touche pas).
+#  - installation : zip pose dans mods ou decompresse dans mods (ici ou dans un dossier), meme renomme ; reglages repris quand le nom change ; previent si HeavyWorks est en double.
+#  - compatibilite : les godets d un mod ne vont que sur ses machines ; ses machines ne prennent pas les godets du jeu.
+name = "HeavyWorks"
+version = "2.3.3"
+author = "gabri"
+description = "FR / EN. Dirt Town 0.2.0 : tronconneuse, moteur diesel des pelles au format du jeu, GPS de creusage, attache rapide et menu des equipements de la CAT 335F, klaxon, menu des commandes (F7) avec les touches des pelles de mods, dezoom de la camera sur les engins de mods."
+loader = "2.4"
+enabled = true
+game = ["9b728dc85f75", "5c25db8fe242"]
+needs = ["heavyworks.dll"]
+events = ["tick", "physics_step", "draw_item", "trailer_item", "frame"]
+
+# ---------------------------------------------------------------- HeavyWorks
+[[setting]]
+name = "changer de mode"
+default = "F2"
+help = "Bascule entre le mode travail (machine stabilisee, commandes de pelle) et le mode route (conduite sur roues). / EN: Switches between work mode (machine stabilised, excavator controls) and road mode (wheel driving)."
+
+[[setting]]
+name = "avancer"
+default = "Numpad8"
+help = "En plus de Z / S (les touches du balancier du jeu) en mode route. / EN: On top of the game's stick keys, in road mode."
+
+[[setting]]
+name = "reculer"
+default = "Numpad2"
+help = "Reculer (ou freiner si on avance). / EN: Reverse (or brake when moving forward)."
+
+[[setting]]
+name = "braquer a gauche"
+default = "Numpad4"
+help = "Braque les roues avant a gauche. / EN: Steers the front wheels left."
+
+[[setting]]
+name = "braquer a droite"
+default = "Numpad6"
+help = "Braque les roues avant a droite. / EN: Steers the front wheels right."
+
+[[setting]]
+name = "machines"
+default = "mecalac12mtx"
+help = "Les machines qui roulent avec HeavyWorks (debut de leur nom, separes par des virgules). / EN: Machines that drive with HeavyWorks wheels (start of their name, comma separated)."
+
+[[setting]]
+name = "inverser le braquage"
+default = "false"
+help = "true si Q et D braquent a l'envers en mode route. / EN: true if steering is reversed in road mode."
+
+[[setting]]
+name = "inverser avancer"
+default = "false"
+help = "true si Z recule et S avance en mode route. / EN: true if forward and reverse are swapped in road mode."
+
+
+[[setting]]
+name = "lame monter"
+default = "PageUp"
+help = "Tenir pour relever la lame avant de la Hitachi ZX85. / EN: Hold to raise the front blade of the Hitachi ZX85."
+
+[[setting]]
+name = "lame descendre"
+default = "PageDown"
+help = "Tenir pour baisser la lame avant de la Hitachi ZX85. / EN: Hold to lower the front blade of the Hitachi ZX85."
+
+[[setting]]
+name = "lame manette monter"
+default = "none"
+help = "Bouton ou axe de manette / joystick pour relever la lame de la ZX85 (se regle dans F7, page Manette). / EN: Gamepad button or axis to raise the ZX85 blade."
+
+[[setting]]
+name = "lame manette descendre"
+default = "none"
+help = "Bouton ou axe de manette / joystick pour baisser la lame de la ZX85 (se regle dans F7, page Manette). / EN: Gamepad button or axis to lower the ZX85 blade."
+
+[[setting]]
+name = "deplier la fleche"
+default = "PageUp"
+help = "Tenir pour deplier la partie haute de la fleche de la 12MTX, jusqu'a la fleche bien droite (mode travail). / EN: Hold to unfold the upper boom of the 12MTX (work mode)."
+
+[[setting]]
+name = "replier la fleche"
+default = "PageDown"
+help = "Tenir pour replier la partie haute de la fleche de la 12MTX (mode travail). / EN: Hold to fold the upper boom of the 12MTX (work mode)."
+
+[[setting]]
+name = "volee variable"
+default = "oui"
+help = "non : fleche rigide (la partie haute ne bouge plus). / EN: non: rigid boom (the upper part no longer moves)."
+
+[[setting]]
+name = "menu des commandes"
+default = "F7"
+help = "Ouvre le menu de HeavyWorks : choisir au clavier, a la manette ou au joystick les commandes de la volee, voir les commandes du jeu en direct. / EN: Opens the HeavyWorks controls menu (keys, options, gamepad)."
+
+[[setting]]
+name = "volee commande du jeu"
+default = "aucune"
+help = "Une commande du jeu qui deplie / replie la volee (aucune, pince, rotation tilt, inclinaison tilt, bequilles, araignee) : elle suit les reglages du jeu, manette comprise. / EN: A game control that moves the 12MTX boom (aucune, pince, rotation tilt, inclinaison tilt, bequilles, araignee)."
+
+[[setting]]
+name = "volee inverser"
+default = "non"
+help = "oui : la commande du jeu choisie deplie dans l'autre sens. / EN: oui: the chosen game control moves the boom the other way."
+
+[[setting]]
+name = "volee manette deplier"
+default = "none"
+help = "Bouton ou axe de manette / joystick pour deplier la volee : J1 B5 (bouton 5 du 1er joystick), J1 Z+ (axe Z vers +), J1 POV0 (croix en haut). Se regle dans le menu. / EN: Gamepad button or axis to unfold the boom (set it in the menu)."
+
+[[setting]]
+name = "volee manette replier"
+default = "none"
+help = "Bouton ou axe de manette / joystick pour replier la volee (meme ecriture). Se regle dans le menu. / EN: Gamepad button or axis to fold the boom (set it in the menu)."
+
+[[setting]]
+name = "mode de direction"
+default = "F3"
+help = "Mode route : change la direction des pelles sur pneus (2 roues directrices, 4 roues directrices : rayon divise par deux, crabe : la machine avance de biais). / EN: Road mode: 2-wheel steering, 4-wheel steering or crab."
+
+[[setting]]
+name = "angle de braquage"
+default = "35"
+help = "Braquage maximal des roues en degres (15 a 60 ; la vraie 12MTX braque a 33). / EN: Maximum wheel angle in degrees (15 to 60)."
+
+# ---------------------------------------------------------------- Camions rigides (Komatsu 930E)
+# L'articulation du dumper est bloquee dans le toml du camion : la DLL le fait tourner comme un camion a roues avant
+# directrices (la cabine et la vue interieure restent fixes) et dessine les roues avant braquees.
+[[setting]]
+name = "camions rigides"
+default = "hauler_k930e"
+help = "Les camions rigides faits sur la base dumper (debut de leur nom, separes par des virgules). / EN: Rigid trucks built on the hauler (start of their name, comma separated)."
+
+[[setting]]
+name = "camion angle de braquage"
+default = "32"
+help = "Braquage maximal des roues avant des camions rigides, en degres (10 a 50). / EN: Maximum front wheel angle of rigid trucks, in degrees (10 to 50)."
+
+[[setting]]
+name = "camion inverser le braquage"
+default = "auto"
+help = "auto : le sens est appris en roulant. oui / non : force le sens si le camion tourne a l'envers. / EN: auto: learned while driving. oui / non: forces the direction."
+
+# ---------------------------------------------------------------- Aide a l'ecran
+[[setting]]
+name = "masquer l'aide"
+default = "Ctrl+H"
+help = "Masque ou montre la carte d'aide en bas de l'ecran (celle qui rappelle les touches). / EN: Hides or shows the help card at the bottom of the screen."
+
+[[setting]]
+name = "aide a l'ecran"
+default = "auto"
+help = "toujours : la carte d'aide reste affichee. auto : elle s'efface 6 s apres la montee ou un changement de mode. jamais : seulement avec la touche. / EN: toujours (always), auto (fades after 6 s), jamais (never, only with the key)."
+
+# ---------------------------------------------------------------- Options (menu des commandes F7, page Options)
+[[setting]]
+name = "regulateur"
+default = "F9"
+help = "Regulateur de vitesse : garde la vitesse actuelle ; frein ou marche inverse pour le couper. / EN: Cruise control: keeps the current speed; brake or reverse to cancel it."
+
+[[setting]]
+name = "escaliers"
+default = "none"
+help = "Monte / descend les escaliers avant du 930E quand l'option escaliers automatiques est decochee. / EN: Raises / lowers the 930E front stairs when automatic stairs is off."
+
+[[setting]]
+name = "option compteur"
+default = "oui"
+help = "oui : compteur de vitesse en km/h en bas a droite. / EN: oui: speedometer at the bottom right."
+
+[[setting]]
+name = "option regulateur"
+default = "oui"
+help = "oui : la touche du regulateur de vitesse est active. / EN: oui: the cruise control key is active."
+
+[[setting]]
+name = "option escaliers auto"
+default = "oui"
+help = "oui : les escaliers du 930E remontent tout seuls quand il roule. / EN: oui: the 930E stairs fold up by themselves when it drives."
+
+[[setting]]
+name = "option freinage renforce"
+default = "oui"
+help = "oui : le 930E freine plus fort que le dumper du jeu. / EN: oui: the 930E brakes harder than the game's hauler."
+
+[[setting]]
+name = "option braquage limite"
+default = "oui"
+help = "oui : moins de braquage a vitesse elevee, pour ne pas se retourner. / EN: oui: less steering at speed, so it does not roll over."
+
+# ---------------------------------------------------------------- Accessoires
+[[setting]]
+name = "ouvrir le menu"
+default = "Ctrl+G"
+help = "Ouvre ou ferme le menu HeavyWorks : accessoires (livrer un accessoire, ou le monter sur la pelle ou vous etes assis). / EN: Opens or closes the attachments menu."
+
+[[setting]]
+name = "livrer ou monter un accessoire"
+default = "none"
+help = "Raccourci : a pied, livre l'accessoire suivant a cote de vous ; assis dans une pelle, le monte dessus. / EN: Shortcut: on foot, delivers the next attachment; seated in an excavator, fits it."
+
+# ---------------------------------------------------------------- Personnage
+[[setting]]
+name = "prendre la tronconneuse"
+default = "9"
+help = "A pied : sortir ou ranger la tronconneuse (elle apparait dans la main droite ; mod bois). / EN: On foot: take out or put away the chainsaw."
+
+[[setting]]
+name = "tronconneuse"
+default = "V"
+help = "Tronconneuse en main, pres d'un arbre debout : maintenir pour le couper a la tronconneuse (environ 4 s). Il tombe du cote oppose a vous. / EN: On foot, next to a standing tree: hold to cut it with the chainsaw (about 4 s). It falls away from you."
+
+# ---------------------------------------------------------------- Engins
+[[setting]]
+name = "klaxon"
+default = "M"
+help = "Klaxon des engins de mods (335F, 930E, tombereaux de mods...) : maintenir pour klaxonner. Les engins du jeu gardent leur klaxon et sa touche dans les reglages du jeu. Son : heavyworks\\sons\\klaxon.wav. / EN: Horn for mod machines (hold). The game machines keep their own horn and key."
+
+[[setting]]
+name = "atteler"
+default = "Ctrl+J"
+help = "Engins au format du jeu (335F) : atteler ou deteler l'equipement. / EN: Couple or uncouple the tool of game-format mod machines."
+
+# ---------------------------------------------------------------- Moteur des engins au format du jeu
+[[setting]]
+name = "volume moteur"
+default = "0.5"
+help = "Volume du bruit de moteur que HeavyWorks joue pour les engins de mods au format du jeu (0 = coupe, 1 = fort, jusqu'a 2). / EN: Engine sound volume for official-format mod machines."
+
+# ---------------------------------------------------------------- Boutons de manette (reglables dans F7, page Commandes)
+[[setting]]
+name = "menu des commandes manette"
+default = "none"
+help = "Bouton ou axe de manette pour : menu des commandes (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "ouvrir le menu manette"
+default = "none"
+help = "Bouton ou axe de manette pour : ouvrir le menu (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "livrer ou monter un accessoire manette"
+default = "none"
+help = "Bouton ou axe de manette pour : livrer ou monter un accessoire (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "masquer l'aide manette"
+default = "none"
+help = "Bouton ou axe de manette pour : masquer l'aide (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "prendre la tronconneuse manette"
+default = "none"
+help = "Bouton ou axe de manette pour : prendre la tronconneuse (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "menu equipements"
+default = "R"
+help = "Pelle 335F : menu des equipements poses sur la carte (godets, pince...) ; le choisi vient dans l'attache et se verrouille. / EN: 335F tools menu."
+
+[[setting]]
+name = "menu equipements manette"
+default = "none"
+help = "Bouton ou axe de manette pour : menu des equipements de la 335F. / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "gps"
+default = "U"
+help = "Pelle 335F : afficher / cacher le GPS de creusage (vue cabine). / EN: 335F dig GPS on/off (cab view)."
+
+[[setting]]
+name = "gps manette"
+default = "none"
+help = "Bouton ou axe de manette pour : GPS de creusage de la 335F. / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "gps affiche"
+default = "oui"
+help = "GPS de creusage des pelles de mods affiche (oui / non). / EN: Mod excavators dig GPS shown (oui / non)."
+
+[[setting]]
+name = "gps taille"
+default = "1.0"
+help = "Taille de l'ecran du GPS de creusage (0,5 a 2,5 ; barre dans F7 > Options). / EN: Size of the dig GPS screen (0.5 to 2.5; slider in F7 > Options)."
+
+[[setting]]
+name = "atteler manette"
+default = "none"
+help = "Bouton ou axe de manette pour : atteler / deteler l'equipement de la 335F (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "klaxon manette"
+default = "none"
+help = "Bouton ou axe de manette pour : klaxon (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "tronconneuse manette"
+default = "none"
+help = "Bouton ou axe de manette pour : tronconneuse (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "changer de mode manette"
+default = "none"
+help = "Bouton ou axe de manette pour : changer de mode (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "mode de direction manette"
+default = "none"
+help = "Bouton ou axe de manette pour : mode de direction (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "avancer manette"
+default = "none"
+help = "Bouton ou axe de manette pour : avancer (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "reculer manette"
+default = "none"
+help = "Bouton ou axe de manette pour : reculer (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "braquer a gauche manette"
+default = "none"
+help = "Bouton ou axe de manette pour : braquer a gauche (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "braquer a droite manette"
+default = "none"
+help = "Bouton ou axe de manette pour : braquer a droite (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "regulateur manette"
+default = "none"
+help = "Bouton ou axe de manette pour : regulateur (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+[[setting]]
+name = "escaliers manette"
+default = "none"
+help = "Bouton ou axe de manette pour : escaliers (ex. J1 B3). / EN: Gamepad button or axis for this action."
+
+# ---------------------------------------------------------------- Langue / language
+[[setting]]
+name = "langue"
+default = "auto"
+help = "auto : la langue du jeu ; fr ou en pour forcer. / EN: auto: the game's language; fr or en to force it."
+
+[[setting]]
+name = "posture dos"
+default = "40"
+help = "Tronconneuse : de combien le personnage se penche en avant pendant la coupe (degres, 0 a 80). / EN: Chainsaw: forward bend while cutting (degrees)."
+
+[[setting]]
+name = "posture bras droit"
+default = "50"
+help = "Tronconneuse : pliure du coude droit pendant la coupe (degres). / EN: Chainsaw: right elbow bend while cutting (degrees)."
+
+[[setting]]
+name = "posture bras gauche"
+default = "70"
+help = "Tronconneuse : pliure du coude gauche pendant la coupe (degres). / EN: Chainsaw: left elbow bend while cutting (degrees)."
+
+# ---------------------------------------------------------------- pelles de mods (Hitachi ZX870, CAT 335F)
+# Touches en plus de celles du jeu, choisies dans F7 > Commandes > Pelles de mods. "none" : la pelle suit les touches du jeu.
+
+[[setting]]
+name = "pelle tourelle gauche"
+default = "none"
+help = "Pelles de mods : tourner la tourelle a gauche (touche du clavier). / EN: mod excavators: swing left (keyboard key)."
+
+[[setting]]
+name = "pelle tourelle gauche manette"
+default = "none"
+help = "Pelles de mods : tourner la tourelle a gauche (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: swing left (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle tourelle droite"
+default = "none"
+help = "Pelles de mods : tourner la tourelle a droite (touche du clavier). / EN: mod excavators: swing right (keyboard key)."
+
+[[setting]]
+name = "pelle tourelle droite manette"
+default = "none"
+help = "Pelles de mods : tourner la tourelle a droite (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: swing right (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle fleche monter"
+default = "none"
+help = "Pelles de mods : monter la fleche (touche du clavier). / EN: mod excavators: boom up (keyboard key)."
+
+[[setting]]
+name = "pelle fleche monter manette"
+default = "none"
+help = "Pelles de mods : monter la fleche (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: boom up (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle fleche baisser"
+default = "none"
+help = "Pelles de mods : baisser la fleche (touche du clavier). / EN: mod excavators: boom down (keyboard key)."
+
+[[setting]]
+name = "pelle fleche baisser manette"
+default = "none"
+help = "Pelles de mods : baisser la fleche (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: boom down (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle balancier rentrer"
+default = "none"
+help = "Pelles de mods : rentrer le balancier (touche du clavier). / EN: mod excavators: stick in (keyboard key)."
+
+[[setting]]
+name = "pelle balancier rentrer manette"
+default = "none"
+help = "Pelles de mods : rentrer le balancier (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: stick in (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle balancier sortir"
+default = "none"
+help = "Pelles de mods : sortir le balancier (touche du clavier). / EN: mod excavators: stick out (keyboard key)."
+
+[[setting]]
+name = "pelle balancier sortir manette"
+default = "none"
+help = "Pelles de mods : sortir le balancier (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: stick out (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle godet fermer"
+default = "none"
+help = "Pelles de mods : fermer le godet (cavage) (touche du clavier). / EN: mod excavators: bucket curl (keyboard key)."
+
+[[setting]]
+name = "pelle godet fermer manette"
+default = "none"
+help = "Pelles de mods : fermer le godet (cavage) (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: bucket curl (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle godet ouvrir"
+default = "none"
+help = "Pelles de mods : ouvrir le godet (vidage) (touche du clavier). / EN: mod excavators: bucket dump (keyboard key)."
+
+[[setting]]
+name = "pelle godet ouvrir manette"
+default = "none"
+help = "Pelles de mods : ouvrir le godet (vidage) (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: bucket dump (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle pouce fermer"
+default = "none"
+help = "Pelles de mods : fermer le pouce (touche du clavier). / EN: mod excavators: thumb close (keyboard key)."
+
+[[setting]]
+name = "pelle pouce fermer manette"
+default = "none"
+help = "Pelles de mods : fermer le pouce (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: thumb close (gamepad / joystick button or axis, set in F7)."
+
+[[setting]]
+name = "pelle pouce ouvrir"
+default = "none"
+help = "Pelles de mods : ouvrir le pouce (touche du clavier). / EN: mod excavators: thumb open (keyboard key)."
+
+[[setting]]
+name = "pelle pouce ouvrir manette"
+default = "none"
+help = "Pelles de mods : ouvrir le pouce (bouton ou axe de manette / joystick, se regle dans F7). / EN: mod excavators: thumb open (gamepad / joystick button or axis, set in F7)."
+
+# ---------------------------------------------------------------- camera
+[[setting]]
+name = "dezoom engins de mods"
+default = "1.0"
+help = "La camera exterieure recule de tant quand on conduit un engin de mod (1 : la camera du jeu, jusqu'a 3). Barre dans F7 > Options. / EN: How much farther the chase camera stands on mod machines (1: the game's camera, up to 3)."
+
+[[setting]]
+name = "engins dezoom"
+default = "zx870,cat335f,zx85,12mtx,k930,930e,770g"
+help = "Les engins de mods qui prennent le dezoom (un bout de leur nom, separes par des virgules). / EN: Mod machines that get the zoom-out (part of their name, comma separated)."

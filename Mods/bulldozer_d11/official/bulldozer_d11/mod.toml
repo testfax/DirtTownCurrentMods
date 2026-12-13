@@ -1,0 +1,9 @@
+format = 2
+id = "bulldozer_d11"
+name = "Bulldozer D11"
+author = "Mezzgo"
+version = 2
+
+[[item]]
+id = "bulldozer_d11"
+file = "bulldozer_d11.toml"
