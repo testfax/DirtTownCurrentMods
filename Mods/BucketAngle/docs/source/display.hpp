@@ -1,7 +1,7 @@
 #pragma once
 #include "cab.hpp"
 namespace bucket {
-// Game draw records for 5c25db8fe242. Copy the rest of the record intact.
+// Draw records checked at startup. Copy the rest of the record intact.
 // The engine still does the perspective, occlusion, lighting and shadows.
 struct Pose {
     Vec x;float padX;
@@ -105,8 +105,8 @@ inline bool display(uintptr_t game,uintptr_t machine,const LiveMesh* mesh,ItemLi
     Reading r={};
     bool valid=sample(game,machine,r);
     unsigned n=arrange(items,r,valid,automatic);
-    float kg=read<uintptr_t>(machine+dt020::attachment)?
-             read<float>(machine+dt020::payloadKg):-1.f;
+    float kg=layout.payloadKg && read<uintptr_t>(machine+layout.attachment)?
+             read<float>(machine+layout.payloadKg):-1.f;
     list->end=items+payload(items,n,kg);
     return true;
 }
