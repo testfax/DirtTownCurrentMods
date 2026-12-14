@@ -1,5 +1,5 @@
-CZ 580 PAVER 1.0.0
-For Dirt Town 0.2.0 (build 3c3449b46d64) with Dirt Town Mod Loader 2.4 or newer
+CZ 580 PAVER 1.0.1
+For Dirt Town 0.2.0 (build 25c710534b58) with Dirt Town Mod Loader 2.4 or newer
 
 A tracked road paver, the CZ 580. Trucks tip asphalt into its hopper, and it lays the road.
 

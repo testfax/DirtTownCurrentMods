@@ -1,4 +1,4 @@
--- PAVER 6908 V1.8 - Render Script (render.luau)
+-- PAVER 6908 V2.0 - Render Script (render.luau)
 -- 1. Smoothly animates both operator joysticks (with live IK driver hands!) in 1st & 3rd person.
 -- 2. Safe Multiplayer Host-Authoritative Guest Paving Relay:
 --    - Only runs on host for a guest-driven paver (`machine.is_copy() == true` and `pave_sync >= 0.03`).
@@ -101,7 +101,7 @@ function render(dt)
             mp_off_time = 0.0
             if not mp_logged and loader and loader.log then
                 mp_logged = true
-                loader.log(string.format("PAVER 6908 V1.8 MP relay active: is_copy=true sync=%.3f lift=%.1fdeg", sync_thick, screed_deg))
+                loader.log(string.format("PAVER 6908 V2.0 MP relay active: is_copy=true sync=%.3f lift=%.1fdeg", sync_thick, screed_deg))
             end
             local thickness = math.max(0.04, math.min(0.30, sync_thick))
             local step_m = (tune and tune.pave_step_m) or 0.22

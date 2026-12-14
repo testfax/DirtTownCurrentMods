@@ -1,5 +1,5 @@
 name = "Bucket Angle"
-version = "2.0.1"
+version = "2.1.9"
 loader = "4.0.0"
 game = ["any"]
 needs = ["BucketAngle.dll"]
@@ -9,3 +9,33 @@ events = ["tick"]
 name = "auto level"
 default = "Alt+L"
 help = "Fallback only. Normally assign Bucket Auto Level in Controls under Loader and Switches."
+
+[[setting]]
+name = "dirt physics"
+default = "on"
+help = "Protect parked wheels and tracks, including the space under paired tracks as they pull away. Single player and host."
+
+[[setting]]
+name = "loose dirt"
+default = "on"
+help = "Let elevated dirt rest on parked tracks and the body. Ground protection works independently."
+
+[[setting]]
+name = "pile blend"
+default = "on"
+help = "Use a short transition outside paired tracks. Exterior dirt can settle normally up to that limit."
+
+[[setting]]
+name = "pile damping"
+default = "on"
+help = "Temporarily slow repeated refilling beside a parked tracked machine. Requires pile blend."
+
+[[setting]]
+name = "bank settling"
+default = "on"
+help = "Let banks settle beside tracks and around the rear of a parked dozer. Requires pile blend."
+
+[[setting]]
+name = "excavator rest"
+default = "on"
+help = "Keep a steady light dirt load in the bucket from waking an unoccupied, sleeping excavator."

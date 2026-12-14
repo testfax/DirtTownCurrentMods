@@ -1,5 +1,5 @@
-name = "PAVER 6908 V1.8 (Machine)"
-version = "1.8"
+name = "PAVER 6908 V2.0 (Machine)"
+version = "2.0"
 author = "Samuel Deveault"
-description = "Tracked commercial asphalt paver (PAVER 6908 V1.8) official Format 2 machine package. Requires Dirt Town Mod Loader 4.0.0 with default settings. Supported builds: Public 5c25db8fe242 or staging2 3c3449b46d64."
+description = "Tracked commercial asphalt paver (PAVER 6908 V2.0) official Format 2 machine package. Requires Dirt Town Mod Loader 4.0.1 with default settings. Public build 25c710534b58 (Steam 27366926)."
 loader = "4.0"

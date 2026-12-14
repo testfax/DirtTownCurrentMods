@@ -1,0 +1,553 @@
+# 657-style twin-engine open-bowl scraper. Game mod format 2 (public build 0.2.0).
+# +x left, +y up, +z forward, metres. Origin is at axle height (1.0 m over ground).
+name = "657-style Scraper"
+
+[scripts]
+step = "scraper_657.luau"
+
+[model]
+file = "scraper_657.mesh"
+rig = "scraper_657_rig.toml"
+offset = [0.0, -1.25, 0.0]
+inside = ["cab_"]
+lit = ["cab_lit", "cab_needle"]
+color = [0.96, 0.69, 0.13]
+trim = [0.27, 0.29, 0.30]
+
+[[body]]
+name = "tractor"
+part = "tractor"
+sleeps = false
+solver = { velocity_steps = 40, position_steps = 8 }
+mass = 35156.25
+center_of_mass = [0.0, 0.3125, 5.75]
+inertia_box = [1.625, 1.25, 2.25]
+hull = true
+shape = [
+  { box = [0.9375, 0.4375, 2.1875], at = [0.0, 0.1875, 5.875], grains = true },
+  { box = [0.8125, 0.6875, 1.1875], at = [-0.375, 1.1875, 6.625], grains = true },
+  { box = [0.62, 0.9, 0.82], at = [1.225, 2.3475, 5.565] },
+  { box = [1.5, 0.225, 0.175], at = [0.0, -0.025, 8.1875], grains = true },
+  { box = [0.625, 0.45, 0.075], at = [0.0, -0.0625, 9.525], grains = true },
+  { box = [0.425, 0.1375, 0.5625], at = [0.0, -0.075, 8.925] },
+  { box = [0.25, 0.425, 0.1375], at = [0.0, 0.75, 9.2375] },
+]
+
+[[body]]
+name = "swivel"
+origin = [0.0, 0.0, 5.125]
+mass = 5859.375
+inertia_box = [1.25, 0.625, 1.25]
+sleeps = false
+solver = { velocity_steps = 40, position_steps = 8 }
+shape = [{ box = [0.0625, 0.0625, 0.0625], at = [0.0, 0.0, 5.125], ground = false }]
+
+[[body]]
+name = "goose"
+sleeps = false
+solver = { velocity_steps = 40, position_steps = 8 }
+part = "goose"
+origin = [0.0, 0.0, 5.125]
+mass = 8789.0625
+center_of_mass = [0.0, 1.75, 2.25]
+inertia_box = [2.0, 0.75, 2.75]
+shape = [
+  { box = [0.35, 0.3125, 0.5625], at = [0.0, 2.6875, 2.5625] },
+]
+
+[[body]]
+name = "rear"
+origin = [0.0, 0.0, -6.0]
+mass = 17578.125
+center_of_mass = [0.0, 0.4375, -6.5]
+inertia_box = [1.625, 1.0, 2.125]
+sleeps = false
+solver = { velocity_steps = 40, position_steps = 8 }
+shape = [
+  { box = [1.25, 0.35, 0.25], at = [0.0, 0.25, -4.5625], grains = true },
+  { box = [0.9, 0.6, 0.775], at = [0.0, 1.0625, -7.6875], grains = true },
+  { box = [0.1375, 0.275, 2.0625], at = [0.6875, 0.25, -6.375] },
+  { box = [0.1375, 0.275, 2.0625], at = [-0.6875, 0.25, -6.375] },
+  { box = [1.125, 0.3438, 0.5], at = [0.0, -0.0938, -9.125], grains = true },
+  { box = [0.1125, 0.3, 0.1375], at = [0.0, 0.5375, -9.425] },
+  { box = [0.1125, 0.0625, 0.1625], at = [0.0, 0.775, -9.25] },
+]
+
+[[body]]
+name = "bowl"
+part = "bowl"
+origin = [0.0, 0.0, -1.75]
+mass = 10742.1875
+center_of_mass = [0.0, 0.125, -2.0]
+inertia = "shapes"
+cut = { sharpness = 0.01, face = { width = 3.95, height = 0.1875, thickness = 0.05, at = [0.0, -0.7875, -0.15] } }
+shape = [
+  { box = [1.9375, 0.0312, 2.0], at = [0.0, -0.7375, -2.25], grains = true },
+  { box = [1.925, 0.025, 0.275], at = [0.0, -0.7625, -0.2125], rot_deg = [6, 0, 0], grains = true },
+  { box = [0.05, 1.325, 1.5625], at = [1.925, 0.55, -2.75], grains = true },
+  { box = [0.05, 1.325, 1.5625], at = [-1.925, 0.55, -2.75], grains = true },
+  { box = [0.05, 1.0125, 0.6875], at = [1.925, 0.2375, -0.5625], grains = true },
+  { box = [0.05, 1.0125, 0.6875], at = [-1.925, 0.2375, -0.5625], grains = true },
+  { box = [0.025, 0.1438, 0.1875], at = [1.95, -0.6312, 0.3125], grains = true },
+  { box = [0.025, 0.1438, 0.1125], at = [1.95, -0.3438, 0.2375], grains = true },
+  { box = [0.025, 0.15, 0.0438], at = [1.95, -0.05, 0.1688], grains = true },
+  { box = [0.025, 0.1438, 0.1875], at = [-1.95, -0.6312, 0.3125], grains = true },
+  { box = [0.025, 0.1438, 0.1125], at = [-1.95, -0.3438, 0.2375], grains = true },
+  { box = [0.025, 0.15, 0.0438], at = [-1.95, -0.05, 0.1688], grains = true },
+]
+
+[[body]]
+name = "bail"
+part = "bail"
+origin = [0.0, 0.5625, 8.4375]
+mass = 1367.1875
+inertia = "shapes"
+sleeps = false
+solver = { velocity_steps = 40, position_steps = 8 }
+shape = [
+  { box = [0.45, 0.075, 0.0875], at = [0.0, 2.485, 8.6937] },
+  { box = [0.0625, 0.0625, 0.2363], at = [-0.4125, 0.8175, 8.385], rot_deg = [-101.70, 0, 0] },
+  { box = [0.0625, 0.0625, 0.2875], at = [-0.4125, 1.3862, 8.34], rot_deg = [-88.43, 0, 0] },
+  { box = [0.0625, 0.0625, 0.2325], at = [-0.4125, 1.9437, 8.43], rot_deg = [-71.64, 0, 0] },
+  { box = [0.0625, 0.0625, 0.15], at = [-0.4125, 2.3363, 8.6025], rot_deg = [-58.43, 0, 0] },
+  { box = [0.0625, 0.0625, 0.2363], at = [0.4125, 0.8175, 8.385], rot_deg = [-101.70, 0, 0] },
+  { box = [0.0625, 0.0625, 0.2875], at = [0.4125, 1.3862, 8.34], rot_deg = [-88.43, 0, 0] },
+  { box = [0.0625, 0.0625, 0.2325], at = [0.4125, 1.9437, 8.43], rot_deg = [-71.64, 0, 0] },
+  { box = [0.0625, 0.0625, 0.15], at = [0.4125, 2.3363, 8.6025], rot_deg = [-58.43, 0, 0] },
+]
+
+[[body]]
+name = "apron"
+part = "apron"
+origin = [0.0, 2.125, -1.1875]
+mass = 1367.1875
+inertia = "shapes"
+shape = [
+  { box = [1.8375, 0.0438, 0.4675], at = [0.0, 1.7938, -0.7688], rot_deg = [41.57, 0, 0], grains = true },
+  { box = [1.8375, 0.0438, 0.5287], at = [0.0, 1.0625, -0.1875], rot_deg = [60.26, 0, 0], grains = true },
+  { box = [1.8375, 0.0438, 0.64], at = [0.0, 0.0125, 0.1187], rot_deg = [84.75, 0, 0], grains = true },
+]
+
+[[body]]
+name = "ejector"
+part = "ejector"
+origin = [0.0, 0.0, -4.2]
+mass = 1757.8125
+inertia = "shapes"
+shape = [{ box = [1.8125, 1.25, 0.0625], at = [0.0, 0.55, -4.2], grains = true }]
+
+[[joint]]
+name = "hitch"
+kind = "hinge"
+parent = "tractor"
+child = "swivel"
+at = [0.0, 0.0, 5.125]
+axis = [0.0, -1.0, 0.0]
+min_deg = -75
+max_deg = 75
+
+[[joint]]
+name = "hitch_roll"
+kind = "articulation"
+parent = "swivel"
+child = "goose"
+at = [0.0, 0.0, 5.125]
+axes = [
+  { name = "roll", axis = [0.0, 0.0, 1.0], min_deg = -12, max_deg = 12 },
+  { name = "yaw", axis = [0.0, 1.0, 0.0], min_deg = -0.1, max_deg = 0.1 },
+]
+
+[[joint]]
+name = "lift"
+kind = "hinge"
+parent = "goose"
+child = "rear"
+at = [0.0, 0.0, -0.25]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -15
+max_deg = 8
+
+[[joint]]
+name = "bowl_mount"
+kind = "hinge"
+parent = "rear"
+child = "bowl"
+at = [0.0, 0.0, -3.625]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -0.05
+max_deg = 0.05
+
+[[joint]]
+name = "apron_pin"
+kind = "hinge"
+parent = "bowl"
+child = "apron"
+at = [0.0, 0.125, -3.25]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -2
+max_deg = 45
+
+[[joint]]
+name = "eject_slide"
+kind = "slider"
+parent = "bowl"
+child = "ejector"
+at = [0.0, 0.0, -4.2]
+axis = [0.0, 0.0, 1.0]
+min = 0.0
+max = 4.125
+
+[[joint]]
+name = "bail_pin"
+kind = "hinge"
+parent = "tractor"
+child = "bail"
+at = [0.0, 0.5625, 8.4375]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -85
+max_deg = 0
+
+[[ram]]
+name = "bail_ram"
+joint = "bail_pin"
+pump = "pump"
+ask = "bail.value"
+rate_deg = 25.0
+force = 390625
+lever = 1.0
+
+[[ram]]
+name = "steering"
+joint = "hitch"
+pump = "pump"
+ask = "steer.value"
+rate_deg = 28
+force = 878906.25
+lever = 1.875
+inertia = 152587.8906
+
+[[ram]]
+name = "bowl_ram"
+joint = "lift"
+pump = "pump"
+ask = "lift.value"
+rate_deg = 6.0
+force = 1757812.5
+lever = 2.5
+inertia = 457763.6719
+
+[[ram]]
+name = "apron_ram"
+joint = "apron_pin"
+pump = "pump"
+ask = "apron.value"
+rate_deg = 14.0
+force = 585937.5
+lever = 1.5
+
+[[ram]]
+name = "eject_ram"
+joint = "eject_slide"
+pump = "pump"
+ask = "eject.value"
+rate = 0.6875
+relief = 781250
+
+[wheels]
+radius = 1.25
+width = 1.0625
+mass = 1757.8125
+suspension_min = 0.0
+suspension_max = 0.15
+suspension_freq = 2.8
+suspension_damping = 0.8
+tyre_freq = 3.0
+tyre_damping = 0.9
+rim_radius = 0.6875
+friction = 1.4
+wear = 4
+tyre_pressure = 300
+shear_gain = 0.3
+color = [0.09, 0.09, 0.10]
+rolling_resistance = 0.035
+compact_depth = 0.5625
+
+[[axle]]
+name = "front_axle"
+body = "tractor"
+z = 5.125
+y = 0.0
+track = 3.175
+mount = "tyre"
+
+[[axle]]
+name = "rear_axle"
+body = "rear"
+z = -6.0
+y = 0.0
+track = 3.175
+mount = "tyre"
+
+[[seat]]
+name = "cab"
+body = "tractor"
+eye = [1.225, 2.7475, 5.465]
+fov_deg = 85
+chase_focus = { body = "rear", at = [0.0, 1.5, 0.0] }
+
+[[control]]
+name = "throttle"
+label = "Drive"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+label = "Steer"
+kind = "axis"
+ends = ["right", "left"]
+key = "A / D"
+pad = "-LS x"
+stick = "-left x"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+
+[[control]]
+name = "park"
+label = "Parking brake"
+kind = "toggle"
+key = "P"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.2, 0.4, 0.65, 1.0]
+start = 3
+
+[[control]]
+name = "lift"
+label = "Bowl"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "K / I"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "apron"
+label = "Apron"
+kind = "axis"
+ends = ["close", "open"]
+key = "U / J"
+pad = "-RS x"
+stick = "-right x"
+
+[[control]]
+name = "eject"
+label = "Ejector"
+kind = "axis"
+ends = ["back", "push"]
+key = "Y / H"
+
+[[control]]
+name = "bail"
+label = "Push-pull bail"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "N / M"
+
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 0.5
+idle_rpm = 750
+rated_rpm = 2000
+power = 1019531.25
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[wheel_drive]]
+name = "drive"
+engine = "engine"
+axles = ["front_axle", "rear_axle"]
+throttle = "throttle.value"
+brake = "brake.value"
+park = "park.value"
+rimpull = 1015625
+rise_s = 0.6
+brake_rise_s = 0.1
+climb_boost = 3.0
+top_speed = 13.0
+engine_brake = 0.5
+engine_drag = 78125
+engine_drag_speed = 2.0
+engine_drag_downshift = 0.4
+shuttle_brake = 1.0
+stall_rpm = 1500
+gear_ratios = [6.75, 3.37, 1.81, 1.1]
+reverse_ratios = [-6.75, -3.37]
+differential_ratio = 31.25
+
+[[engine_voice]]
+name = "voice_front"
+engine = "engine"
+gain = 0.2
+load_lift = 0.0
+cylinders = 6
+strokes = 4
+ignition = "compression"
+firing_order = [1, 5, 3, 6, 2, 4]
+runners_m = [1.0, 0.76, 0.5, 0.48, 0.74, 0.98]
+pipe_m = 2.0
+muffler_m = 0.9
+muffler_area = 7.0
+stack_m = 1.6
+packing_hz = 1000
+outlet_hz = 1000
+knock = 0.9
+block_modes_hz = [440, 780, 1260, 1950, 2950]
+valves = 1.0
+turbo = 1.0
+spool_s = 1.3
+fan = 1.0
+wander = 0.01
+samples = [{ file = "engine_627_1.wav", rpm = 700 }, { file = "engine_627_2.wav", rpm = 1150, at_rpm = 1150 }, { file = "engine_627_3.wav", rpm = 1400, at_rpm = 1400 }, { file = "engine_627_4.wav", rpm = 1900 }]
+sample_gain = 1.1
+sample_load_db = 3.0
+sample_stretch = 1.3
+start = { file = "start_627.wav", gain = 1.2 }
+
+[[lamp]]
+part = "tractor"
+at = [0.5625, 2.725, 8.0]
+aim = [0.0, -0.15, 1.0]
+
+[[lamp]]
+part = "tractor"
+at = [-1.3125, 2.725, 8.0]
+aim = [0.0, -0.15, 1.0]
+
+[[lamp]]
+part = "bowl"
+kind = "tail"
+at = [1.1875, 1.8625, -9.0625]
+aim = [0.0, -0.15, -1.0]
+
+[[lamp]]
+part = "bowl"
+kind = "tail"
+at = [-1.1875, 1.8625, -9.0625]
+aim = [0.0, -0.15, -1.0]
+
+[[lamp]]
+part = "tractor"
+at = [0.725, 4.5675, 6.475]
+aim = [0.0, -0.2, 1.0]
+
+[[lamp]]
+part = "tractor"
+at = [1.725, 4.5675, 6.475]
+aim = [0.0, -0.2, 1.0]
+
+[[lamp]]
+part = "tractor"
+kind = "backup"
+at = [0.725, 4.5675, 4.665]
+aim = [0.0, -0.35, -1.0]
+
+[[lamp]]
+part = "tractor"
+kind = "backup"
+at = [1.725, 4.5675, 4.665]
+aim = [0.0, -0.35, -1.0]
+
+[[lamp]]
+part = "bowl"
+kind = "backup"
+at = [0.825, 3.8, -8.81]
+aim = [0.0, -0.3, -1.0]
+
+[[lamp]]
+part = "bowl"
+kind = "backup"
+at = [-0.825, 3.8, -8.81]
+aim = [0.0, -0.3, -1.0]
+
+[[screen]]
+name = "grade_screen"
+anchor = "cab_dash"
+needle = "cab_needle_rev"
+from_needle = [-0.105, 0.072, 0.0035]
+half = [0.146, 0.096]
+hold = "grade"
+rev = "engine.rpm"
+rev_full = 2500
+gauge_s = 0.15
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "grade"
+end = "left"
+at = [-0.195, 0.0, 0.0]
+turn_deg = 20
+height = 0.24
+width = 0.05
+step = 0.03
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "grade"
+end = "right"
+at = [0.195, 0.0, 0.0]
+turn_deg = -20
+height = 0.24
+width = 0.05
+step = 0.03
+
+[warning_light]
+part = "tractor"
+at = [1.225, 4.7475, 5.215]
+
+[exhaust]
+part = "tractor"
+at = [-0.9375, 5.45, 5.45]
+aim = [0.0, 0.8, -0.6]
+
+[[control]]
+name = "hold"
+label = "Grade hold"
+kind = "toggle"
+key = "/"
+pad = "A"
+
+[[grade_hold]]
+name = "grade"
+engine = "engine"
+body = "goose"
+edge = { body = "bowl", across = [1.0, 0.0, 0.0], width = 3.95 }
+step = 0.02
+offset_max = 1.0
+releases = "hold"
+tilt_lock = false
+
+[[recovery]]
+body = "tractor"
+side = "front"
+at = [1.0, 0.0, 8.1875]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "rear"
+side = "rear"
+at = [0.0, 0.0625, -9.0]
+through = [1.0, 0.0, 0.0]

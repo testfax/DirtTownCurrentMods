@@ -1,0 +1,9 @@
+format = 2
+id = "scraper_657e"
+name = "657-style Scraper"
+author = "hedge"
+version = 5
+
+[[item]]
+id = "scraper_657e"
+file = "scraper_657.toml"

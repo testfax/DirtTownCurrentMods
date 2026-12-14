@@ -1,5 +1,5 @@
-CZ 580 PAVER 1.0.0
-Pour Dirt Town 0.2.0 (version 3c3449b46d64) avec Dirt Town Mod Loader 2.4 ou plus
+CZ 580 PAVER 1.0.1
+Pour Dirt Town 0.2.0 (version 25c710534b58) avec Dirt Town Mod Loader 2.4 ou plus
 
 Un finisher sur chenilles, le CZ 580. Les camions versent l'asphalte dans sa trémie, et il pose la route.
 

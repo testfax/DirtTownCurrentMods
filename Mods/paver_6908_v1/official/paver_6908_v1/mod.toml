@@ -1,8 +1,8 @@
 format = 2
 id = "paver_6908_v1_mod"
-name = "PAVER 6908 V1.8"
+name = "PAVER 6908 V2.0"
 author = "Samuel Deveault"
-version = 180
+version = 200
 
 [[item]]
 id = "paver_6908_v1"
