@@ -2,7 +2,7 @@
 # their own, or back and forth between two targets. Installed as mods\autopilot\ with autopilot.dll next to this file.
 # The network is kept in mods\autopilot\routes\<network>.txt, what it learned about each machine in machines.txt.
 name = "AutoDump"
-version = "0.5.2"
+version = "0.5.3"
 author = "Fabi"
 description = "Draw routes in the world with the mouse (F7), put stations on them (load, tip, spread, wait), and machines drive there or run a plan round and round by themselves (Home). Single player."
 loader = "2.0"
