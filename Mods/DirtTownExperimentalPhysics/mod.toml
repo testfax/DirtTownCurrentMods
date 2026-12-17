@@ -1,5 +1,5 @@
 name = "Dirt Town Experimental Physics"
-version = "0.1.1"
+version = "0.2.5"
 loader = "4.0.0"
 game = ["any"]
 needs = ["DirtTownExperimentalPhysics.dll"]
@@ -39,3 +39,8 @@ help = "Keep a steady light dirt load in the bucket from waking an unoccupied, s
 name = "wheel spread"
 default = "on"
 help = "Redirect wheel transfers away from parked treads and isolated peaks. Requires pile blend and bank settling."
+
+[[setting]]
+name = "bucket compaction"
+default = "on"
+help = "Press settled dirt on flat ground and piles with loader and excavator buckets. Excludes rock buckets."

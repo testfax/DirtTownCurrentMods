@@ -1,5 +1,5 @@
 name = "DirtTownGauges"
-version = "1.0.1"
+version = "1.1.0"
 loader = "4.0.0"
 game = ["any"]
 needs = ["DirtTownGauges.dll"]
@@ -19,6 +19,16 @@ help = "Fallback for Angle Hold under Loader and Switches. Dump past -50 degrees
 name = "depth perception"
 default = "Alt+P"
 help = "Fallback for Depth Perception under Excavator and Switches. The circle hides while digging and returns when the attachment clears the ground."
+
+[[setting]]
+name = "screen page previous"
+default = "Alt+PageUp"
+help = "Fallback for Screen Page Previous in Excavator Switches."
+
+[[setting]]
+name = "screen page next"
+default = "Alt+PageDown"
+help = "Fallback for Screen Page Next in Excavator Switches."
 
 [[setting]]
 name = "auto dump"

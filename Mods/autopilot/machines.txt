@@ -1,5 +1,5 @@
 # Autopilot 0.3: per machine kind, how sharply it turns per unit of steer (1/m), and the steer direction
-compactor gain 0.2136 sign 1
+compactor gain 0.2738 sign 1
 dirtbike gain 0.1291 sign 1
 dozer gain 0.3798 sign 1
 excavator gain 0.3238 sign 1
