@@ -1,4 +1,4 @@
-name = "PAVER 6908 V2.1"
+name = "PAVER 6908 V2.3"
 
 [model]
 file = "paver_6908_v1.mesh"
@@ -390,7 +390,7 @@ metal = true
 name = "grade"
 engine = "engine"
 body = "frame"
-edge = { body = "screed_box", across = [1.0, 0.0, 0.0], width = 2.44 }
+edge = { body = "screed_box", across = [-1.0, 0.0, 0.0], width = 2.44 }
 step = 0.02
 offset_max = 3.00
 releases = "hold"

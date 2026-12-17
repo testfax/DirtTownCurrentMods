@@ -1,9 +1,0 @@
-format = 2
-id = "mj_wp25"
-name = "MJ WP25"
-author = "MJ"
-version = 3
-
-[[item]]
-id = "mj_wp25"
-file = "compactor_wp25.toml"

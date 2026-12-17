@@ -1,5 +1,5 @@
 name = "DirtTownGauges"
-version = "1.0.0"
+version = "1.0.1"
 loader = "4.0.0"
 game = ["any"]
 needs = ["DirtTownGauges.dll"]

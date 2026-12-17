@@ -1,4 +1,4 @@
--- PAVER 6908 V2.0 - Render Script (render.luau)
+-- PAVER 6908 V2.3 - Render Script (render.luau)
 -- 1. Smoothly animates both operator joysticks (with live IK driver hands!) in 1st & 3rd person.
 -- 2. Safe Multiplayer Host-Authoritative Guest Paving Relay:
 --    - Only runs on host for a guest-driven paver (`machine.is_copy() == true` and `pave_sync >= 0.03`).
@@ -97,11 +97,11 @@ function render(dt)
     if is_remote and (native or legacy) then
         local sync_thick = (machine.joint and machine.joint("pave_sync")) or 0.0
         local screed_deg = (machine.joint and machine.joint("screed_lift")) or 0.0
-        if sync_thick >= 0.03 and screed_deg <= 16.0 and fb then
+        if sync_thick >= 0.03 and screed_deg <= 10.0 and fb then
             mp_off_time = 0.0
             if not mp_logged and loader and loader.log then
                 mp_logged = true
-                loader.log(string.format("PAVER 6908 V2.0 MP relay active: is_copy=true sync=%.3f lift=%.1fdeg", sync_thick, screed_deg))
+                loader.log(string.format("PAVER 6908 V2.3 MP relay active: is_copy=true sync=%.3f lift=%.1fdeg", sync_thick, screed_deg))
             end
             local thickness = math.max(0.04, math.min(0.30, sync_thick))
             local step_m = (tune and tune.pave_step_m) or 0.22
@@ -114,7 +114,7 @@ function render(dt)
             local up  = fb:up()
             local bb  = machine.body and machine.body("screed_box") or nil
 
-            if fp and fwd and rgt and up and up.y >= 0.80 then
+            if fp and fwd and rgt and up and up.y >= 0.85 then
                 -- Always derive screed sole from root `frame` + `screed_deg` (matches step.luau 1:1, immune to remote child-body jitter!)
                 local rad = math.rad(screed_deg)
                 local cs = math.cos(rad)
@@ -174,6 +174,11 @@ function render(dt)
                             mp_last_rx, mp_last_rz = rx_end, rz_end
                             mp_last_target_y = target_y
                         elseif math.abs(ds_fwd) >= step_m and dist_moved >= step_m then
+                            -- Rate-limit vertical target jump per strip so MP bumps/wheelies never self-amplify into a mound
+                            if mp_last_target_y then
+                                local max_dy = 0.04 + 0.25 * math.abs(ds_fwd)
+                                target_y = math.max(mp_last_target_y - max_dy, math.min(mp_last_target_y + max_dy, target_y))
+                            end
                             local slope_f = math.max(-0.35, math.min(0.35, fwd.y))
                             if mp_last_target_y and math.abs(ds_fwd) >= 0.10 then
                                 local raw_slope = math.max(-0.35, math.min(0.35, (target_y - mp_last_target_y) / ds_fwd))
@@ -194,22 +199,28 @@ function render(dt)
                             local target_y_l = target_y - slope_r * left_reach
 
                             local sign = ds_fwd < 0 and -1 or 1
+                            local rev_shift = (sign < 0) and 0.42 or 0.0
+                            local send_rx = rx_end + rev_shift * sign * fx
+                            local send_rz = rz_end + rev_shift * sign * fz
+                            local send_lx = lx_end + rev_shift * sign * fx
+                            local send_lz = lz_end + rev_shift * sign * fz
+                            local send_step = (sign < 0) and math.min(0.50, math.abs(ds_fwd)) or math.min(1.05, math.abs(ds_fwd))
                             if native then
                                 print(string.format("MP18 %.4f %.4f %.4f %.4f %.5f %.5f %.3f %.4f %.4f %.3f %.4f",
-                                    rx_end,rz_end,lx_end,lz_end,sign*fx,sign*fz,math.min(1.05,math.abs(ds_fwd)),
+                                    send_rx,send_rz,send_lx,send_lz,sign*fx,sign*fz,send_step,
                                     target_y_r,target_y_l,thickness,sign*slope_f))
                             else
                             paver.pave_strip(
-                                rx_end, rz_end,
-                                lx_end, lz_end,
-                                fx, fz,
-                                math.min(1.05, math.max(step_m, dist_moved)),
+                                send_rx, send_rz,
+                                send_lx, send_lz,
+                                sign * fx, sign * fz,
+                                math.min((sign < 0) and 0.50 or 1.05, math.max(step_m, dist_moved)),
                                 target_y_r,
                                 thickness,
                                 1,
                                 mp_asphalt_mat_id,
                                 target_y_l,
-                                slope_f
+                                sign * slope_f
                             )
                             end
                         end
