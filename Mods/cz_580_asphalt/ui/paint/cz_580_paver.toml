@@ -1,0 +1,72 @@
+# CZ 580 Paver in the paint shop: each area's place in the picture (640 by 480), from the front and from behind
+[[area]]
+name = "body"
+rect = [326, 143, 155, 117]
+
+[[area]]
+name = "hood"
+rect = [226, 165, 205, 88]
+
+[[area]]
+name = "roof"
+rect = [254, 47, 247, 30]
+
+[[area]]
+name = "console"
+rect = [344, 151, 86, 35]
+
+[[area]]
+name = "hopper"
+rect = [9, 266, 432, 153]
+
+[[area]]
+name = "tow_arms"
+rect = [439, 239, 77, 47]
+
+[[area]]
+name = "screed"
+rect = [465, 224, 43, 52]
+
+[[area]]
+name = "track_frames"
+rect = [439, 270, 24, 23]
+
+[[area]]
+name = "stripes"
+rect = [8, 61, 478, 367]
+
+[[rear]]
+name = "body"
+rect = [154, 192, 289, 127]
+
+[[rear]]
+name = "hood"
+rect = [232, 164, 205, 96]
+
+[[rear]]
+name = "roof"
+rect = [125, 57, 298, 52]
+
+[[rear]]
+name = "console"
+rect = [229, 164, 86, 88]
+
+[[rear]]
+name = "hopper"
+rect = [491, 194, 74, 82]
+
+[[rear]]
+name = "tow_arms"
+rect = [88, 266, 363, 167]
+
+[[rear]]
+name = "screed"
+rect = [57, 324, 243, 140]
+
+[[rear]]
+name = "track_frames"
+rect = [191, 265, 273, 102]
+
+[[rear]]
+name = "stripes"
+rect = [59, 80, 507, 373]

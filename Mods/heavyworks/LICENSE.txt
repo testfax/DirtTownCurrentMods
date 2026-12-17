@@ -1,0 +1,32 @@
+HeavyWorks - code mod for Dirt Town
+(c) 2026 L3IRBAG. All rights reserved.
+
+HeavyWorks belongs to L3IRBAG. You may download it and use it in your own game.
+Without L3IRBAG's written permission you may not:
+ - re-upload it, in whole or in part (Nexus Mods, Steam Workshop, Discord or anywhere else);
+ - sell it or put it behind a payment;
+ - modify, decompile or patch heavyworks.dll, or reuse its code, menus or settings in another mod.
+Mod packs, videos and streams that link to the official page are welcome.
+Only L3IRBAG's own pages are official.
+
+The software is provided "as is", without warranty of any kind. L3IRBAG is not liable for any
+damage or data loss (saves included) that comes from using it. Back up your saves.
+
+Dear ImGui is used under its own MIT licence: see THIRD-PARTY-NOTICES.txt.
+
+----------------------------------------------------------------------------------------------
+
+HeavyWorks - mod de code pour Dirt Town
+(c) 2026 L3IRBAG. Tous droits reserves.
+
+HeavyWorks appartient a L3IRBAG. Tu peux le telecharger et l'utiliser dans ton jeu.
+Sans l'accord ecrit de L3IRBAG, il est interdit :
+ - de le republier, en tout ou en partie (Nexus Mods, Steam Workshop, Discord ou ailleurs) ;
+ - de le vendre ou de le mettre derriere un paiement ;
+ - de modifier, decompiler ou patcher heavyworks.dll, ou de reprendre son code, ses menus ou
+   ses reglages dans un autre mod.
+Les packs de mods, videos et lives qui renvoient vers la page officielle sont les bienvenus.
+Seules les pages de L3IRBAG sont officielles.
+
+Le logiciel est fourni "tel quel", sans garantie. L3IRBAG n'est pas responsable des dommages
+ou pertes de donnees (sauvegardes comprises) dus a son utilisation. Sauvegarde tes parties.

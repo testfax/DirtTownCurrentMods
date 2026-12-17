@@ -1,6 +1,17 @@
-# MJ WP25 - walec okolkowany 25 t. Od 0.10.2 w formacie modow gry 2: official\mj_wp25 (gra 0.2.0, 5c25db8fe242).
-# Loader 2.4.0 / 3.0.0 kopiuje official\mj_wp25 do folderu modow gry; bez loadera skopiuj go tam recznie.
+# MJ WP25 - walec okolkowany 25 t (wariant klasy "compactor", kind "wp25"). Dane: Hamm HC 250i C P (H256), karta enUS.
 name = "MJ WP25 roller"
-version = "0.10.2"
+version = "0.8.0"
 author = "MJ"
-description = "single drum roller, 24.6 t, drum 1803 x 2140 mm, padfoot (manufacturer spec sheet data), 160 kW, 12 km/h, drum as two road wheels. Original model. Game mod format 2."
+description = "walec okolkowany 25 t: single drum roller, 24.6 t, drum 1803 x 2140 mm, padfoot."
+loader = "2.0"
+enabled = true
+needs = ["machines/compactor_wp25.toml", "machines/compactor_wp25.mesh", "machines/compactor_wp25.coarse"]
+
+[[catalog]]
+name = "mj_wp25"                # v0.7.2: max 12 znakow (gra: 15 z dopiskiem _2.._99); bylo "compactor_wp25"
+display = "MJ WP25"
+class = "compactor"
+kind = "wp25"
+type = "machine"
+price = 300000                 # v0.7.3: cena z tabeli ekonomii MJ (jedna cena w sklepie i w modzie MJ Ekonomia)
+tagline = "Walec okolkowany 25 t, 24.6 t, 2.14 m drum."

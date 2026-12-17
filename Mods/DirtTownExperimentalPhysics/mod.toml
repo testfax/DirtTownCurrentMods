@@ -1,0 +1,41 @@
+name = "Dirt Town Experimental Physics"
+version = "0.1.0"
+loader = "4.0.0"
+game = ["any"]
+needs = ["DirtTownExperimentalPhysics.dll"]
+events = ["tick"]
+
+[[setting]]
+name = "dirt physics"
+default = "on"
+help = "Protect ground directly under parked tires and tread runs in single player and on the host."
+
+[[setting]]
+name = "loose dirt"
+default = "on"
+help = "Let a full tread shed incoming dirt to nearby open ground when bank settling is enabled."
+
+[[setting]]
+name = "pile blend"
+default = "on"
+help = "Allow new deposits to spread down steep banks around every recognized track layout."
+
+[[setting]]
+name = "pile damping"
+default = "on"
+help = "Use a gentler 55% target grade for new fill. Turning this off uses 70%. Requires bank settling."
+
+[[setting]]
+name = "bank settling"
+default = "on"
+help = "Offer real soil to nearby open ground through the game settling pass. Requires pile blend."
+
+[[setting]]
+name = "excavator rest"
+default = "on"
+help = "Keep a steady light dirt load in the bucket from waking an unoccupied, sleeping excavator."
+
+[[setting]]
+name = "wheel spread"
+default = "on"
+help = "Redirect soil pushed by tracks away from isolated peaks. Requires pile blend and bank settling."

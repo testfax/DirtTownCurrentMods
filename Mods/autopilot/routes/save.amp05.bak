@@ -1,0 +1,2 @@
+# Autopilot route network 0.4
+# node x y z | link from to [r = driven backwards, s = single lane] | station node type tonnes seconds spread_m spread_kmh name | pass node hold_m

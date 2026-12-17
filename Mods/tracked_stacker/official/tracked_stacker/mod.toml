@@ -1,0 +1,13 @@
+format = 2
+id = "tracked_stacker_mod"
+name = "Tracked Stackers"
+author = "volsa"
+version = 10
+
+[[item]]
+id = "tracked_stacker"
+file = "tracked_stacker.toml"
+
+[[item]]
+id = "tracked_stacker_long"
+file = "tracked_stacker_long.toml"

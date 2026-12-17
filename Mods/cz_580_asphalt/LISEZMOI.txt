@@ -1,7 +1,7 @@
-CZ 580 PAVER 1.0.1
+CZ 580 PAVER 1.2.0
 Pour Dirt Town 0.2.0 (version 25c710534b58) avec Dirt Town Mod Loader 2.4 ou plus
 
-Un finisher sur chenilles, le CZ 580. Les camions versent l'asphalte dans sa trémie, et il pose la route.
+Un finisher sur chenilles, le CZ 580. Les camions versent de l'asphalte, du gravier, de la grave, du sable ou de la terre dans sa trémie (la terre végétale y entre aussi et devient de la terre), et il la pose.
 
 INSTALLATION
 1. Ferme le jeu.
@@ -12,10 +12,17 @@ INSTALLATION
 4. Lance le jeu. La machine est dans le menu des engins.
 En multijoueur, tout le monde doit avoir les deux dossiers, dans la même version.
 
-POSER DE L'ASPHALTE
-1. Verse de l'asphalte dans la trémie (10 m3). Le surplus va dans la réserve (30 m3). L : en acheter, 50 $ par m3.
+POSER
+1. Verse une matière dans la trémie (10 m3). Le surplus va dans la réserve (30 m3). L : acheter de l'asphalte, 50 $ par m3, ou
+   encore de la matière chargée. Une seule matière à la fois : garde N 1 seconde pour vider la trémie avant de changer.
 2. Descends la table et règle l'épaisseur (4 à 30 cm).
 3. K démarre la pose. Avance. K l'arrête. Elle s'arrête aussi quand tu descends de la machine.
+Toutes les matières sont posées meubles, à 20 % de compactage : passe le rouleau dessus.
+L'atelier de peinture repeint la machine zone par zone.
+
+FAIRE DE L'ASPHALTE
+Mets du gravier ou de la grave routière (roadmix) dans le crible : il en sort de l'asphalte.
+
 La liste des touches s'affiche en jeu avec F1. Elles se changent dans le menu des commandes.
 
 CONSEILLÉ

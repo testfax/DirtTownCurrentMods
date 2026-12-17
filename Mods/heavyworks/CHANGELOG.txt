@@ -1,0 +1,49 @@
+HeavyWorks - Patch notes
+========================
+
+3.8.0
+-----
+Language
+- HeavyWorks now follows the game's language: French when the game is in French,
+  English for every other language.
+- Change the language in the game's options and HeavyWorks follows within a couple of
+  seconds, no restart needed.
+- Translated: the F7 / Ctrl+K and Ctrl+G menus, the game's tool names, and the
+  excavator messages ("on its way...", "locked on", "lower the boom ... m more").
+- The "langue" setting can still force fr or en. Left on "auto", it follows the game.
+
+Compatibility with other mods
+- On start, HeavyWorks reads the keys used by every other installed mod (their
+  mod.toml and their .ini files in mod_configs).
+- If another mod already uses the controls menu key (F7 by default), HeavyWorks leaves
+  it to that mod, and Ctrl+K opens the menu instead.
+- In the keys pages, a key that another installed mod also uses gets an orange bar;
+  hover it to see which mod.
+- Tools from mods that only add tools (no machine) stay visible on every machine in
+  the R list.
+
+3.7.0
+-----
+- The controls menu now opens with F7. Ctrl+K is a backup key that always works.
+- Per-machine tool list: when you press R in the cab (switch attachment), each machine
+  only lists its own buckets and tools plus the game's ones. Tools made for other
+  machines are hidden.
+- Keys page: separate main key and backup key for the controls menu.
+- A key set twice inside HeavyWorks gets a red bar; hover it to see where else it is used.
+- Lever controls page: new "Reset all to the game's controls" button.
+
+3.6.0
+-----
+- Ctrl+G > Mount now puts the bucket straight onto the quick coupler, using the
+  game's own "Put it on" from the station. No more lowering the arm by hand.
+- If the tool is not on the site yet, HeavyWorks brings it first, then mounts it.
+
+Notes
+- Requires the Dirt Town Mod Loader (4.0.1 or newer) with "extended luau = true"
+  in mod_configs\mod_loader.ini.
+- HeavyWorks never changes the game's files. It goes through the Mod Loader, which
+  chains mods that hook the same place.
+- The features that call the game's code (mounting from Ctrl+G, the per-machine R
+  list) are made for game build 25c710534b58. HeavyWorks checks the game's code
+  first: on another build, or if another mod already changed the same code, those
+  features switch themselves off instead of crashing. The menus keep working.

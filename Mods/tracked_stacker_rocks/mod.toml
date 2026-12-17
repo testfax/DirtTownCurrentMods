@@ -1,0 +1,6 @@
+name = "Tracked Stackers: belt"
+version = "0.2.8"
+author = "volsa"
+description = "The belt of the tracked stackers: without it they cannot be switched on."
+loader = "3.0"
+game = ["a6b08be93651", "25c710534b58", "3c3449b46d64", "5c25db8fe242"]

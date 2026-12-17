@@ -1,10 +1,9 @@
 -- CZ 580 Paver, on the game that simulates the machine: the screed, the hopper's load and the driver's keys.
--- The asphalt itself is laid by cz_580_paver_render.luau. What a script cannot do is in cz_580_asphalt.dll (library cz_580_paver).
+-- The layer itself, of asphalt or of any other material tipped in, is laid by cz_580_paver_render.luau. What a script cannot do is in cz_580_asphalt.dll (library cz_580_paver).
 
 local cz = cz_580_paver
 local HOPPER = 10 -- m3 kept in the hopper
 local RESERVE = 30 -- m3 the paver holds besides: 40 in all
-local PRICE = 50 -- dollars a m3
 
 -- places on the machine, in metres: x to the left, y up, z ahead, from the hull's middle, the screed down
 local HITCH_Y, HITCH_Z = -0.15, 0.5
@@ -30,6 +29,7 @@ local thick = tune.thickness
 local reserve: number? = nil
 local full = HOPPER -- m3: what the hopper takes, HOPPER at most
 local filling = false -- the reserve is topping the hopper up
+local kind = -1 -- the load's material: a number of the game's, -1 for none yet
 local owed = 0 -- m3 laid and not yet taken out of the hopper
 local was: vector? = nil
 local said, quiet = "", 0
@@ -63,15 +63,15 @@ local function onScreed(at, side, up, on, x: number, y: number, z: number)
 end
 
 -- The ground the layer goes on: a plane through heights read round the screed's edge, as many behind it as ahead. Where
--- asphalt lies already, the ground is its top less the layer: the new one follows on from it. Gives the middle's height,
--- half the rise from a to b, and the share of the ground just ahead that has no asphalt yet.
+-- the paver's layer lies already, the ground is its top less the layer: the new one follows on from it. Gives the middle's height,
+-- half the rise from a to b, and the share of the ground just ahead that has no layer yet.
 local function ground(a, b, on)
 	local n, sx, sy, sxx, sxy, bare = 0, 0, 0, 0, 0, 0
 	for row = -2, 2 do
 		for i = 0, 6 do
 			local x = i / 6 * 2 - 1
 			local p = a + (b - a) * ((x + 1) / 2) + on * (row * 0.4)
-			local y, paved = cz.height(p.x, p.z)
+			local y, paved = cz.height(p.x, p.z, kind)
 			if y then
 				if paved == 1 then y -= thick elseif row == 2 then bare += 1 / 7 end
 				n += 1
@@ -88,6 +88,7 @@ local function ground(a, b, on)
 	return (sy - slope * sx) / n, slope, bare
 end
 
+-- buys more of what is loaded, asphalt for an empty hopper:
 -- fills up to HOPPER and RESERVE in all, as far as the money goes: it comes into the reserve, which then fills the hopper
 local function buy(p)
 	local good, other = cz.read(p.x, p.y, p.z)
@@ -99,18 +100,18 @@ local function buy(p)
 		say("The hopper is full", "La trémie est pleine")
 		return
 	end
-	local money = cz.money()
+	local money, price, name = cz.money(), cz.price(kind), cz.name(kind)
 	if money == nil then return end
-	want = math.min(want, math.max(0, money) / PRICE)
+	want = math.min(want, math.max(0, money) / price)
 	if want < 0.05 then
-		say("Not enough money for asphalt", "Pas assez d'argent pour l'asphalte")
+		say("Not enough money", "Pas assez d'argent")
 		return
 	end
 	reserve = r + want
 	filling = true
-	local cost = math.ceil(want * PRICE)
+	local cost = math.ceil(want * price)
 	cz.add_money(-cost)
-	say(string.format("%.1f m3 of asphalt: -$%d", want, cost), string.format("%.1f m3 d'asphalte : -%d $", want, cost))
+	say(string.format("%.1f m3 %s: -$%d", want, name, cost), string.format("%.1f m3 %s : -%d $", want, name, cost))
 end
 
 -- The game's grade hold: while it is on, the screed's edge goes to the grade. The lever gives the screed back to the driver.
@@ -160,11 +161,11 @@ function step(dt)
 		local more, less = machine.pressed("thicker"), machine.pressed("thinner")
 		if more or less then
 			thick = math.clamp(thick + (if more then 0.02 else -0.02), 0.04, 0.3)
-			say(string.format("Asphalt: %d cm", math.round(thick * 100)), string.format("Asphalte : %d cm", math.round(thick * 100)))
+			say(string.format("Layer: %d cm", math.round(thick * 100)), string.format("Couche : %d cm", math.round(thick * 100)))
 		end
 		if machine.pressed("pave") then
 			if not ok then
-				say("CZ 580 Paver: the CZ 580 Asphalt mod is needed to lay asphalt", "CZ 580 Paver : il faut le mod CZ 580 Asphalt pour poser l'asphalte")
+				say("CZ 580 Paver: the CZ 580 Asphalt mod is needed to pave", "CZ 580 Paver : il faut le mod CZ 580 Asphalt pour poser")
 			else
 				work = not work
 				if work then say("Paving on", "Pose en marche") else say("Paving off", "Pose arrêtée") end
@@ -180,7 +181,7 @@ function step(dt)
 		end
 	end
 
-	-- the load: what is over the hopper's share goes into the reserve, which fills the hopper again while it paves
+	-- the load: what is over the hopper's share goes into the reserve, which is laid first; the hopper stays full until it is empty
 	local good, other = 0, 0
 	if ok then
 		if reserve == nil then reserve = cz.reserve(hopper.x, hopper.y, hopper.z) end
@@ -191,17 +192,18 @@ function step(dt)
 				r += gone
 				if most and most > 0.5 then full = math.min(HOPPER, most * 0.97) end
 			end
-			good, other = cz.read(hopper.x, hopper.y, hopper.z)
-			good, other = good or 0, other or 0
-			if owed > 0.01 then -- the road takes it out of the hopper
-				local out = math.min(owed, good)
+			good, other, kind = cz.read(hopper.x, hopper.y, hopper.z)
+			good, other, kind = good or 0, other or 0, kind or -1
+			if owed > 0.01 then -- the road takes it out of the reserve, and out of the hopper once that is empty
+				local spare = math.min(owed, r)
+				r -= spare
+				local out = math.min(owed - spare, good)
 				if out > 0 then cz.take(hopper.x, hopper.y, hopper.z, out) end
 				good -= out
-				r = math.max(0, r - (owed - out))
 				owed = 0
 			end
 			-- the reserve fills the hopper little by little, 5 m3 a second, and again each time the heap gets low
-			if good < full * 0.85 then filling = true end
+			if good < full * 0.95 then filling = true end
 			if filling and r > 0 then
 				local want = math.min(r, 5 * dt, math.max(0, full - good))
 				local put = if want > 0 then cz.fill(hopper.x, hopper.y, hopper.z, want) or 0 else 0
@@ -216,8 +218,8 @@ function step(dt)
 		if driven and math.abs(machine.lever("empty")) > 0.5 then
 			emptying += dt
 			if emptying >= 1 and emptying - dt < 1 then
+				cz.clear(hopper.x, hopper.y, hopper.z) -- the rest first: without the load, it would be the load
 				if good > 0 then cz.take(hopper.x, hopper.y, hopper.z, good) end
-				cz.clear(hopper.x, hopper.y, hopper.z)
 				reserve, owed, good, other = 0, 0, 0, 0
 				say("The hopper is empty", "La trémie est vidée")
 			end
@@ -271,15 +273,15 @@ function step(dt)
 	if driven and ok then
 		local metres = all / math.max(0.02, (wl + wr) * thick)
 		local limit = 9
-		if work and low then -- it slows down and stops where the asphalt ends
+		if work and low then -- it slows down and stops where the load ends
 			if all < 0.05 then
 				limit = 0
-				once("No asphalt left: have some tipped in, buy some, or stop paving", "Plus d'asphalte : fais-en benner, achètes-en, ou arrête la pose")
+				once("Nothing left to lay: have some tipped in, buy some, or stop paving", "Plus rien à poser : fais-en benner, achètes-en, ou arrête la pose")
 			elseif metres < 3 then
 				limit = 0.3 + metres * 0.7
 			end
 		end
 		cz.speed(if work then 1 else 0, limit)
-		cz.show(good, other, metres, reserve or 0, wl + wr, thick)
+		cz.show(good, other, metres, reserve or 0, wl + wr, thick, kind)
 	end
 end

@@ -2,7 +2,7 @@ format = 2
 id = "cz_580_paver"
 name = "CZ 580 Paver"
 author = "CZ"
-version = 5
+version = 18
 
 [[item]]
 id = "cz_580_paver"

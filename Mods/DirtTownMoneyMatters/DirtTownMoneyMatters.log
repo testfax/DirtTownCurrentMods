@@ -1,0 +1,535 @@
+2026-12-16   02:04:42  host  map=  MAP_OPEN version=0.1.6 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:04:42  host  map=start.save  SESSION slot=0 player=76561197961454165 records=39
+2026-12-16   02:04:52  host  map=start.save  SESSION_END revision=39
+2026-12-16   02:04:52  host  map=  MAP_OPEN version=0.1.6 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:04:52  host  map=player-test.101.save  SESSION slot=0 player=76561197961454165 records=48
+2026-12-16   02:05:35  host  map=player-test.101.save  FORWARD revision=49 enabled=1
+2026-12-16   02:05:35  host  map=player-test.101.save  PROFILE_SAVED steam=76561197961454165 credits=100000.00
+2026-12-16   02:06:36  host  map=player-test.101.save  F10 revision=50 enabled=1
+2026-12-16   02:27:30  host  map=player-test.101.save  SESSION_END revision=50
+2026-12-16   02:27:30  host  map=  MAP_OPEN version=0.1.6 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:27:30  host  map=start.save  SESSION slot=0 player=76561197961454165 records=39
+2026-12-16   02:34:27  host  map=  MAP_OPEN version=0.1.6 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:34:27  host  map=start.save  SESSION slot=0 player=76561197961454165 records=39
+2026-12-16   02:34:39  host  map=start.save  SESSION_END revision=39
+2026-12-16   02:34:39  host  map=  MAP_OPEN version=0.1.6 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:34:39  host  map=player-test.101.save  SESSION slot=0 player=76561197961454165 records=50
+2026-12-16   02:34:39  host  map=player-test.101.save  PROFILE_SAVED steam=76561197961454165 credits=100000.00
+2026-12-16   02:37:03  host  map=player-test.101.save  SESSION_END revision=50
+2026-12-16   02:37:03  host  map=  MAP_OPEN version=0.1.6 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:37:03  host  map=start.save  SESSION slot=0 player=76561197961454165 records=39
+2026-12-16   02:47:53  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:47:53  host  map=start.save  SESSION slot=0 player=76561197961454165 records=39
+2026-12-16   02:47:53  host  map=start.save  JOIN revision=40 steam=76561197961454165 name=Host item= amount=20400.00 balance=100000.00
+2026-12-16   02:48:03  host  map=start.save  SESSION_END revision=40
+2026-12-16   02:48:03  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:48:03  host  map=player-test.101.save  SESSION slot=0 player=76561197961454165 records=63
+2026-12-16   02:48:03  host  map=player-test.101.save  JOIN revision=64 steam=76561197961454165 name=Host item= amount=20400.00 balance=100000.00
+2026-12-16   02:50:36  host  map=player-test.101.save  CONNECTED slot=1 steam=76561198302340328
+2026-12-16   02:50:36  host  map=player-test.101.save  JOIN revision=65 steam=76561198302340328 name=Player 0328 item= amount=20400.00 balance=20400.00
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=34 last=36 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=37 last=39 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=40 last=42 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=43 last=45 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=46 last=48 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=49 last=51 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  F10 TX guest slot 1 revision 50 block (submitted)
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=52 last=54 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=55 last=57 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=58 last=60 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=61 last=63 submitted
+2026-12-16   02:50:38  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=64 last=65 submitted
+2026-12-16   02:50:40  host  map=player-test.101.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=65
+2026-12-16   02:50:40  host  map=player-test.101.save  F10 ACK guest slot 1 revision 50 blocked
+2026-12-16   02:53:19  host  map=player-test.101.save  RESCUES revision=66 enabled=1
+2026-12-16   02:53:19  host  map=player-test.101.save  SYNC_TX slot=1 steam=76561198302340328 first=66 last=66 submitted
+2026-12-16   02:53:19  host  map=player-test.101.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=66
+2026-12-16   02:58:03  host  map=player-test.101.save  SESSION_END revision=66
+2026-12-16   02:58:03  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   02:58:03  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:00:49  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:00:49  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:00:49  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:06:58  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:06:58  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:07:11  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:07:11  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:07:11  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:07:14  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:07:14  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:07:14  host  map=player-test.102.save  SESSION slot=0 player=76561197961454165 records=14
+2026-12-16   03:07:14  host  map=player-test.102.save  MAP revision=1 host=76561197961454165 previous=
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=2 item=bagger288 amount=323000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=3 item=bulldozer_d11 amount=258000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=4 item=cat995_bigbucket amount=635000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=5 item=cat995_native amount=581000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=6 item=cz_580_paver amount=123000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=7 item=dragline amount=888000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=8 item=liebherr_r9350 amount=588000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=9 item=paver_6908_v1 amount=92000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=10 item=scraper_627f amount=193000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=11 item=scraper_657e amount=288000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=12 item=strip_miner amount=254000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=13 item=tracked_stacker amount=133000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  PRICE revision=14 item=tracked_stacker_long amount=201000.00 source=auto
+2026-12-16   03:07:14  host  map=player-test.102.save  JOIN revision=15 steam=76561197961454165 name=Host item= amount=20400.00 balance=20400.00
+2026-12-16   03:07:14  host  map=player-test.102.save  OBJECTIVES revision=16 done=1 total=1 eligible=0
+2026-12-16   03:08:15  host  map=player-test.102.save  SESSION_END revision=16
+2026-12-16   03:08:15  host  map=  MAP_OPEN version=0.1.8 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:08:15  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:19:31  host  map=  MAP_OPEN version=0.1.9 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:19:31  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:19:39  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:19:39  host  map=  MAP_OPEN version=0.1.9 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:19:40  host  map=player-test.102.save  SESSION slot=0 player=76561197961454165 records=29
+2026-12-16   03:19:40  host  map=player-test.102.save  PLAYER_NAME revision=30 steam=76561197961454165 name=Medi0cr3
+2026-12-16   03:19:56  host  map=player-test.102.save  CONNECTED slot=1 steam=76561198302340328
+2026-12-16   03:19:56  host  map=player-test.102.save  JOIN revision=31 steam=76561198302340328 name=Saurus item= amount=20400.00 balance=20400.00
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-16   03:19:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=31 last=31 submitted
+2026-12-16   03:20:01  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=31
+2026-12-16   03:22:51  host  map=player-test.102.save  FORWARD revision=32 enabled=1
+2026-12-16   03:22:51  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:22:51  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=32 last=32 submitted
+2026-12-16   03:22:51  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=32
+2026-12-16   03:22:53  host  map=player-test.102.save  FORWARD revision=33 enabled=0
+2026-12-16   03:22:53  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=33 last=33 submitted
+2026-12-16   03:22:53  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=33
+2026-12-16   03:22:54  host  map=player-test.102.save  FORWARD revision=34 enabled=1
+2026-12-16   03:22:54  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:22:54  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=34 last=34 submitted
+2026-12-16   03:22:54  host  map=player-test.102.save  FORWARD revision=35 enabled=0
+2026-12-16   03:22:54  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=35 last=35 submitted
+2026-12-16   03:22:55  host  map=player-test.102.save  FORWARD revision=36 enabled=1
+2026-12-16   03:22:55  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:22:55  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=36 last=36 submitted
+2026-12-16   03:22:55  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=36
+2026-12-16   03:22:58  host  map=player-test.102.save  FORWARD revision=37 enabled=0
+2026-12-16   03:22:58  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=37 last=37 submitted
+2026-12-16   03:22:59  host  map=player-test.102.save  FORWARD revision=38 enabled=1
+2026-12-16   03:22:59  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:22:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=38 last=38 submitted
+2026-12-16   03:22:59  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=38
+2026-12-16   03:24:06  host  map=player-test.102.save  F10 revision=39 enabled=1
+2026-12-16   03:24:06  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=39 last=39 submitted
+2026-12-16   03:24:06  host  map=player-test.102.save  F10 TX guest slot 1 revision 39 block (submitted)
+2026-12-16   03:24:08  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=39
+2026-12-16   03:24:08  host  map=player-test.102.save  F10 ACK guest slot 1 revision 39 blocked
+2026-12-16   03:24:08  host  map=player-test.102.save  F10 revision=40 enabled=0
+2026-12-16   03:24:08  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=40 last=40 submitted
+2026-12-16   03:24:08  host  map=player-test.102.save  F10 TX guest slot 1 revision 40 allow (submitted)
+2026-12-16   03:24:09  host  map=player-test.102.save  F10 revision=41 enabled=1
+2026-12-16   03:24:09  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=41 last=41 submitted
+2026-12-16   03:24:09  host  map=player-test.102.save  F10 TX guest slot 1 revision 41 block (submitted)
+2026-12-16   03:24:09  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=41
+2026-12-16   03:24:09  host  map=player-test.102.save  F10 ACK guest slot 1 revision 41 blocked
+2026-12-16   03:24:16  host  map=player-test.102.save  RESCUES revision=42 enabled=1
+2026-12-16   03:24:16  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=42 last=42 submitted
+2026-12-16   03:24:16  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:24:16  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:24:17  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=42
+2026-12-16   03:24:18  host  map=player-test.102.save  RESCUES revision=43 enabled=0
+2026-12-16   03:24:18  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=43 last=43 submitted
+2026-12-16   03:24:19  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=43
+2026-12-16   03:24:20  host  map=player-test.102.save  RESCUES revision=44 enabled=1
+2026-12-16   03:24:20  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=44 last=44 submitted
+2026-12-16   03:24:20  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:24:20  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:24:20  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=44
+2026-12-16   03:29:44  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=large_loader pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-16   03:29:51  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=1.000 engine=ok position=ok kg=26000
+2026-12-16   03:30:52  host  map=player-test.102.save  RESCUE_REPORT_RX slot=1 steam=76561198302340328 vehicle=large_loader
+2026-12-16   03:30:52  host  map=player-test.102.save  RESCUE_REPORT_RX slot=1 steam=76561198302340328 vehicle=large_loader
+2026-12-16   03:30:52  host  map=player-test.102.save  RESCUE_START revision=45 steam=76561198302340328 vehicle=large_loader cause=tipped seconds=900 deadline=1797417952
+2026-12-16   03:30:52  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=45 last=45 submitted
+2026-12-16   03:30:54  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=45
+2026-12-16   03:32:59  host  map=player-test.102.save  RECOVERY_REQUEST_RX slot=1 steam=76561198302340328 vehicle=large_loader incident=45 action=respawn
+2026-12-16   03:32:59  host  map=player-test.102.save  RESCUE_CHARGE revision=46 steam=76561198302340328 vehicle=large_loader reason=respawn amount=10000.00 balance=10400.00
+2026-12-16   03:32:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=46 last=46 submitted
+2026-12-16   03:32:59  host  map=player-test.102.save  RESCUE_CLEARED revision=47 steam=76561198302340328 name=Saurus item=large_loader amount=0.00 balance=10400.00
+2026-12-16   03:32:59  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=47 last=47 submitted
+2026-12-16   03:33:00  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=47
+2026-12-16   03:33:50  host  map=player-test.102.save  SESSION_END revision=47
+2026-12-16   03:33:50  host  map=  MAP_OPEN version=0.1.9 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:33:50  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:34:29  host  map=  MAP_OPEN version=0.1.9 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:34:29  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:34:37  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:34:37  host  map=  MAP_OPEN version=0.1.9 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:34:37  host  map=player-test.102.save  SESSION slot=0 player=76561197961454165 records=47
+2026-12-16   03:34:37  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:34:37  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:34:46  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=1.000 engine=ok position=ok kg=26000
+2026-12-16   03:35:20  host  map=player-test.102.save  SESSION_END revision=47
+2026-12-16   03:35:20  host  map=  MAP_OPEN version=0.1.9 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:35:20  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:41:33  host  map=  MAP_OPEN version=0.1.10 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:41:33  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:41:44  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:41:44  host  map=  MAP_OPEN version=0.1.10 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:41:44  host  map=player-test.102.save  SESSION slot=0 player=76561197961454165 records=57
+2026-12-16   03:41:44  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:41:44  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:41:49  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=1.000 engine=ok position=ok kg=26000
+2026-12-16   03:42:00  host  map=player-test.102.save  CONNECTED slot=1 steam=76561198302340328
+2026-12-16   03:42:00  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=34 last=36 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=37 last=39 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  F10 TX guest slot 1 revision 39 block (submitted)
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=40 last=42 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  F10 TX guest slot 1 revision 40 allow (submitted)
+2026-12-16   03:42:02  host  map=player-test.102.save  F10 TX guest slot 1 revision 41 block (submitted)
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=43 last=45 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=46 last=48 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=49 last=51 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=52 last=54 submitted
+2026-12-16   03:42:02  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=55 last=57 submitted
+2026-12-16   03:42:04  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=57
+2026-12-16   03:42:04  host  map=player-test.102.save  F10 ACK guest slot 1 revision 41 blocked
+2026-12-16   03:43:33  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:46:22  host  map=player-test.102.save  PURCHASE revision=58 steam=76561198302340328 name=Saurus item=hauler amount=10000.00 balance=400.00
+2026-12-16   03:46:22  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=58 last=58 submitted
+2026-12-16   03:46:24  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=58
+2026-12-16   03:46:36  host  map=player-test.102.save  FIRST_VEHICLE revision=59 steam=76561198302340328 name=Saurus item=hauler amount=0.00 balance=400.00
+2026-12-16   03:46:36  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=59 last=59 submitted
+2026-12-16   03:46:37  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=59
+2026-12-16   03:46:44  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=hauler pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-16   03:47:37  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=1.000 engine=ok position=ok kg=26000
+2026-12-16   03:47:50  host  map=player-test.102.save  RESCUE_START revision=60 steam=76561198302340328 vehicle=hauler cause=tipped seconds=900 deadline=1797418970
+2026-12-16   03:47:50  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=60 last=60 submitted
+2026-12-16   03:47:51  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=60
+2026-12-16   03:48:21  host  map=player-test.102.save  RESCUE_CLEARED revision=61 steam=76561198302340328 name=Saurus item=hauler amount=0.00 balance=400.00
+2026-12-16   03:48:21  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=61 last=61 submitted
+2026-12-16   03:48:22  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=61
+2026-12-16   03:48:35  host  map=player-test.102.save  RESCUE_REPORT_RX slot=1 steam=76561198302340328 vehicle=hauler
+2026-12-16   03:48:35  host  map=player-test.102.save  RESCUE_START revision=62 steam=76561198302340328 vehicle=hauler cause=tipped seconds=900 deadline=1797419015
+2026-12-16   03:48:35  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=62 last=62 submitted
+2026-12-16   03:48:36  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=62
+2026-12-16   03:48:41  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:48:49  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=hauler pose=ok up=0.190 engine=ok position=ok kg=35000
+2026-12-16   03:49:06  host  map=player-test.102.save  RECOVERY_REQUEST_RX slot=1 steam=76561198302340328 vehicle=hauler incident=62 action=respawn
+2026-12-16   03:49:06  host  map=player-test.102.save  RESCUE_CHARGE revision=63 steam=76561198302340328 vehicle=hauler reason=respawn amount=10000.00 balance=-9600.00
+2026-12-16   03:49:06  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=63 last=63 submitted
+2026-12-16   03:49:07  host  map=player-test.102.save  RESCUE_CLEARED revision=64 steam=76561198302340328 name=Saurus item=hauler amount=0.00 balance=-9600.00
+2026-12-16   03:49:07  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=64 last=64 submitted
+2026-12-16   03:49:08  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=64
+2026-12-16   03:49:10  host  map=player-test.102.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:53:29  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:53:33  host  map=player-test.102.save  FIRST_VEHICLE revision=65 steam=76561197961454165 name=Medi0cr3 item=dirtbike amount=0.00 balance=20400.00
+2026-12-16   03:53:33  host  map=player-test.102.save  SYNC_TX slot=1 steam=76561198302340328 first=65 last=65 submitted
+2026-12-16   03:53:33  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=0.000 engine=ok position=unknown kg=130
+2026-12-16   03:53:35  host  map=player-test.102.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=65
+2026-12-16   03:53:35  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:53:37  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=0.000 engine=ok position=unknown kg=130
+2026-12-16   03:54:02  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:54:07  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=0.000 engine=ok position=unknown kg=130
+2026-12-16   03:54:20  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:54:22  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=0.000 engine=ok position=unknown kg=130
+2026-12-16   03:55:02  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:55:55  host  map=player-test.102.save  DISCONNECTED slot=1 steam=76561198302340328
+2026-12-16   03:56:30  host  map=player-test.102.save  SESSION_END revision=65
+2026-12-16   03:56:30  host  map=  MAP_OPEN version=0.1.10 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:56:30  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:58:05  host  map=  MAP_OPEN version=0.1.10 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:58:05  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   03:58:14  host  map=start.save  SESSION_END revision=40
+2026-12-16   03:58:14  host  map=  MAP_OPEN version=0.1.10 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:58:15  host  map=player-test.102.save  SESSION slot=0 player=76561197961454165 records=65
+2026-12-16   03:58:15  host  map=player-test.102.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   03:58:15  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   03:58:20  host  map=player-test.102.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=0.976 engine=ok position=ok kg=26000
+2026-12-16   03:58:54  host  map=player-test.102.save  SESSION_END revision=65
+2026-12-16   03:58:54  host  map=  MAP_OPEN version=0.1.10 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   03:58:54  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:05:48  host  map=  MAP_OPEN version=0.1.12 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:05:48  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:05:57  host  map=start.save  SESSION_END revision=40
+2026-12-16   04:05:57  host  map=  MAP_OPEN version=0.1.12 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:05:58  host  map=player-test.103.save  SESSION slot=0 player=76561197961454165 records=14
+2026-12-16   04:05:58  host  map=player-test.103.save  MAP revision=1 host=76561197961454165 previous=
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=2 item=bagger288 amount=851000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=3 item=bulldozer_d11 amount=638000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=4 item=cat995_bigbucket amount=1500000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=5 item=cat995_native amount=994000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=6 item=cz_580_paver amount=176000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=7 item=dragline amount=1629000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=8 item=liebherr_r9350 amount=1462000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=9 item=paver_6908_v1 amount=96000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=10 item=scraper_627f amount=376000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=11 item=scraper_657e amount=796000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=12 item=strip_miner amount=646000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=13 item=tracked_stacker amount=200000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  PRICE revision=14 item=tracked_stacker_long amount=417000.00 source=auto
+2026-12-16   04:05:58  host  map=player-test.103.save  JOIN revision=15 steam=76561197961454165 name=Medi0cr3 item= amount=20400.00 balance=20400.00
+2026-12-16   04:05:58  host  map=player-test.103.save  OBJECTIVES revision=16 done=1 total=1 eligible=0
+2026-12-16   04:07:37  host  map=player-test.103.save  FORWARD revision=17 enabled=1
+2026-12-16   04:07:37  host  map=player-test.103.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   04:08:59  host  map=player-test.103.save  F10 revision=18 enabled=1
+2026-12-16   04:09:15  host  map=player-test.103.save  RESCUES revision=19 enabled=1 unlock_utc_seconds=1797505755
+2026-12-16   04:09:15  host  map=player-test.103.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=1.000 engine=ok position=ok kg=26000
+2026-12-16   04:09:33  host  map=player-test.103.save  SESSION_END revision=19
+2026-12-16   04:09:33  host  map=  MAP_OPEN version=0.1.12 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:09:33  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:18:18  host  map=  MAP_OPEN version=0.1.12 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:18:18  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:18:27  host  map=start.save  SESSION_END revision=40
+2026-12-16   04:18:27  host  map=  MAP_OPEN version=0.1.12 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:18:27  host  map=player-test.103.save  SESSION slot=0 player=76561197961454165 records=19
+2026-12-16   04:18:27  host  map=player-test.103.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   04:18:27  host  map=player-test.103.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   04:18:36  host  map=player-test.103.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dozer pose=ok up=1.000 engine=ok position=ok kg=26000
+2026-12-16   04:20:48  host  map=player-test.103.save  SESSION_END revision=19
+2026-12-16   04:20:48  host  map=  MAP_OPEN version=0.1.12 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:20:48  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:23:03  host  map=  MAP_OPEN version=0.1.13 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:23:03  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   04:23:03  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:28:13  host  map=  MAP_OPEN version=0.1.13 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:28:13  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   04:28:13  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:28:26  host  map=start.save  SESSION_END revision=40
+2026-12-16   04:28:26  host  map=  MAP_OPEN version=0.1.13 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:28:26  host  map=player-test.104.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   04:28:26  host  map=player-test.104.save  SESSION slot=0 player=76561197961454165 records=15
+2026-12-16   04:28:26  host  map=player-test.104.save  MAP revision=1 host=76561197961454165 previous=
+2026-12-16   04:28:26  host  map=player-test.104.save  SYSTEM revision=2 enabled=0
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=3 item=bagger288 amount=748000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=4 item=bulldozer_d11 amount=502000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=5 item=cat995_bigbucket amount=1050000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=6 item=cat995_native amount=888000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=7 item=cz_580_paver amount=155000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=8 item=dragline amount=1107000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=9 item=liebherr_r9350 amount=1038000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=10 item=paver_6908_v1 amount=94000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=11 item=scraper_627f amount=310000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=12 item=scraper_657e amount=611000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=13 item=strip_miner amount=504000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=14 item=tracked_stacker amount=174000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  PRICE revision=15 item=tracked_stacker_long amount=340000.00 source=auto
+2026-12-16   04:28:26  host  map=player-test.104.save  JOIN revision=16 steam=76561197961454165 name=Medi0cr3 item= amount=20400.00 balance=20400.00
+2026-12-16   04:28:50  host  map=player-test.104.save  CONNECTED slot=1 steam=76561198302340328
+2026-12-16   04:28:50  host  map=player-test.104.save  JOIN revision=17 steam=76561198302340328 name=Saurus item= amount=20400.00 balance=20400.00
+2026-12-16   04:28:53  host  map=player-test.104.save  SYSTEM_TX slot=1 steam=76561198302340328 revision=2 armed=0 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=3
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=16 last=17 submitted
+2026-12-16   04:28:53  host  map=player-test.104.save  SYSTEM_ACK slot=1 steam=76561198302340328 revision=2 armed=0
+2026-12-16   04:28:53  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=17
+2026-12-16   04:31:00  host  map=player-test.104.save  SYSTEM_APPLIED revision=18 armed=1
+2026-12-16   04:31:00  host  map=player-test.104.save  SYSTEM revision=18 enabled=1
+2026-12-16   04:31:00  host  map=player-test.104.save  SYSTEM_TX slot=1 steam=76561198302340328 revision=18 armed=1 submitted
+2026-12-16   04:31:00  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=18 last=18 submitted
+2026-12-16   04:31:00  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=18
+2026-12-16   04:31:00  host  map=player-test.104.save  OBJECTIVES revision=19 done=1 total=1 eligible=0
+2026-12-16   04:31:00  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=19 last=19 submitted
+2026-12-16   04:31:02  host  map=player-test.104.save  SYSTEM_ACK slot=1 steam=76561198302340328 revision=18 armed=1
+2026-12-16   04:31:02  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=19
+2026-12-16   04:31:10  host  map=player-test.104.save  SYSTEM_APPLIED revision=20 armed=0
+2026-12-16   04:31:10  host  map=player-test.104.save  SYSTEM revision=20 enabled=0
+2026-12-16   04:31:10  host  map=player-test.104.save  SYSTEM_TX slot=1 steam=76561198302340328 revision=20 armed=0 submitted
+2026-12-16   04:31:10  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=20 last=20 submitted
+2026-12-16   04:31:10  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=20
+2026-12-16   04:31:11  host  map=player-test.104.save  SYSTEM_ACK slot=1 steam=76561198302340328 revision=20 armed=0
+2026-12-16   04:31:14  host  map=player-test.104.save  SYSTEM_APPLIED revision=21 armed=1
+2026-12-16   04:31:14  host  map=player-test.104.save  SYSTEM revision=21 enabled=1
+2026-12-16   04:31:14  host  map=player-test.104.save  SYSTEM_TX slot=1 steam=76561198302340328 revision=21 armed=1 submitted
+2026-12-16   04:31:14  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=21 last=21 submitted
+2026-12-16   04:31:14  host  map=player-test.104.save  OBJECTIVES revision=22 done=1 total=1 eligible=0
+2026-12-16   04:31:14  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=22 last=22 submitted
+2026-12-16   04:31:14  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=21
+2026-12-16   04:31:14  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=22 last=22 submitted
+2026-12-16   04:31:16  host  map=player-test.104.save  SYSTEM_ACK slot=1 steam=76561198302340328 revision=21 armed=1
+2026-12-16   04:31:16  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=22
+2026-12-16   04:31:16  host  map=player-test.104.save  F10 revision=23 enabled=1
+2026-12-16   04:31:16  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=23 last=23 submitted
+2026-12-16   04:31:16  host  map=player-test.104.save  F10 TX guest slot 1 revision 23 block (submitted)
+2026-12-16   04:31:18  host  map=player-test.104.save  RESCUES revision=24 enabled=1 unlock_utc_seconds=1797507078
+2026-12-16   04:31:18  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=24 last=24 submitted
+2026-12-16   04:31:18  host  map=player-test.104.save  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   04:31:18  host  map=player-test.104.save  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-16   04:31:18  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=24
+2026-12-16   04:31:18  host  map=player-test.104.save  F10 ACK guest slot 1 revision 23 blocked
+2026-12-16   04:34:17  host  map=player-test.104.save  FORWARD revision=25 enabled=1
+2026-12-16   04:34:17  host  map=player-test.104.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   04:34:17  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=25 last=25 submitted
+2026-12-16   04:34:17  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=25
+2026-12-16   04:36:49  host  map=player-test.104.save  FORWARD revision=26 enabled=0
+2026-12-16   04:36:49  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=26 last=26 submitted
+2026-12-16   04:36:50  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=26
+2026-12-16   04:37:34  host  map=player-test.104.save  FORWARD revision=27 enabled=1
+2026-12-16   04:37:34  host  map=player-test.104.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   04:37:34  host  map=player-test.104.save  SYNC_TX slot=1 steam=76561198302340328 first=27 last=27 submitted
+2026-12-16   04:37:35  host  map=player-test.104.save  SYNC_ACK slot=1 steam=76561198302340328 applied_through=27
+2026-12-16   04:43:21  host  map=player-test.104.save  SESSION_END revision=27
+2026-12-16   04:43:21  host  map=  MAP_OPEN version=0.1.13 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:43:21  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   04:43:21  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:48:51  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:48:51  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   04:48:51  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   04:49:13  host  map=start.save  SESSION_END revision=40
+2026-12-16   04:49:13  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:49:13  host  map=player-test.105.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   04:49:13  host  map=player-test.105.save  SESSION slot=0 player=76561197961454165 records=15
+2026-12-16   04:49:13  host  map=player-test.105.save  MAP revision=1 host=76561197961454165 previous=
+2026-12-16   04:49:13  host  map=player-test.105.save  SYSTEM revision=2 enabled=0
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=3 item=bagger288 amount=748000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=4 item=bulldozer_d11 amount=502000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=5 item=cat995_bigbucket amount=1050000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=6 item=cat995_native amount=888000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=7 item=cz_580_paver amount=155000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=8 item=dragline amount=1107000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=9 item=liebherr_r9350 amount=1038000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=10 item=paver_6908_v1 amount=94000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=11 item=scraper_627f amount=310000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=12 item=scraper_657e amount=611000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=13 item=strip_miner amount=504000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=14 item=tracked_stacker amount=174000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  PRICE revision=15 item=tracked_stacker_long amount=340000.00 source=auto
+2026-12-16   04:49:13  host  map=player-test.105.save  JOIN revision=16 steam=76561197961454165 name=Medi0cr3 item= amount=20400.00 balance=20400.00
+2026-12-16   04:49:36  host  map=player-test.105.save  SYSTEM_APPLIED revision=17 armed=1
+2026-12-16   04:49:36  host  map=player-test.105.save  SYSTEM revision=17 enabled=1
+2026-12-16   04:49:36  host  map=player-test.105.save  OBJECTIVES revision=18 done=1 total=1 eligible=0
+2026-12-16   04:49:52  host  map=player-test.105.save  FORWARD revision=19 enabled=1
+2026-12-16   04:49:52  host  map=player-test.105.save  PROFILE_SAVED steam=76561197961454165 credits=20400.00
+2026-12-16   04:50:02  host  map=player-test.105.save  F10 revision=20 enabled=1
+2026-12-16   04:52:45  host  map=player-test.105.save  SESSION_END revision=20
+2026-12-16   04:52:45  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   04:52:45  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   04:52:45  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   05:24:50  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:24:50  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   05:24:50  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   05:25:00  host  map=start.save  SESSION_END revision=40
+2026-12-16   05:25:00  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:25:00  host  map=player-test.106.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   05:25:00  host  map=player-test.106.save  SESSION slot=0 player=76561197961454165 records=15
+2026-12-16   05:25:00  host  map=player-test.106.save  MAP revision=1 host=76561197961454165 previous=
+2026-12-16   05:25:00  host  map=player-test.106.save  SYSTEM revision=2 enabled=0
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=3 item=bagger288 amount=748000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=4 item=bulldozer_d11 amount=502000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=5 item=cat995_bigbucket amount=1050000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=6 item=cat995_native amount=888000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=7 item=cz_580_paver amount=155000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=8 item=dragline amount=1107000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=9 item=liebherr_r9350 amount=1038000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=10 item=paver_6908_v1 amount=94000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=11 item=scraper_627f amount=310000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=12 item=scraper_657e amount=611000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=13 item=strip_miner amount=504000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=14 item=tracked_stacker amount=174000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  PRICE revision=15 item=tracked_stacker_long amount=340000.00 source=auto
+2026-12-16   05:25:00  host  map=player-test.106.save  JOIN revision=16 steam=76561197961454165 name=Medi0cr3 item= amount=20400.00 balance=20400.00
+2026-12-16   05:34:51  host  map=player-test.106.save  SESSION_END revision=16
+2026-12-16   05:34:51  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:34:51  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   05:34:51  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   05:37:06  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:37:06  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   05:37:06  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   05:37:20  host  map=start.save  SESSION_END revision=40
+2026-12-16   05:37:20  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:37:20  host  map=player-test.106.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   05:37:20  host  map=player-test.106.save  SESSION slot=0 player=76561197961454165 records=16
+2026-12-16   05:38:48  host  map=player-test.106.save  SESSION_END revision=16
+2026-12-16   05:38:48  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:38:48  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   05:38:48  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   05:52:04  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:52:04  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   05:52:04  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   05:52:14  host  map=start.save  SESSION_END revision=40
+2026-12-16   05:52:14  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   05:52:14  host  map=player-test.106.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   05:52:14  host  map=player-test.106.save  SESSION slot=0 player=76561197961454165 records=16
+2026-12-16   06:00:35  host  map=player-test.106.save  SESSION_END revision=16
+2026-12-16   06:00:35  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   06:00:35  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   06:00:35  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   06:04:47  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   06:04:47  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   06:04:47  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   06:04:57  host  map=start.save  SESSION_END revision=40
+2026-12-16   06:04:57  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   06:04:57  host  map=player-test.107.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   06:04:57  host  map=player-test.107.save  SESSION slot=0 player=76561197961454165 records=15
+2026-12-16   06:04:57  host  map=player-test.107.save  MAP revision=1 host=76561197961454165 previous=
+2026-12-16   06:04:57  host  map=player-test.107.save  SYSTEM revision=2 enabled=0
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=3 item=bagger288 amount=748000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=4 item=bulldozer_d11 amount=502000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=5 item=cat995_bigbucket amount=1050000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=6 item=cat995_native amount=888000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=7 item=cz_580_paver amount=155000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=8 item=dragline amount=1107000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=9 item=liebherr_r9350 amount=1038000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=10 item=paver_6908_v1 amount=94000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=11 item=scraper_627f amount=310000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=12 item=scraper_657e amount=611000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=13 item=strip_miner amount=504000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=14 item=tracked_stacker amount=174000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  PRICE revision=15 item=tracked_stacker_long amount=340000.00 source=auto
+2026-12-16   06:04:57  host  map=player-test.107.save  JOIN revision=16 steam=76561197961454165 name=Medi0cr3 item= amount=20400.00 balance=20400.00
+2026-12-16   06:10:54  host  map=player-test.107.save  SESSION_END revision=16
+2026-12-16   06:10:54  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   06:10:54  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   06:10:54  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   06:11:25  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   06:11:25  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   06:11:25  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   06:11:35  host  map=start.save  SESSION_END revision=40
+2026-12-16   06:11:35  host  map=  MAP_OPEN version=0.1.16 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   06:11:35  host  map=player-test.107.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   06:11:35  host  map=player-test.107.save  SESSION slot=0 player=76561197961454165 records=16
+2026-12-16   10:58:39  host  map=  MAP_OPEN version=0.1.17 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   10:58:39  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   10:58:39  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40
+2026-12-16   10:58:52  host  map=start.save  SESSION_END revision=40
+2026-12-16   10:58:53  host  map=  MAP_OPEN version=0.1.17 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   10:58:53  host  map=player-test.107.save  SYSTEM_APPLIED revision=2 armed=0
+2026-12-16   10:58:53  host  map=player-test.107.save  SESSION slot=0 player=76561197961454165 records=16
+2026-12-16   11:01:47  host  map=player-test.107.save  SYSTEM_APPLIED revision=17 armed=1
+2026-12-16   11:01:47  host  map=player-test.107.save  SYSTEM revision=17 enabled=1
+2026-12-16   11:01:47  host  map=player-test.107.save  OBJECTIVES revision=18 done=1 total=1 eligible=0
+2026-12-16   11:02:18  host  map=player-test.107.save  SYSTEM_APPLIED revision=19 armed=0
+2026-12-16   11:02:18  host  map=player-test.107.save  SYSTEM revision=19 enabled=0
+2026-12-16   11:02:30  host  map=player-test.107.save  SESSION_END revision=19
+2026-12-16   11:02:30  host  map=  MAP_OPEN version=0.1.17 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-16   11:02:30  host  map=start.save  SYSTEM_APPLIED revision=0 armed=1
+2026-12-16   11:02:30  host  map=start.save  SESSION slot=0 player=76561197961454165 records=40

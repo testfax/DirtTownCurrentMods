@@ -1,0 +1,46 @@
+name = "DirtTownGauges"
+version = "1.0.0"
+loader = "4.0.0"
+game = ["any"]
+needs = ["DirtTownGauges.dll"]
+events = ["tick"]
+
+[[setting]]
+name = "auto level"
+default = "Alt+L"
+help = "Fallback only. Normally assign Bucket Auto Level in Controls under Loader and Switches."
+
+[[setting]]
+name = "angle hold"
+default = "Alt+K"
+help = "Fallback for Angle Hold under Loader and Switches. Dump past -50 degrees and release to return to the saved orange line."
+
+[[setting]]
+name = "depth perception"
+default = "Alt+P"
+help = "Fallback for Depth Perception under Excavator and Switches. The circle hides while digging and returns when the attachment clears the ground."
+
+[[setting]]
+name = "auto dump"
+default = "Alt+J"
+help = "Fallback for Auto Dump under Hauler and Switches. Lift past 10 degrees to start."
+
+[[setting]]
+name = "dump rate up"
+default = "Alt+PageUp"
+help = "Fallback for Dump Rate Up. Increase the target by 0.5 t/s."
+
+[[setting]]
+name = "dump rate down"
+default = "Alt+PageDown"
+help = "Fallback for Dump Rate Down. Decrease the target by 0.5 t/s."
+
+[[setting]]
+name = "reset tilt turn"
+default = "Alt+R"
+help = "Fallback for Reset Tilt & Turn in Excavator Switches. Returns the fitted tiltrotator to zero."
+
+[[setting]]
+name = "lock tilt turn"
+default = "Alt+T"
+help = "Fallback for Lock Tilt & Turn in Excavator Switches. Press again to release the lock."

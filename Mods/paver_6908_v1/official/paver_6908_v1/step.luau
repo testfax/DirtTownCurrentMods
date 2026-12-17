@@ -1,4 +1,4 @@
--- PAVER 6908 V2.0 | Dirt Town Mod Loader 4.0.1 | Public 25c710534b58 (Steam 27366926)
+-- PAVER 6908 V2.1 | Dirt Town Mod Loader 4.0.1 | Public 25c710534b58 (Steam 27366926)
 -- Native paving with host-authoritative multiplayer.
 
 local hopper_m3 = 0.0
@@ -98,7 +98,7 @@ local function pave_strip_fallback(rx, rz, lx, lz, fx, fz, step_len, target_y_r,
         local ty = target_y_r + (target_y_l - target_y_r) * t
         local cur_y = terrain.height(wx, wz)
         if cur_y ~= nil then
-            local want_y = math.min(ty, cur_y + thick + 0.12)
+            local want_y = math.max(cur_y-0.15, math.min(ty, cur_y + thick + 0.12))
             local need = want_y-cur_y
             local existing = pavement(wx,wz,cur_y)
             if not existing or need > 0.006 then
@@ -115,6 +115,7 @@ local function pave_strip_fallback(rx, rz, lx, lz, fx, fz, step_len, target_y_r,
 end
 
 local lastRoll=nil
+local lastDown=nil
 local anchorX,anchorZ,anchorY,anchorMode,roadSlope
 local lastGoal,lastMode,lastDepth=nil,nil,nil
 local sentL,sentR,sendTick,pending=nil,nil,-100,false
@@ -134,7 +135,7 @@ local function publishWidth(occupied,l,r,tick,force,body,box,hold,err,depth,scre
     local cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
     local goal=(hold and (cy+err) or cy)-0.01
     local mode=hold and 1 or 0
-    local roll=math.floor(math.clamp(br and br.y or 0,-.35,.35)*1000+.5)
+    local roll=math.floor(math.clamp(hold and math.sin(math.rad(target_roll_deg)) or (br and br.y or 0),-.35,.35)*1000+.5)
     -- Estimate grade over distance along the machine, including reverse motion.
     if not anchorX or mode~=anchorMode or (lastDepth and math.abs(depth*1000-lastDepth)>1) then
         anchorX,anchorZ,anchorY,anchorMode=fp.x,fp.z,goal,mode
@@ -151,12 +152,14 @@ local function publishWidth(occupied,l,r,tick,force,body,box,hold,err,depth,scre
     local incline=roadSlope or fwd.y/math.max(0.8,math.sqrt(fwd.x*fwd.x+fwd.z*fwd.z))
     local mm=math.floor(depth*1000+0.5)
     pending=pending or force or not lastRoll or math.abs(roll-lastRoll)>2 or mode~=lastMode or mm~=lastDepth or (lastGoal and math.abs(goal-lastGoal)>.005)
-    if tick-sendTick<75 or not (pending or changed) then return end
+    local down = (screed_deg <= 16.0 and up.y >= 0.90) and 1 or 0
+    if not force and lastDown==down and tick-sendTick<12 then return end
+    lastDown=down
     local f=body:forward()
     local b=body:right()
     if not f or not b then return end
     local side=(f.z*b.x-f.x*b.z)>0 and 1 or -1
-    print(string.format("P %.2f L%d R%d %d %d %d T%d G%d %.3f %d %d",(2440+left+right)/1000,left,right,math.floor(f.x*1000+.5),math.floor(f.z*1000+.5),side,mm,mode,goal,roll,math.floor(incline*1000+.5)))
+    print(string.format("P %.2f L%d R%d %d %d %d T%d G%d %.3f %d %d A%d",(2440+left+right)/1000,left,right,math.floor(f.x*1000+.5),math.floor(f.z*1000+.5),side,mm,mode,goal,roll,math.floor(incline*1000+.5),down))
     lastRoll=roll
     lastMode,lastGoal,lastDepth=mode,goal,mm
     sentL,sentR,sendTick,pending=left,right,tick,false
@@ -169,7 +172,7 @@ function start()
     if loader and loader.log then
         local rdy = (paver and paver.ready and paver.ready()) and true or false
         local has_terr = (terrain and terrain.fill) and true or false
-        loader.log("PAVER 6908 V2.0 started | paver.ready=", tostring(rdy), "terrain_fallback=", tostring(has_terr), "thickness=", thickness)
+        loader.log("PAVER 6908 V2.1 started | paver.ready=", tostring(rdy), "terrain_fallback=", tostring(has_terr), "thickness=", thickness)
     end
 end
 
@@ -216,7 +219,7 @@ function step(dt)
                         hopper_m3 = cap_m3
                         notify(string.format("Hopper refilled (%.0f m3 virtual mix) - $%.0f", cap_m3, refill_cost))
                         if loader and loader.log then
-                            loader.log(string.format("PAVER 6908 V2.0 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
+                            loader.log(string.format("PAVER 6908 V2.1 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
                         end
                     else
                         notify("Insufficient funds to refill hopper!")
@@ -318,11 +321,11 @@ function step(dt)
 
     local lift_cmd = lift_in
     if grade_active then
-        grade_err = (grade:error() or 0.0) + 0.28 + thickness
+        grade_err = (grade:error() or 0.0) + thickness
         lift_cmd = 0.0
         if math.abs(grade_err) > 0.004 then
             lift_cmd = math.max(-1.0, math.min(1.0, grade_err * 3.0))
-            if (lift_cmd < 0 and screed_deg <= -5.5) or (lift_cmd > 0 and screed_deg >= 31.5) then
+            if (lift_cmd < 0 and screed_deg <= -1.5) or (lift_cmd > 0 and screed_deg >= 31.5) then
                 lift_cmd = 0.0
             end
         end
@@ -348,7 +351,7 @@ function step(dt)
                 end
             else
                 if not bridge_ok and not fallback_ok then
-                    notify("Paving ON")
+                    notify("Paving armed - lower screed and drive")
                 elseif hopper_m3 <= 0.01 then
                     notify("Paving ON - Press [L] to refill hopper ($1)")
                 elseif fallback_ok then
@@ -363,7 +366,7 @@ function step(dt)
     end
 
     local spd = (machine.forward_speed and machine.forward_speed()) or 0.0
-    local screed_lowered = grade_active or (screed_deg <= 16.0)
+    local screed_lowered = (screed_deg <= 16.0)
     local can_pave_local = (not is_guest) and (bridge_ok or fallback_ok)
 
     -- Multiplayer Guest -> Host sync joint (`pave_sync`):
@@ -476,7 +479,7 @@ function step(dt)
                             elseif fallback_ok then
                                 if not fallback_notified and loader and loader.log then
                                     fallback_notified = true
-                                    loader.log("PAVER 6908 V2.0: paving via Mod Loader terrain fallback (bridge DLL inactive)")
+                                    loader.log("PAVER 6908 V2.1: paving via Mod Loader terrain fallback (bridge DLL inactive)")
                                 end
                                 vol_used = pave_strip_fallback(
                                     rx_end, rz_end,
@@ -521,7 +524,8 @@ function step(dt)
     -- 6. Periodic telemetry log (every 2 s while driving)
     if loader and loader.log and occupied and tick_counter % 120 == 0 and frame_body then
         local fp = frame_body:position()
-        loader.log(string.format("PAVER 6908 V2.0: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s bridge=%s",
+        loader.log(string.format("PAVER 6908 V2.1: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s bridge=%s",
             fp.x, fp.y, fp.z, spd, screed_deg, pitch_deg, roll_deg, ext_l_m, ext_r_m, tostring(grade_active), grade_err, hopper_m3, tostring(pave_on), pave_count, tostring(is_guest), tostring(bridge_ok)))
     end
 end
+

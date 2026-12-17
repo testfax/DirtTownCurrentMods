@@ -1,0 +1,11 @@
+format = 2
+id = "cat995_native"
+name = "CAT 995 V6"
+author = "Personal scale-up of the CAT 988 reference"
+version = 6
+[[item]]
+id = "cat995_native"
+file = "cat995.toml"
+[[item]]
+id = "cat995_bigbucket"
+file = "cat995_bigbucket.toml"

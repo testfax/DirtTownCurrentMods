@@ -1,0 +1,377 @@
+# Tracked Stacker 24 m, Dirt Town mod format 2.
+# Built by tools/build_model.js from tools/src: edit that one, not the copy in the mod.
+# Metres, kilograms, newtons, degrees. +x left, +y up, +z forward (the belt's end).
+# The root's origin stands 1.0 m over the ground. `box` and `inertia_box` are HALF sizes.
+name = "Tracked Stacker 24 m"
+
+[scripts]
+step = "tracked_stacker_long_step.luau"
+render = "tracked_stacker_long_render.luau"
+
+[tune]
+rate_lps = { value = 280.0, min = 5.0, max = 450.0 }      # litres a second out of the hopper
+belt_speed = { value = 2.6, min = 0.1, max = 4.0 }        # m/s
+debug_log = { value = 0, min = 0, max = 1 }               # 1: a line every 2 s in mods\modloader.log
+
+[model]
+file = "tracked_stacker_long.mesh"
+rig = "tracked_stacker_long_rig.toml"
+offset = [0.0, -1.0, 0.0]
+color = [0.93, 0.62, 0.10]
+trim = [0.20, 0.21, 0.23]
+
+# ---------------------------------------------------------------- bodies
+[[body]]
+name = "frame"
+part = "frame"
+mass = 28000
+center_of_mass = [0.0, -0.25, 0.6]
+inertia_box = [1.35, 0.7, 2.75]
+hull = true
+shape = [
+  # belly: the lowest box; main rails; engine house; operator's deck
+  { box = [0.52, 0.25, 1.2], at = [0.0, -0.25, 0.0], grains = true },
+  { box = [0.09, 0.10, 2.7], at = [0.61, -0.06, -0.1], grains = true },
+  { box = [0.09, 0.10, 2.7], at = [-0.61, -0.06, -0.1], grains = true },
+  { box = [1.03, 0.3, 0.7], at = [0.53, 0.34, -0.1], grains = true },
+  { box = [1.03, 0.5875, 0.625], at = [0.53, 0.6275, 1.225], grains = true },
+  { box = [0.56, 0.04, 1.12], at = [-1.06, 0.07, 0.325], grains = true },
+]
+
+# The boom: the hopper is on it, so it goes along. It rides clear of the ground.
+[[body]]
+name = "boom"
+part = "boom"
+origin = [0, -0.0317, -7.3614]
+mass = 7500
+center_of_mass = [0, 2.1747, -2.6516]
+inertia = [138756.25, 138756.25, 27751.25]
+shape = [
+  { box = [0.57, 0.425, 6.15], at = [0, 2.9707, -0.4336], rot_deg = [-24, 0.0, 0.0], ground = false },
+  # hopper: the sides in strips, for they follow the belt; back; front and its foot; the belt that closes it below
+  { box = [1.1016, 0.03, 0.255], at = [1.0467, 0.6516, -8.2], rot_deg = [0, 0, 48.7828], ground = false, grains = true },
+  { box = [1.0208, 0.03, 0.255], at = [1.0392, 0.7666, -7.7], rot_deg = [0, 0, 44.2145], ground = false, grains = true },
+  { box = [0.947, 0.03, 0.255], at = [1.0309, 0.8831, -7.2], rot_deg = [0, 0, 38.8098], ground = false, grains = true },
+  { box = [1.1442, 0.03, 0.1217], at = [1.05, 0.5944, -8.5667], rot_deg = [0, 0, 50.7954], ground = false, grains = true },
+  { box = [0.8701, 0.03, 0.1217], at = [1.2232, 0.8068, -8.8], rot_deg = [0, 0, 50.7954], ground = false, grains = true },
+  { box = [0.6961, 0.03, 0.1217], at = [1.3332, 0.9416, -9.0333], rot_deg = [0, 0, 50.7954], ground = false, grains = true },
+  { box = [0.5221, 0.03, 0.1217], at = [1.4432, 1.0765, -9.2667], rot_deg = [0, 0, 50.7954], ground = false, grains = true },
+  { box = [0.3481, 0.03, 0.1217], at = [1.5532, 1.2113, -9.5], rot_deg = [0, 0, 50.7954], ground = false, grains = true },
+  { box = [0.174, 0.03, 0.1217], at = [1.6632, 1.3462, -9.7333], rot_deg = [0, 0, 50.7954], ground = false, grains = true },
+  { box = [0.9133, 0.03, 0.105], at = [1.0264, 0.942, -6.85], rot_deg = [0, 0, 35.7531], ground = false, grains = true },
+  { box = [0.5422, 0.03, 0.105], at = [1.3275, 1.1589, -6.65], rot_deg = [0, 0, 35.7531], ground = false, grains = true },
+  { box = [0.2711, 0.03, 0.105], at = [1.5475, 1.3173, -6.45], rot_deg = [0, 0, 35.7531], ground = false, grains = true },
+  { box = [1.1016, 0.03, 0.255], at = [-1.0467, 0.6516, -8.2], rot_deg = [0, 0, -48.7828], ground = false, grains = true },
+  { box = [1.0208, 0.03, 0.255], at = [-1.0392, 0.7666, -7.7], rot_deg = [0, 0, -44.2145], ground = false, grains = true },
+  { box = [0.947, 0.03, 0.255], at = [-1.0309, 0.8831, -7.2], rot_deg = [0, 0, -38.8098], ground = false, grains = true },
+  { box = [1.1442, 0.03, 0.1217], at = [-1.05, 0.5944, -8.5667], rot_deg = [0, 0, -50.7954], ground = false, grains = true },
+  { box = [0.8701, 0.03, 0.1217], at = [-1.2232, 0.8068, -8.8], rot_deg = [0, 0, -50.7954], ground = false, grains = true },
+  { box = [0.6961, 0.03, 0.1217], at = [-1.3332, 0.9416, -9.0333], rot_deg = [0, 0, -50.7954], ground = false, grains = true },
+  { box = [0.5221, 0.03, 0.1217], at = [-1.4432, 1.0765, -9.2667], rot_deg = [0, 0, -50.7954], ground = false, grains = true },
+  { box = [0.3481, 0.03, 0.1217], at = [-1.5532, 1.2113, -9.5], rot_deg = [0, 0, -50.7954], ground = false, grains = true },
+  { box = [0.174, 0.03, 0.1217], at = [-1.6632, 1.3462, -9.7333], rot_deg = [0, 0, -50.7954], ground = false, grains = true },
+  { box = [0.9133, 0.03, 0.105], at = [-1.0264, 0.942, -6.85], rot_deg = [0, 0, -35.7531], ground = false, grains = true },
+  { box = [0.5422, 0.03, 0.105], at = [-1.3275, 1.1589, -6.65], rot_deg = [0, 0, -35.7531], ground = false, grains = true },
+  { box = [0.2711, 0.03, 0.105], at = [-1.5475, 1.3173, -6.45], rot_deg = [0, 0, -35.7531], ground = false, grains = true },
+  { box = [0.435, 0.03, 1.0889], at = [0, 0.6463, -9.1727], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 1.0889], at = [-0.54, 0.6463, -9.1727], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.9074], at = [-0.76, 0.7853, -9.2894], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.7259], at = [-0.98, 0.9243, -9.406], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.5445], at = [-1.2, 1.0633, -9.5227], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.363], at = [-1.42, 1.2023, -9.6394], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.1815], at = [-1.64, 1.3414, -9.756], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 1.0889], at = [0.54, 0.6463, -9.1727], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.9074], at = [0.76, 0.7853, -9.2894], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.7259], at = [0.98, 0.9243, -9.406], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.5445], at = [1.2, 1.0633, -9.5227], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.363], at = [1.42, 1.2023, -9.6394], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.115, 0.03, 0.1815], at = [1.64, 1.3414, -9.756], rot_deg = [49.996, 0, 0], ground = false, grains = true },
+  { box = [0.435, 0.03, 0.4333], at = [0, 1.1665, -6.6284], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.4333], at = [-0.595, 1.1665, -6.6284], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.325], at = [-0.925, 1.2447, -6.5534], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.2167], at = [-1.255, 1.3229, -6.4784], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.1083], at = [-1.585, 1.4011, -6.4034], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.4333], at = [0.595, 1.1665, -6.6284], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.325], at = [0.925, 1.2447, -6.5534], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.2167], at = [1.255, 1.3229, -6.4784], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.17, 0.03, 0.1083], at = [1.585, 1.4011, -6.4034], rot_deg = [-46.1862, 0, 0], ground = false, grains = true },
+  { box = [0.58, 0.2, 0.03], at = [0, 0.6746, -6.92], ground = false, grains = true },
+  { box = [0.55, 0.04, 0.901], at = [0, 0.1792, -7.6837], rot_deg = [-24, 0.0, 0.0], ground = false, grains = true },
+]
+
+[[body]]
+name = "head"
+part = "head"
+origin = [0, 6.171, 4.8735]
+mass = 1300
+center_of_mass = [0, 7.574, 9.2295]
+inertia = [8971.0833, 8971.0833, 1794.2167]
+shape = [
+  { box = [0.57, 0.19, 4.5], at = [0, 7.5487, 9.2955], rot_deg = [-24, 0.0, 0.0], ground = false },
+  # the hood over the tip; loose soil does not touch it, it starts in its mouth
+  { box = [0.64, 0.69, 0.43], at = [0, 9.3917, 13.5551], ground = false },
+]
+
+# An arm shut up in the engine house, seen by nobody. Joints are what the game sends to every player: up means that the
+# belt is switched on. A ram lifts it while the engine runs; let go, its own weight brings it down, engine or no engine.
+[[body]]
+name = "works_arm"
+part = "works_arm"
+origin = [0.4, 0.45, 0.3]
+mass = 20
+center_of_mass = [0.4, 0.45, 0.55]
+inertia = [2.0, 2.0, 1.0]
+shape = [
+  { box = [0.02, 0.02, 0.1], at = [0.4, 0.45, 0.5], ground = false },
+]
+
+# ---------------------------------------------------------------- joints
+[[joint]]
+name = "works"
+kind = "hinge"
+parent = "frame"
+child = "works_arm"
+at = [0.4, 0.45, 0.3]
+axis = [-1.0, 0.0, 0.0]
+min_deg = 0
+max_deg = 50
+
+[[joint]]
+name = "boom_raise"
+kind = "hinge"
+parent = "frame"
+child = "boom"
+at = [0, -0.0317, -7.3614]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -5
+max_deg = 2
+
+# A new machine comes with its tip folded over, as on the road.
+[[joint]]
+name = "head_fold"
+kind = "hinge"
+parent = "boom"
+child = "head"
+at = [0, 6.171, 4.8735]
+axis = [-1.0, 0.0, 0.0]
+min_deg = 0
+max_deg = 160
+start_deg = 160
+
+# ---------------------------------------------------------------- tracks
+# Road pads: no grousers to key into the ground, so it turns on asphalt without tearing it up (as the asphalt paver does).
+[[track_pair]]
+name = "tracks"
+x = 1.35
+axle_y = -0.58
+stations = 9
+spacing = 0.6125
+radius = 0.42
+width = 0.52
+keyed = 0.0
+shear_gain = 0.11
+wear = 0
+flat_length = 0.6125
+longitudinal_friction = 2.25
+lateral_friction = 1.0
+rolling_resistance = 0.05
+compact_depth = 0.04
+
+# ---------------------------------------------------------------- seat and operator
+[[seat]]
+name = "seat"
+body = "frame"
+part = "driver_seat"
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+eye = [-1.15, 1.41, 0.61]
+fov_deg = 82
+chase_distance_scale = 2
+
+[[driver]]
+seat = "seat"
+on = "driver_seat"
+clip = "Drive_Dozer"
+hands = [{ part = "joy_l", mark = "grip" }, { part = "joy_r", mark = "grip" }]
+feet = [{ part = "foot_l", mark = "pad" }, { part = "foot_r", mark = "pad" }]
+
+# ---------------------------------------------------------------- controls
+[[control]]
+name = "throttle"
+label = "Drive"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+label = "Steer"
+kind = "axis"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+stick = "left button 2"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.4, 0.7, 1.0]
+start = 1
+
+[[control]]
+name = "boom"
+label = "Boom"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "Down / Up"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "fold"
+label = "Boom tip"
+kind = "axis"
+ends = ["unfold", "fold over"]
+key = "Left / Right"
+pad = "-RS x"
+stick = "-right x"
+
+[[control]]
+name = "belt"
+label = "Belt on / off"
+kind = "press"
+key = "K"
+pad = "Y"
+stick = "right button 2"
+
+[[filter]]
+name = "travel"
+throttle = "throttle.value"
+steer = "steer.value"
+
+# ---------------------------------------------------------------- engine, drive, hydraulics
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 0.83
+idle_rpm = 800
+rated_rpm = 2200
+power = 180000
+governor = { range = "range.position", range_rpm = [1300, 1800, 1900], load_rpm = 500, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "travel.left"
+right = "travel.right"
+brake = "brake.value"
+range = { share = "range.value" }
+rimpull = 800000
+top_speed = 2.3
+stroke_s = 1.0
+brake_rise_s = 0.2
+pivot_speed = 0.26
+turn_speed = 0.19
+load_sense = 1.0
+
+[[ram]]
+name = "works_ram"
+joint = "works"
+pump = "pump"
+rate_deg = 120.0
+force = 4000
+float_relief = 20
+lever = 0.3
+inertia = 5.0
+
+[[ram]]
+name = "boom_ram"
+joint = "boom_raise"
+pump = "pump"
+ask = "boom.value"
+rate_deg = 1.2
+relief = 4000000
+
+[[ram]]
+name = "head_ram"
+joint = "head_fold"
+pump = "pump"
+ask = "fold.value"
+rate_deg = 11
+relief = 400000
+
+# ---------------------------------------------------------------- recovery points, lamps, exhaust
+[[recovery]]
+body = "frame"
+side = "rear"
+at = [0.61, -0.06, -2.8]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "rear"
+at = [-0.61, -0.06, -2.8]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "front"
+at = [0.61, -0.06, 2.6]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "front"
+at = [-0.61, -0.06, 2.6]
+drawn = false
+
+[[lamp]]
+part = "frame"
+at = [-0.28, 2.1025, 1.95]
+aim = [0.0, -0.2, 1.0]
+
+[[lamp]]
+part = "frame"
+at = [1.34, 2.1025, 1.95]
+aim = [0.0, -0.2, 1.0]
+
+[exhaust]
+part = "frame"
+at = [1.32, 2.965, 1.23]
+aim = [0.0, 0.8, -0.6]
+
+# ---------------------------------------------------------------- sounds (the game's crawler recordings, as the other tracked mods use)
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.26
+load_lift = 0.45
+cylinders = 6
+samples = [{ file = "engine_dozer_1.wav", rpm = 850 }, { file = "engine_dozer_2.wav", rpm = 966, at_rpm = 1300 }, { file = "engine_dozer_3.wav", rpm = 982, at_rpm = 1800 }, { file = "engine_dozer_4.wav", rpm = 1238 }]
+sample_gain = 1.38
+sample_load_db = 3.0
+
+[[pump_voice]]
+pump = "pump"
+relief = { file = "relief_valve_hiss.wav", gain = 2.0, pitch = 0.8 }
+
+[[klonk]]
+name = "belt"
+files = ["stacker_stop.wav", "stacker_run.wav", "stacker_run_2.wav", "stacker_run_3.wav", "stacker_run_4.wav"] # a klonk has one voice: the soft one ends a hard one; four hard ones, so the game cannot miss them
+gain = 0.3
+pitch = 0
+spread = 0

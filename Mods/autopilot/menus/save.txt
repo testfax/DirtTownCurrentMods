@@ -1,0 +1,2 @@
+# AutoDump: the Drive tab's last choices per machine (mode, buckets, load, unload, dig, trucks at, dump at)
+m	large_loader	2	2	-	79.64,53.72	-	-	-

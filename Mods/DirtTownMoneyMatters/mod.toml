@@ -1,0 +1,11 @@
+name = "DirtTownMoneyMatters"
+version = "0.2.20"
+loader = "4.0.1"
+game = ["any"]
+needs = ["DirtTownMoneyMatters.dll"]
+events = ["tick", "frame"]
+
+[[setting]]
+name = "host controls"
+default = "F2"
+help = "Open host controls or guest Shop Rules for the current map."

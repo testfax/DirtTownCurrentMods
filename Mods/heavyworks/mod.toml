@@ -1,0 +1,128 @@
+# HeavyWorks 3, par L3IRBAG. (c) 2026 L3IRBAG, tous droits reserves / all rights reserved.
+# Mod code (heavyworks.dll) pour le Dirt Town Mod Loader 4 (jeu 0.2.0) :
+#  - F7 (secours Ctrl+K) : menu des commandes (commandes des pelles de L3IRBAG au clavier, touches de HeavyWorks, options) ;
+#  - Ctrl+G : menu des equipements (les outils de chaque machine : faire venir, ou poser sous l'attache).
+# Il ne change rien au jeu : il passe par les evenements et l'API du Mod Loader.
+name = "HeavyWorks"
+version = "3.8.0"
+author = "L3IRBAG"
+description = "FR / EN. Menus F7 ou Ctrl+K (commandes) et Ctrl+G (equipements) pour les engins de L3IRBAG."
+loader = "2.4"
+enabled = true
+needs = ["heavyworks.dll"]
+events = ["tick", "frame"]
+
+[[setting]]
+name = "touche commandes"
+default = "F7"
+help = "Ouvre / ferme le menu des commandes. Si un autre mod prend deja F7, HeavyWorks la lui laisse et seule la touche de secours ouvre le menu. / EN: Opens / closes the controls menu (left to another mod that uses it too)."
+
+[[setting]]
+name = "touche commandes secours"
+default = "Ctrl+K"
+help = "Touche de secours du menu des commandes, toujours active. / EN: Backup key for the controls menu, always on."
+
+[[setting]]
+name = "touche menu equipements"
+default = "Ctrl+G"
+help = "Ouvre / ferme le menu des equipements. / EN: Opens / closes the equipment menu."
+
+[[setting]]
+name = "refaire venir"
+default = "none"
+help = "Fait venir encore le dernier outil choisi. / EN: Brings the last picked tool again."
+
+[[setting]]
+name = "langue"
+default = "auto"
+help = "auto : la langue du jeu (francais si le jeu est en francais, sinon anglais). fr ou en pour la forcer. / EN: auto follows the game's language; fr or en forces it."
+
+[[setting]]
+name = "aide a l'ecran"
+default = true
+help = "Carte des touches HeavyWorks en montant dans une pelle. / EN: HeavyWorks keys card when boarding an excavator."
+
+[[setting]]
+name = "poser sous l'attache"
+default = true
+help = "Le bouton Faire venir pose l'outil sous l'attache quand on est assis dans la pelle. / EN: Bring puts the tool under the coupler."
+
+[[setting]]
+name = "commandes heavyworks"
+default = true
+help = "Utiliser les commandes choisies dans le menu F7. / EN: Use the controls set in the F7 menu."
+
+[[setting]]
+name = "dernier outil"
+default = "none"
+help = "Ecrit par HeavyWorks. / EN: Written by HeavyWorks."
+
+[[setting]]
+name = "cap godet"
+default = "0"
+help = "Degres ajoutes au cap de l'outil pose sous l'attache (reglage). / EN: Degrees added to the tool's heading."
+
+[[setting]]
+name = "levier lift +"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier lift -"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier reach +"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier reach -"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier tilt +"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier tilt -"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier slew +"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier slew -"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier thumb +"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier thumb -"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier blade +"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "levier blade -"
+default = "none"
+help = "Commande HeavyWorks (menu F7). none = celle du jeu. / EN: HeavyWorks control (F7 menu). none = the game's."
+
+[[setting]]
+name = "taille menu"
+default = "75"
+help = "Taille des menus en pourcent (40 a 150). Relancer le jeu. / EN: Menu size in percent (40 to 150). Restart the game."

@@ -1,7 +1,7 @@
-CZ 580 PAVER 1.0.1
+CZ 580 PAVER 1.2.0
 For Dirt Town 0.2.0 (build 25c710534b58) with Dirt Town Mod Loader 2.4 or newer
 
-A tracked road paver, the CZ 580. Trucks tip asphalt into its hopper, and it lays the road.
+A tracked road paver, the CZ 580. Trucks tip asphalt, gravel, roadmix, sand or dirt into its hopper (topsoil goes in too and becomes dirt), and it lays it.
 
 INSTALL
 1. Close the game.
@@ -13,9 +13,16 @@ INSTALL
 In multiplayer, everyone needs both folders, in the same version.
 
 PAVING
-1. Tip asphalt into the hopper (10 m3). The surplus goes into the reserve (30 m3). L: buy some, $50 per m3.
+1. Tip a material into the hopper (10 m3). The surplus goes into the reserve (30 m3). L: buy asphalt, $50 per m3, or more of
+   what is loaded. One material at a time: hold N for 1 second to empty the hopper before you change.
 2. Lower the screed and set the thickness (4 to 30 cm).
 3. K starts paving. Drive ahead. K stops it. It also stops when you leave the machine.
+Every material is laid loose, at 20 % compaction: pass a roller over it.
+The paint shop repaints the machine area by area.
+
+MAKING ASPHALT
+Put gravel or roadmix into the screener: asphalt comes out.
+
 F1 lists the keys in the game. Change them in the controls menu.
 
 RECOMMENDED

@@ -1,7 +1,7 @@
 # CZ 580 Asphalt: what the CZ 580 Paver's scripts cannot do by themselves (lay asphalt, read the hopper). For the mod loader.
 name = "CZ 580 Asphalt"
-version = "1.0.1"
-description = "Lets the CZ 580 Paver lay real asphalt from what trucks tip into its hopper. Deep black asphalt. Goes with CZ 580 Paver."
+version = "1.2.0"
+description = "Lets the CZ 580 Paver lay what trucks tip into its hopper, and the screener make asphalt. Deep black asphalt. Goes with CZ 580 Paver."
 loader = "2.4"
 enabled = true
 game = ["25c710534b58"]
@@ -27,6 +27,28 @@ help = "false : la touche ci-dessus ne fait rien. / EN: false: the key above doe
 name = "truck load in tonnes"
 default = "25"
 help = "Charge où cette touche s'arrête, en tonnes, comme l'affiche le tombereau. / EN: where that key stops, in tonnes, as the truck's display shows them."
+
+# The screener turns gravel and roadmix into asphalt. For the game's own screener, delete the two blocks below.
+# The first only marks the place, so that another mod with recipes of its own for gravel leaves the file alone.
+[[site_edit]]
+file = "machines/screener.toml"
+find = "[screen.split.moraine]"
+replace = "[screen.split.moraine]  # CZ 580 Asphalt adds gravel and roadmix at the end of this file"
+
+[[site_edit]]
+file = "machines/screener.toml"
+append = """
+
+[screen.split.gravel]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.8
+
+[screen.split.roadmix]
+overs = "asphalt"
+fines = "asphalt"
+overs_share = 0.8
+"""
 
 # Deep black asphalt. Colours are red, green, blue from 0 (black) to 1 (white).
 # For the game's own grey, delete from here to the end.
