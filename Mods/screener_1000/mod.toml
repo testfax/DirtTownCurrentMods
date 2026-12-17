@@ -1,0 +1,9 @@
+format = 2
+id = "generic_screener1000"
+name = "Screener-1000 (v1.0.1)"
+author = "Generic Equipment"
+version = 34
+
+[[item]]
+id = "screener1000"
+file = "screener_1000.toml"
