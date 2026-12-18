@@ -1,0 +1,51 @@
+# Game hub order: front right, front left, rear right, rear left (each axle's right wheel first).
+[[road_wheel]]
+part = "wheel_fr"
+wheel = 0
+
+[[road_wheel]]
+part = "wheel_fl"
+wheel = 1
+
+[[road_wheel]]
+part = "wheel_rr"
+wheel = 2
+
+[[road_wheel]]
+part = "wheel_rl"
+wheel = 3
+
+# solid rear axle housing rides between the two dual sets (heave + roll)
+[[rigid_axle]]
+part = "rear_axle"
+wheels = [2, 3]
+frame = 0
+
+# front: an unseen beam between the front hubs carries the knuckles and the strut eyes up and down with the wheels
+[[rigid_axle]]
+part = "front_axle"
+wheels = [0, 1]
+frame = 0
+
+# dump body follows the bed body
+[[posed]]
+part = "bed"
+frame = 1
+
+# three-stage hoist cylinders: barrel on the frame pin, rod on the body pin
+[[pinned_ram]]
+barrel = "ho_barrel_l"
+rod = "ho_rod_l"
+sleeve = "ho_sleeve_l"
+frame = 0
+up = "y"
+
+[[pinned_ram]]
+barrel = "ho_barrel_r"
+rod = "ho_rod_r"
+sleeve = "ho_sleeve_r"
+frame = 0
+up = "y"
+
+# struts: no [[cylinder]] rows. Each barrel rides the frame and each rod rides its axle part (rear_axle / front_axle),
+# so the rods slide in the barrels as the axles move. Cylinder rows aimed them across the truck in game.

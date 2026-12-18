@@ -1,0 +1,315 @@
+# CAT 797F, fleet 2224. Built in Blender by Derek, exported to the native format.
+# Coordinates: metres, +x left, +y up, +z forward, ground at y = 0.
+name = "CAT 797F"
+
+[scripts]
+render = "cat797f_2224_render.luau"
+
+[model]
+file = "cat797f_2224.mesh"
+rig = "cat797f_2224_rig.toml"
+axes = ["left", "up", "forward"]
+frames = [{ body = "chassis" }, { body = "bed" }]
+color = [1.0, 0.77, 0.0]
+trim = [0.27, 0.29, 0.30]
+
+# ---------------------------------------------------------------- bodies
+[[body]]
+name = "chassis"
+part = "chassis"
+# game-scale masses (a body is capped at 100 t), not the real 260 t empty weight
+mass = 80000
+roll_mass = 100000
+center_of_mass = [0.0, 2.2, 0.8]
+inertia_box = [3.0, 1.6, 5.5]
+damping = { linear = 0.05, angular = 0.2 }
+hull = true
+grains = true
+shape = [
+  { box = [1.05, 1.0, 5.8], at = [0.0, 2.5, 1.25] },
+  { box = [4.25, 0.18, 2.1], at = [0.0, 4.58, 4.95] },
+  { box = [1.6, 1.55, 0.75], at = [0.0, 3.1, 6.45] },
+  { box = [1.95, 0.41, 0.3], at = [0.0, 1.51, 7.25] },
+  { box = [1.25, 0.9, 1.3], at = [2.6, 5.66, 5.53] },
+  { box = [1.29, 0.62, 0.62], at = [2.86, 4.02, 6.37] },
+  { box = [1.29, 0.62, 0.62], at = [-2.86, 4.02, 6.37] },
+  { box = [1.17, 1.17, 0.91], at = [2.22, 2.24, 0.06] },
+  { box = [1.18, 1.03, 0.85], at = [-2.23, 2.27, 0.0] },
+]
+
+# dual-slope body: level-ish floor to the crease, ramp up to the tail lip, canopy over the cab
+[[body]]
+name = "bed"
+origin = [0.0, 4.2, -4.3]
+mass = 20000
+center_of_mass = [0.0, 5.6, -2.4]
+inertia = "shapes"
+bears = true
+grains = true
+shape = [
+  { hopper = { floor_half_width = 3.31, rail_half_width = 4.38, floor_y = 4.40, knee_y = 5.45, rail_y = 7.45, front_z = 2.52, chute_z = 0.8, lip_z = -7.54, lip_rise = 1.60, front_lean_deg = 15.0, thickness = 0.10 } },
+  # the real floor, measured off the model: lowest at the front, rising 0.34 m to the crease and 0.83 m more up the tail chute,
+  # so the load runs forward against the front wall as on the real body (the hopper floor above is flat)
+  { profile = [[4.43, 2.52], [4.77, -3.10], [5.60, -7.10], [5.62, -7.54]], width = 6.6, thickness = 0.12, at = [0.0, 0.0, 0.0] },
+  { profile = [[7.40, 2.64], [7.95, 2.64]], width = 8.8, thickness = 0.15, at = [0.0, 0.0, 0.0] },
+  { profile = [[7.90, 2.62], [8.30, 7.26]], width = 9.1, thickness = 0.15, at = [0.0, 0.0, 0.0] },
+]
+
+[[joint]]
+name = "tip"
+kind = "hinge"
+parent = "chassis"
+child = "bed"
+at = [0.0, 4.2, -4.3]
+axis = [-1.0, 0.0, 0.0]
+min_deg = 0
+max_deg = 45
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[ram]]
+name = "tip_ram"
+joint = "tip"
+pump = "pump"
+ask = "tip_control.value"
+rate_deg = 5.0
+force = 6000000         # N, both hoists together
+lever = 4.0             # m from the body hinge: 24 MN m
+load = { container = "bed", reach = 2.55 }
+
+[[container]]
+name = "bed"
+body = "bed"
+crown = 1.0                # lower heap: less to throw off over bumps
+load_rise = 0.3
+metal = true
+tip = "tip"
+sells = true
+
+# ---------------------------------------------------------------- wheels: 59/80R63 on 63 in rims, rear duals
+[wheels]
+radius = 2.014
+width = 1.48
+mass = 3500
+suspension_min = 0.05
+suspension_max = 0.40
+suspension_freq = 1.3
+suspension_damping = 1.0   # settles bumps instead of bouncing the load
+tyre_freq = 2.5
+tyre_damping = 0.9
+rim_radius = 0.80
+friction = 1.5
+wear = 4
+tyre_pressure = 350           # lower ground pressure: less sinking
+shear_gain = 0.5                   # less rutting
+color = [0.13, 0.13, 0.14]
+rolling_resistance = 0.03
+compact_depth = 0.25
+
+[[axle]]
+name = "front_axle"
+body = "chassis"
+z = 3.5975
+y = 2.2
+track = 6.534
+mount = "strut"
+
+# solid rear axle: hub height, rides on the tyres and rocks side to side on its centre pin over uneven ground
+[[axle]]
+name = "rear_axle"
+body = "chassis"
+z = -3.5975
+y = 1.975
+track = 6.233
+mount = "tyre"
+oscillate = { pivot_y = 2.45, roll_max_deg = 8.0 }
+
+# ---------------------------------------------------------------- cab
+[[seat]]
+name = "cab"
+body = "chassis"
+eye = [2.975, 6.15, 5.25]
+spring = { hz = 1.6, damping = 0.35, travel = 0.0 }
+fov_deg = 80
+chase_focus = { body = "chassis", at = [0.0, 3.0, 0.0] }
+chase_set = "drive"
+chase_speed_full = 12
+chase_distance_scale = 2.0
+
+# ---------------------------------------------------------------- controls (keyboard / controller / joystick)
+[[control]]
+name = "throttle"
+label = "Drive"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = ["-left y", "pedals x / pedals y"]
+
+[[control]]
+name = "steer"
+label = "Steer"
+kind = "axis"
+ends = ["right", "left"]
+key = "A / D"
+pad = "-LS x"
+stick = ["-left x", "-wheel x"]
+
+[[control]]
+name = "handbrake"
+label = "Brake / parking brake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+stick = "left button 2"
+
+[[control]]
+name = "tip_control"
+label = "Body raise / lower"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "Down / Up"
+pad = "RS y"
+stick = "right y"
+
+# ---------------------------------------------------------------- power: C175-20, 7-speed planetary powershift
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 1.4
+idle_rpm = 700
+rated_rpm = 1750
+
+[[road_drive]]
+name = "drive"
+engine = "engine"
+axles = ["front_axle", "rear_axle"]
+throttle = "throttle.value"
+park = "handbrake.value"
+steer = "steer.value"
+engine_torque = 11000             # about 2000 kW at the 1750 rpm rated speed
+gear_ratios = [30.5, 21.5, 15.1, 10.6, 7.5, 5.3, 3.7]   # 1st x diff 12 gives about 2 MN rimpull on 2.014 m tyres
+reverse_ratios = [-10.0]      # about 11 km/h in reverse at rated revs
+differential_ratio = 12.0
+four_wheel_drive = false
+limited_slip = 10.0      # rear differential locked (the game's maximum)
+steer_max_deg = 30
+steer_rate = 0.7
+brake_torque = 200000     # the game's maximum
+max_speed = 8.33                   # 30 km/h
+torque_curve = [1.0, 1.0, 0.8]
+torque_peak_at = 0.66
+shift_up_frac = 0.9
+shift_down_idle = 1.45
+engine_inertia = 2.5
+
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.2
+load_lift = 0.0
+cylinders = 6
+strokes = 4
+ignition = "compression"
+firing_order = [1, 5, 3, 6, 2, 4]
+runners_m = [1.0, 0.76, 0.5, 0.48, 0.74, 0.98]
+pipe_m = 1.9
+muffler_m = 0.9
+muffler_area = 7.0
+stack_m = 1.6
+packing_hz = 1000
+outlet_hz = 1000
+knock = 0.9
+block_modes_hz = [440, 780, 1260, 1950, 2950]
+valves = 1.0
+turbo = 1.0
+spool_s = 1.3
+fan = 1.0
+wander = 0.01
+samples = [{ file = "engine_hauler_1.wav", rpm = 644 }, { file = "engine_hauler_2.wav", rpm = 1512, at_rpm = 1150 }, { file = "engine_hauler_3.wav", rpm = 1604, at_rpm = 1400 }, { file = "engine_hauler_4.wav", rpm = 1909 }]
+sample_gain = 1.11
+sample_load_db = 3.0
+sample_stretch = 1.3
+start = { file = "hauler_start.wav", gain = 1.28 }
+
+# ---------------------------------------------------------------- lamps
+[[lamp]]
+part = "chassis"
+at = [1.85, 4.565, 7.16]
+aim = [0, -0.1, 1]
+
+[[lamp]]
+part = "chassis"
+at = [-1.85, 4.565, 7.16]
+aim = [0, -0.1, 1]
+
+[[lamp]]
+part = "chassis"
+at = [2.38, 4.565, 7.16]
+aim = [0, -0.1, 1]
+
+[[lamp]]
+part = "chassis"
+at = [-2.38, 4.565, 7.16]
+aim = [0, -0.1, 1]
+
+[[lamp]]
+part = "chassis"
+at = [0.3, 1.625, 7.62]
+aim = [0, -0.05, 1]
+
+[[lamp]]
+part = "chassis"
+at = [-0.3, 1.625, 7.62]
+aim = [0, -0.05, 1]
+
+[[lamp]]
+part = "chassis"
+kind = "tail"
+at = [0.79, 3.71, -4.70]
+aim = [0, 0, -1]
+
+[[lamp]]
+part = "chassis"
+kind = "tail"
+at = [-0.79, 3.71, -4.70]
+aim = [0, 0, -1]
+
+[[lamp]]
+part = "chassis"
+kind = "backup"
+at = [0.41, 3.71, -4.70]
+aim = [0, 0, -1]
+
+[[lamp]]
+part = "chassis"
+kind = "backup"
+at = [-0.41, 3.71, -4.70]
+aim = [0, 0, -1]
+
+[[lamp]]
+part = "chassis"
+kind = "marker"
+at = [3.92, 3.72, 6.77]
+aim = [0.7, 0, 0.7]
+
+[[lamp]]
+part = "chassis"
+kind = "marker"
+at = [-3.92, 3.72, 6.77]
+aim = [-0.7, 0, 0.7]
+
+# ---------------------------------------------------------------- recovery rings
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [0.0, 1.5, 7.6]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [0.0, 3.1, -4.6]
+through = [1.0, 0.0, 0.0]
