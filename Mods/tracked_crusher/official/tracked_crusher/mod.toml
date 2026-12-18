@@ -1,0 +1,9 @@
+format = 2
+id = "tracked_crusher_mod"
+name = "Tracked Crusher-Screener"
+author = "volsa"
+version = 1
+
+[[item]]
+id = "tracked_crusher"
+file = "tracked_crusher.toml"

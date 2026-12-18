@@ -1,0 +1,5 @@
+name = "Tracked Crusher-Screener"
+version = "3.6"
+author = "volsa"
+description = "Self-propelled jaw crusher with a built-in screen: crushed stone off the front belt, earth off the side belt. Sound: jaw crusher recording by Yle Arkisto (freesound.org/s/322871) and quarry recording by juskiddink (freesound.org/s/66932), both CC BY 4.0, edited."
+loader = "3.0"

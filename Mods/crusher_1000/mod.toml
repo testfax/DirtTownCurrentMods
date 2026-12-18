@@ -1,9 +1,0 @@
-format = 2
-id = "generic_crusher1000"
-name = "Crusher-1000 (v1.0.1)"
-author = "Generic Equipment"
-version = 18
-
-[[item]]
-id = "crusher1000"
-file = "crusher_1000.toml"

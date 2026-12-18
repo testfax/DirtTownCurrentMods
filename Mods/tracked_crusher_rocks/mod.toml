@@ -1,0 +1,6 @@
+name = "Tracked Crusher-Screener: boulders"
+version = "3.6"
+author = "volsa"
+description = "The works of the tracked crusher: without it the crusher cannot be switched on."
+loader = "3.0"
+game = ["a6b08be93651", "25c710534b58", "3c3449b46d64", "5c25db8fe242"]
