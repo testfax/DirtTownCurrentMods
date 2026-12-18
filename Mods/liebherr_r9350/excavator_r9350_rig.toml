@@ -1,0 +1,539 @@
+[path]
+points = [[-4.31288, 0.0864063], [-3.85897, 0.0864063], [-3.40484, 0.0864063], [-2.95094, 0.0864063], [-2.49703, 0.0864063], [-2.04291, 0.0864063], [-1.589, 0.0864063], [-1.13488, 0.0864063], [-0.680969, 0.0864063], [-0.227063, 0.0864063], [0.227063, 0.0864063], [0.680969, 0.0864063], [1.13488, 0.0864063], [1.589, 0.0864063], [2.04291, 0.0864063], [2.49703, 0.0864063], [2.95094, 0.0864063], [3.40484, 0.0864063], [3.85897, 0.0864063], [4.31288, 0.198406], [4.74272, 0.313469], [5.05728, 0.628031], [5.17234, 1.05787], [5.05728, 1.48772], [4.74272, 1.80228], [4.31288, 1.91734], [3.85919, 1.93966], [3.4055, 1.96197], [2.95181, 1.98406], [2.49812, 2.00638], [2.04444, 2.02869], [1.59075, 2.05078], [1.13706, 2.07003], [0.682719, 2.07003], [0.228594, 2.07003], [-0.225531, 2.07003], [-0.679875, 2.07003], [-1.134, 2.06872], [-1.58813, 2.05866], [-2.04225, 2.04881], [-2.49638, 2.03875], [-2.9505, 2.02869], [-3.40463, 2.01884], [-3.85875, 2.00878], [-4.31288, 1.99872], [-4.76306, 1.87819], [-5.0925, 1.54875], [-5.21303, 1.09856], [-5.0925, 0.648375], [-4.76306, 0.318938]]
+length = 22.7756
+[[track]]
+node = "shoe_l_00"
+side = 1
+phase_m = 0
+[[track]]
+node = "shoe_l_01"
+side = 1
+phase_m = 0.453987
+[[track]]
+node = "shoe_l_02"
+side = 1
+phase_m = 0.907974
+[[track]]
+node = "shoe_l_03"
+side = 1
+phase_m = 1.36196
+[[track]]
+node = "shoe_l_04"
+side = 1
+phase_m = 1.81595
+[[track]]
+node = "shoe_l_05"
+side = 1
+phase_m = 2.26993
+[[track]]
+node = "shoe_l_06"
+side = 1
+phase_m = 2.72392
+[[track]]
+node = "shoe_l_07"
+side = 1
+phase_m = 3.17791
+[[track]]
+node = "shoe_l_08"
+side = 1
+phase_m = 3.6319
+[[track]]
+node = "shoe_l_09"
+side = 1
+phase_m = 4.08588
+[[track]]
+node = "shoe_l_10"
+side = 1
+phase_m = 4.53987
+[[track]]
+node = "shoe_l_11"
+side = 1
+phase_m = 4.99385
+[[track]]
+node = "shoe_l_12"
+side = 1
+phase_m = 5.44784
+[[track]]
+node = "shoe_l_13"
+side = 1
+phase_m = 5.90183
+[[track]]
+node = "shoe_l_14"
+side = 1
+phase_m = 6.35582
+[[track]]
+node = "shoe_l_15"
+side = 1
+phase_m = 6.8098
+[[track]]
+node = "shoe_l_16"
+side = 1
+phase_m = 7.26379
+[[track]]
+node = "shoe_l_17"
+side = 1
+phase_m = 7.71778
+[[track]]
+node = "shoe_l_18"
+side = 1
+phase_m = 8.17176
+[[track]]
+node = "shoe_l_19"
+side = 1
+phase_m = 8.63933
+[[track]]
+node = "shoe_l_20"
+side = 1
+phase_m = 9.08426
+[[track]]
+node = "shoe_l_21"
+side = 1
+phase_m = 9.52918
+[[track]]
+node = "shoe_l_22"
+side = 1
+phase_m = 9.9741
+[[track]]
+node = "shoe_l_23"
+side = 1
+phase_m = 10.419
+[[track]]
+node = "shoe_l_24"
+side = 1
+phase_m = 10.8639
+[[track]]
+node = "shoe_l_25"
+side = 1
+phase_m = 11.3089
+[[track]]
+node = "shoe_l_26"
+side = 1
+phase_m = 11.7631
+[[track]]
+node = "shoe_l_27"
+side = 1
+phase_m = 12.2173
+[[track]]
+node = "shoe_l_28"
+side = 1
+phase_m = 12.6715
+[[track]]
+node = "shoe_l_29"
+side = 1
+phase_m = 13.1258
+[[track]]
+node = "shoe_l_30"
+side = 1
+phase_m = 13.58
+[[track]]
+node = "shoe_l_31"
+side = 1
+phase_m = 14.0342
+[[track]]
+node = "shoe_l_32"
+side = 1
+phase_m = 14.4884
+[[track]]
+node = "shoe_l_33"
+side = 1
+phase_m = 14.9426
+[[track]]
+node = "shoe_l_34"
+side = 1
+phase_m = 15.3968
+[[track]]
+node = "shoe_l_35"
+side = 1
+phase_m = 15.851
+[[track]]
+node = "shoe_l_36"
+side = 1
+phase_m = 16.3053
+[[track]]
+node = "shoe_l_37"
+side = 1
+phase_m = 16.7595
+[[track]]
+node = "shoe_l_38"
+side = 1
+phase_m = 17.2137
+[[track]]
+node = "shoe_l_39"
+side = 1
+phase_m = 17.6679
+[[track]]
+node = "shoe_l_40"
+side = 1
+phase_m = 18.1222
+[[track]]
+node = "shoe_l_41"
+side = 1
+phase_m = 18.5764
+[[track]]
+node = "shoe_l_42"
+side = 1
+phase_m = 19.0306
+[[track]]
+node = "shoe_l_43"
+side = 1
+phase_m = 19.4848
+[[track]]
+node = "shoe_l_44"
+side = 1
+phase_m = 19.9391
+[[track]]
+node = "shoe_l_45"
+side = 1
+phase_m = 20.405
+[[track]]
+node = "shoe_l_46"
+side = 1
+phase_m = 20.871
+[[track]]
+node = "shoe_l_47"
+side = 1
+phase_m = 21.337
+[[track]]
+node = "shoe_l_48"
+side = 1
+phase_m = 21.803
+[[track]]
+node = "shoe_l_49"
+side = 1
+phase_m = 22.269
+[[track]]
+node = "shoe_r_00"
+side = -1
+phase_m = 0
+[[track]]
+node = "shoe_r_01"
+side = -1
+phase_m = 0.453987
+[[track]]
+node = "shoe_r_02"
+side = -1
+phase_m = 0.907974
+[[track]]
+node = "shoe_r_03"
+side = -1
+phase_m = 1.36196
+[[track]]
+node = "shoe_r_04"
+side = -1
+phase_m = 1.81595
+[[track]]
+node = "shoe_r_05"
+side = -1
+phase_m = 2.26993
+[[track]]
+node = "shoe_r_06"
+side = -1
+phase_m = 2.72392
+[[track]]
+node = "shoe_r_07"
+side = -1
+phase_m = 3.17791
+[[track]]
+node = "shoe_r_08"
+side = -1
+phase_m = 3.6319
+[[track]]
+node = "shoe_r_09"
+side = -1
+phase_m = 4.08588
+[[track]]
+node = "shoe_r_10"
+side = -1
+phase_m = 4.53987
+[[track]]
+node = "shoe_r_11"
+side = -1
+phase_m = 4.99385
+[[track]]
+node = "shoe_r_12"
+side = -1
+phase_m = 5.44784
+[[track]]
+node = "shoe_r_13"
+side = -1
+phase_m = 5.90183
+[[track]]
+node = "shoe_r_14"
+side = -1
+phase_m = 6.35582
+[[track]]
+node = "shoe_r_15"
+side = -1
+phase_m = 6.8098
+[[track]]
+node = "shoe_r_16"
+side = -1
+phase_m = 7.26379
+[[track]]
+node = "shoe_r_17"
+side = -1
+phase_m = 7.71778
+[[track]]
+node = "shoe_r_18"
+side = -1
+phase_m = 8.17176
+[[track]]
+node = "shoe_r_19"
+side = -1
+phase_m = 8.63933
+[[track]]
+node = "shoe_r_20"
+side = -1
+phase_m = 9.08426
+[[track]]
+node = "shoe_r_21"
+side = -1
+phase_m = 9.52918
+[[track]]
+node = "shoe_r_22"
+side = -1
+phase_m = 9.9741
+[[track]]
+node = "shoe_r_23"
+side = -1
+phase_m = 10.419
+[[track]]
+node = "shoe_r_24"
+side = -1
+phase_m = 10.8639
+[[track]]
+node = "shoe_r_25"
+side = -1
+phase_m = 11.3089
+[[track]]
+node = "shoe_r_26"
+side = -1
+phase_m = 11.7631
+[[track]]
+node = "shoe_r_27"
+side = -1
+phase_m = 12.2173
+[[track]]
+node = "shoe_r_28"
+side = -1
+phase_m = 12.6715
+[[track]]
+node = "shoe_r_29"
+side = -1
+phase_m = 13.1258
+[[track]]
+node = "shoe_r_30"
+side = -1
+phase_m = 13.58
+[[track]]
+node = "shoe_r_31"
+side = -1
+phase_m = 14.0342
+[[track]]
+node = "shoe_r_32"
+side = -1
+phase_m = 14.4884
+[[track]]
+node = "shoe_r_33"
+side = -1
+phase_m = 14.9426
+[[track]]
+node = "shoe_r_34"
+side = -1
+phase_m = 15.3968
+[[track]]
+node = "shoe_r_35"
+side = -1
+phase_m = 15.851
+[[track]]
+node = "shoe_r_36"
+side = -1
+phase_m = 16.3053
+[[track]]
+node = "shoe_r_37"
+side = -1
+phase_m = 16.7595
+[[track]]
+node = "shoe_r_38"
+side = -1
+phase_m = 17.2137
+[[track]]
+node = "shoe_r_39"
+side = -1
+phase_m = 17.6679
+[[track]]
+node = "shoe_r_40"
+side = -1
+phase_m = 18.1222
+[[track]]
+node = "shoe_r_41"
+side = -1
+phase_m = 18.5764
+[[track]]
+node = "shoe_r_42"
+side = -1
+phase_m = 19.0306
+[[track]]
+node = "shoe_r_43"
+side = -1
+phase_m = 19.4848
+[[track]]
+node = "shoe_r_44"
+side = -1
+phase_m = 19.9391
+[[track]]
+node = "shoe_r_45"
+side = -1
+phase_m = 20.405
+[[track]]
+node = "shoe_r_46"
+side = -1
+phase_m = 20.871
+[[track]]
+node = "shoe_r_47"
+side = -1
+phase_m = 21.337
+[[track]]
+node = "shoe_r_48"
+side = -1
+phase_m = 21.803
+[[track]]
+node = "shoe_r_49"
+side = -1
+phase_m = 22.269
+[[wheel]]
+node = "wheel_l_00"
+side = 1
+radius_m = 0.773062
+[[wheel]]
+node = "wheel_l_01"
+side = 1
+radius_m = 0.81375
+[[wheel]]
+node = "wheel_l_02"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_03"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_04"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_05"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_06"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_07"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_08"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_09"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_10"
+side = 1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_l_11"
+side = 1
+radius_m = 0.244125
+[[wheel]]
+node = "wheel_l_12"
+side = 1
+radius_m = 0.244125
+[[wheel]]
+node = "wheel_r_00"
+side = -1
+radius_m = 0.773062
+[[wheel]]
+node = "wheel_r_01"
+side = -1
+radius_m = 0.81375
+[[wheel]]
+node = "wheel_r_02"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_03"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_04"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_05"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_06"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_07"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_08"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_09"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_10"
+side = -1
+radius_m = 0.284813
+[[wheel]]
+node = "wheel_r_11"
+side = -1
+radius_m = 0.244125
+[[wheel]]
+node = "wheel_r_12"
+side = -1
+radius_m = 0.244125
+
+[[cylinder]]
+base = "boom_l_base"
+end = "boom_l_end"
+barrel = "boom_barrel_l"
+shaft = "boom_rod_l"
+barrel_length_m = 3.75814
+pin_axis = [1, 0, 0]
+
+[[cylinder]]
+base = "boom_r_base"
+end = "boom_r_end"
+barrel = "boom_barrel_r"
+shaft = "boom_rod_r"
+barrel_length_m = 3.75814
+pin_axis = [1, 0, 0]
+
+[[cylinder]]
+base = "stick_base"
+end = "stick_end"
+barrel = "stick_barrel"
+shaft = "stick_rod"
+barrel_length_m = 3.57641
+pin_axis = [1, 0, 0]
+
+[[cylinder]]
+base = "bucket_base"
+end = "bucket_end"
+barrel = "bucket_barrel"
+shaft = "bucket_rod"
+barrel_length_m = 2.87729
+pin_axis = [1, 0, 0]

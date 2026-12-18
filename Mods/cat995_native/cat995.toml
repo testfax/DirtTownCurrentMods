@@ -1,0 +1,321 @@
+name = "CAT 995 Small Bucket"
+[scripts]
+step = "bucket_level.luau"
+render = "cat995_render.luau"
+
+[model]
+file = "cat995.mesh"
+rig = "cat995_v13_rig.toml"
+axes = ["left", "up", "forward"]
+color = [0.898, 0.655, 0.216]
+trim = [0.27, 0.29, 0.30]
+
+[[body]]
+name = "rear"
+part = "rear"
+mass = 99000
+center_of_mass = [0, -0.228443, -5.520717]
+inertia_box = [1.979843, 1.522956, 3.807391]
+hull = true
+shape = [{ box = [1.096529, 0.578723, 3.5028], at = [0, 0.045689, -4.035834] }, { box = [1.568645, 1.187906, 2.360582], at = [0, 1.599104, -5.558791] }, { box = [1.187906, 1.340202, 1.248824], at = [0, 3.578947, -0.989922] }]
+
+[[body]]
+name = "front"
+part = "front"
+origin = [0, 0, 0]
+mass = 81130
+center_of_mass = [0, -0.152296, 1.203061]
+inertia_box = [1.370661, 1.066069, 1.827548]
+hull = true
+shape = [{ box = [0.989922, 0.487346, 1.553415], at = [0, 0.182755, 1.7514] }, { box = [0.852856, 1.157447, 0.472116], at = [0, 1.614334, 1.40112] }]
+
+[[body]]
+name = "boom"
+part = "boom"
+origin = [0, 2.558567, 1.309742]
+mass = 20460
+shape = [{ box = [0.883315, 0.35028, 2.512878], at = [0, 0.883315, 4.18813], rot_deg = [27,0,0], ground = false }]
+
+[[body]]
+name = "rock_bucket"
+part = "bucket"
+origin = [0, -0.852856, 6.95991]
+mass = 14061
+cut = { sharpness = 0.02, face = { width = 6.400344, height = 1.340202, thickness = 0.083763, at = [0, -1.449862, 9.950945] } }
+shape = [
+  { box = [3.200172, 0.053303, 0.823228], at = [0, 1.227879, 8.228942], rot_deg = [146.891508, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.163999], at = [0, 0.671216, 7.53131], rot_deg = [105.807229, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.298918], at = [0, 0.287311, 7.443002], rot_deg = [101.555802, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.324598], at = [0, -0.259755, 7.354694], rot_deg = [96.994096, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.239085], at = [0, -0.749234, 7.354694], rot_deg = [80.059456, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.23483], at = [0, -1.094749, 7.53131], rot_deg = [45.536665, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.26277], at = [0, -1.305897, 7.893372], rot_deg = [16.92578, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.324649], at = [0, -1.401873, 8.405559], rot_deg = [5.642709, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.649946], at = [0, -1.430666, 9.315129], rot_deg = [0, 0, 0], grains = true },
+  { box = [3.200172, 0.053303, 0.098104], at = [0, -1.469056, 9.986268], rot_deg = [35.925542, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.043481], at = [-3.200172, -1.300407, 8.874667], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.043481], at = [3.200172, -1.300407, 8.874667], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.184296], at = [-3.200172, -1.001518, 8.579948], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.184296], at = [3.200172, -1.001518, 8.579948], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.153972], at = [-3.200172, -0.702608, 8.456353], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.153972], at = [3.200172, -0.702608, 8.456353], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.081772], at = [-3.200172, -0.403718, 8.374651], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 1.081772], at = [3.200172, -0.403718, 8.374651], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 0.986487], at = [-3.200172, -0.104829, 8.316032], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 0.986487], at = [3.200172, -0.104829, 8.316032], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 0.884403], at = [-3.200172, 0.19408, 8.264195], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 0.884403], at = [3.200172, 0.19408, 8.264195], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 0.776897], at = [-3.200172, 0.492969, 8.217798], rot_deg = [0, 0, 0], grains = true },
+  { box = [0.053303, 0.184006, 0.776897], at = [3.200172, 0.492969, 8.217798], rot_deg = [0, 0, 0], grains = true }
+]
+
+[[joint]]
+name = "articulate"
+kind = "articulation"
+parent = "rear"
+child = "front"
+at = [0, 0, 0]
+axes = [{ name = "roll", axis = [0,0,1], min_deg = -7.5, max_deg = 7.5 }, { name = "steer", axis = [0,-1,0], min_deg = -45, max_deg = 45, hz = 3.2, damping = 1.0 }]
+
+[[joint]]
+name = "boom_joint"
+kind = "hinge"
+parent = "front"
+child = "boom"
+at = [0, 2.558567, 1.309742]
+axis = [-1,0,0]
+min_deg = -8
+max_deg = 77
+
+[[joint]]
+name = "curl_joint"
+kind = "hinge"
+parent = "boom"
+child = "rock_bucket"
+at = [0, -0.852856, 6.95991]
+axis = [-1,0,0]
+min_deg = -125
+max_deg = 45
+
+[[steer]]
+name = "steering"
+joint = "articulate.steer"
+engine = "engine"
+ask = "turn.value"
+held = true
+torque = 5280465.330052
+rate_deg = 20.930233
+
+[[roll_spring]]
+name = "roll_support"
+joint = "articulate.roll"
+body = "rear"
+axle = "rear_axle"
+k = 18.0
+from_deg = 1.0
+to_deg = 5.0
+max = 0.5
+
+[[ram]]
+name = "boom_ram"
+joint = "boom_joint"
+pump = "pump"
+rate_deg = 24
+force = 2345475.879961
+float_relief = 17592.16861
+lever = 3.289586
+inertia = 153012.018926
+
+[[ram]]
+name = "curl_ram"
+joint = "curl_joint"
+pump = "pump"
+ask = "tilt.value"
+rate_deg = 50
+force = 2893911.736386
+lever = 3.289586
+inertia = 61204.80757
+
+[wheels]
+radius = 1.976
+width = 1.473
+mass = 8000
+suspension_min = 0
+suspension_max = 0.16
+suspension_freq = 2.84605
+suspension_damping = 1.0
+tyre_freq = 3.083221
+tyre_damping = 1.0
+rim_radius = 0.724
+friction = 1.3
+wear = 4
+tyre_pressure = 300
+shear_gain = 1
+color = [0.16,0.17,0.18]
+rolling_resistance = 0.03
+compact_depth = 0.96
+
+[[axle]]
+name = "rear_axle"
+body = "rear"
+z = -3.525644
+y = -0.22
+track = 4.3
+mount = "tyre"
+
+[[axle]]
+name = "front_axle"
+body = "front"
+z = 3.274356
+y = -0.22
+track = 4.3
+mount = "tyre"
+
+[[seat]]
+name = "cab"
+body = "rear"
+part = "cab_seat_sprung"
+spring = { hz = 1.6, damping = 0.35, travel = 0.045689 }
+eye = [0.000000, 3.883539, -2.122620]
+fov_deg = 80
+
+[[control]]
+name = "throttle"
+label = "Drive"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = "-left y"
+
+[[control]]
+name = "turn"
+label = "Steer"
+kind = "axis"
+ends = ["right", "left"]
+key = "A / D"
+pad = "-LS x"
+stick = "-left x"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+stick = "left button 2"
+
+[[control]]
+name = "park"
+label = "Parking brake"
+kind = "toggle"
+key = "P"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [1.0]
+start = 0
+
+[[control]]
+name = "float"
+label = "Loader float"
+kind = "toggle"
+
+[[control]]
+name = "lift"
+label = "Boom"
+kind = "axis"
+ends = ["down", "up"]
+key = "K / I"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "tilt"
+label = "Bucket"
+kind = "axis"
+ends = ["dump", "curl"]
+key = "J / L"
+pad = "-RS x"
+stick = "-right x"
+
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 0.45
+idle_rpm = 800
+rated_rpm = 2000
+power = 2000000
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[wheel_drive]]
+name = "drive"
+engine = "engine"
+axles = ["front_axle", "rear_axle"]
+throttle = "throttle.value"
+brake = "brake.value"
+park = "park.value"
+rimpull = 2000000
+rise_s = 0.9
+brake_rise_s = 0.1
+climb_boost = 8
+top_speed = 8.305556
+engine_brake = 0.5
+engine_drag = 600000
+engine_drag_speed = 2.0
+engine_drag_downshift = 0.45
+shuttle_brake = 1.0
+stall_rpm = 1500
+gear_ratios = [30]
+reverse_ratios = [-30]
+differential_ratio = 50
+
+
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.179
+load_lift = 0.0
+cylinders = 6
+strokes = 4
+ignition = "compression"
+firing_order = [1, 5, 3, 6, 2, 4]
+runners_m = [1.0, 0.76, 0.5, 0.48, 0.74, 0.98]
+pipe_m = 1.9
+muffler_m = 0.9
+muffler_area = 7.0
+stack_m = 1.6
+packing_hz = 1000
+outlet_hz = 1000
+knock = 0.9
+block_modes_hz = [440, 780, 1260, 1950, 2950]
+valves = 1.0
+turbo = 1.0
+spool_s = 1.3
+fan = 1.0
+wander = 0.01
+samples = [{ file = "engine_hauler_1.wav", rpm = 644 }, { file = "engine_hauler_2.wav", rpm = 1512, at_rpm = 1150 }, { file = "engine_hauler_3.wav", rpm = 1604, at_rpm = 1400 }, { file = "engine_hauler_4.wav", rpm = 1909 }]
+sample_gain = 1.11
+sample_load_db = 3.0
+sample_stretch = 1.3
+start = { file = "hauler_start.wav", gain = 1.28 }
+
+[[grade_hold]]
+name = "hold"
+body = "front"
+edge = { body = "rock_bucket", across = [1.0, 0.0, 0.0], width = 6.400344 }
+engine = "engine"
+tilt_lock = false
+releases = "float"
+step = 0.01
+offset_max = 1.522956
+
+[[recovery]]
+body = "rear"
+side = "rear"
+at = [0, 0.609183, -8.421948]
+through = [1.0, 0.0, 0.0]

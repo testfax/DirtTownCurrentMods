@@ -1,9 +1,0 @@
-format = 2
-id = "bagger288"
-name = "TAKRAF SRs(H) 1050"
-author = "GoogleNudle"
-version = 16
-
-[[item]]
-id = "bagger288"
-file = "bagger288.toml"

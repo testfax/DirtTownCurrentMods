@@ -4679,3 +4679,43 @@
 2026-12-17 18:03:05 [pid 20988] Restored the vehicle's default forward cab view.
 2026-12-17 18:03:05 [pid 20988] Camera override has been applied to a first-person vehicle render.
 2026-12-17 18:03:06 [pid 20988] Head roll has reached both the desktop camera projection and its primary view uniforms.
+2026-12-17 19:24:46 [pid 31736] DirtTownTobii 2.0.1 starting. First-person entry test 1. Automatic UDP and FreeTrack tracking input.
+2026-12-17 19:24:46 [pid 31736] Game build: 27366926
+2026-12-17 19:24:46 [pid 31736] Listening exclusively on 127.0.0.1:4243.
+2026-12-17 19:24:46 [pid 31736] FreeTrack input enabled. The first live source is selected automatically.
+2026-12-17 19:24:46 [pid 31736] Gameplay render calls verified. Chained with an existing mod.
+2026-12-17 19:24:46 [pid 31736] Roll projection and uniform hooks ready.
+2026-12-17 19:24:46 [pid 31736] Multiplayer nameplate camera sync enabled.
+2026-12-17 19:24:46 [pid 31736] Forward cab reset ready. Automatic recenter on first-person entry enabled.
+2026-12-17 19:24:46 [pid 31736] Startup scan passed. Renderer=0xC5B4A0, gameplay returns=0x9801A7/0x8E7875, mode/player/seat=0x34A00/0x154F0/0x154EC, camera/tick=0x34EC0/0x16D44
+2026-12-17 19:24:46 [pid 31736] Native Tobii Settings row and controls panel ready.
+2026-12-17 19:24:46 [pid 31736] Camera hook ready. Default keys: F6 recenter, Shift+F6 toggle. Open Settings to edit.
+2026-12-17 19:24:58 [pid 31736] Receiving tracking poses over localhost UDP.
+2026-12-17 19:27:28 [pid 6244] DirtTownTobii 2.0.1 starting. First-person entry test 1. Automatic UDP and FreeTrack tracking input.
+2026-12-17 19:27:28 [pid 6244] Game build: 27366926
+2026-12-17 19:27:28 [pid 6244] Listening exclusively on 127.0.0.1:4243.
+2026-12-17 19:27:28 [pid 6244] FreeTrack input enabled. The first live source is selected automatically.
+2026-12-17 19:27:28 [pid 6244] Gameplay render calls verified. Chained with an existing mod.
+2026-12-17 19:27:28 [pid 6244] Roll projection and uniform hooks ready.
+2026-12-17 19:27:28 [pid 6244] Multiplayer nameplate camera sync enabled.
+2026-12-17 19:27:28 [pid 6244] Forward cab reset ready. Automatic recenter on first-person entry enabled.
+2026-12-17 19:27:28 [pid 6244] Startup scan passed. Renderer=0xC5B4A0, gameplay returns=0x9801A7/0x8E7875, mode/player/seat=0x34A00/0x154F0/0x154EC, camera/tick=0x34EC0/0x16D44
+2026-12-17 19:27:28 [pid 6244] Native Tobii Settings row and controls panel ready.
+2026-12-17 19:27:28 [pid 6244] Camera hook ready. Default keys: F6 recenter, Shift+F6 toggle. Open Settings to edit.
+2026-12-17 19:27:36 [pid 6244] Receiving tracking poses over localhost UDP.
+2026-12-17 19:39:48 [pid 6244] Restored the vehicle's default forward cab view.
+2026-12-17 19:39:48 [pid 6244] Camera override has been applied to a first-person vehicle render.
+2026-12-17 19:39:49 [pid 6244] Recenter requested.
+2026-12-17 19:39:51 [pid 6244] Head roll has reached both the desktop camera projection and its primary view uniforms.
+2026-12-17 19:44:30 [pid 19880] DirtTownTobii 2.0.1 starting. First-person entry test 1. Automatic UDP and FreeTrack tracking input.
+2026-12-17 19:44:30 [pid 19880] Game build: 27366926
+2026-12-17 19:44:30 [pid 19880] Listening exclusively on 127.0.0.1:4243.
+2026-12-17 19:44:30 [pid 19880] FreeTrack input enabled. The first live source is selected automatically.
+2026-12-17 19:44:30 [pid 19880] Gameplay render calls verified. Chained with an existing mod.
+2026-12-17 19:44:30 [pid 19880] Roll projection and uniform hooks ready.
+2026-12-17 19:44:30 [pid 19880] Multiplayer nameplate camera sync enabled.
+2026-12-17 19:44:30 [pid 19880] Forward cab reset ready. Automatic recenter on first-person entry enabled.
+2026-12-17 19:44:30 [pid 19880] Startup scan passed. Renderer=0xC5B4A0, gameplay returns=0x9801A7/0x8E7875, mode/player/seat=0x34A00/0x154F0/0x154EC, camera/tick=0x34EC0/0x16D44
+2026-12-17 19:44:31 [pid 19880] Native Tobii Settings row and controls panel ready.
+2026-12-17 19:44:31 [pid 19880] Camera hook ready. Default keys: F6 recenter, Shift+F6 toggle. Open Settings to edit.
+2026-12-17 19:44:39 [pid 19880] Receiving tracking poses over localhost UDP.

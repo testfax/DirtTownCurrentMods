@@ -1,6 +1,6 @@
 data: packed C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data.pack, 822 entries
 steam: up, app 5275590, account 1188437, build 27366926, branch public, deck 0, owned 1, shared 0
-run log: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437\log\run.20261217-180231.20988.log
+run log: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437\log\run.20261217-194429.19880.log
 Dirt Town 0.2.0 (25c710534b58), data C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data
 data home: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437
 home: Steam's install at C:\Program Files (x86)\Steam\steamapps\common\Dirt Town, the marker C:\Program Files (x86)\Steam\steamapps\common\Dirt Town\steam_appid.txt not read
@@ -18,9 +18,6 @@ audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
 audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
 audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: diesel plays 3 recorded loops, 800 to 2000 rpm
-audio: Crusher-1000 tools, 2 of 2 takes: start 0, klonks 2, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: Crusher-1000 tracks, 2 of 2 hits, 0 of 0 beds
 audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
 audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
@@ -44,11 +41,6 @@ audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
 audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
 audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: diesel plays 3 recorded loops, 800 to 2000 rpm
-audio: Screener-1000 tools, 2 of 2 takes: start 0, klonks 2, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: Screener-1000 tracks, 2 of 2 hits, 0 of 0 beds
-audio: diesel plays 3 recorded loops, 800 to 2000 rpm
-audio: Stacker-HD tracks, 2 of 2 hits, 0 of 0 beds
 audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
 audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
@@ -63,9 +55,6 @@ mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188
 mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
 mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
 mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
-mod: loaded 'generic_crusher1000' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\crusher_1000
-mod: loaded 'generic_screener1000' 34 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\screener_1000
-mod: loaded 'generic_stackerhd' 19 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\stacker_1000
 mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
 mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
 mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
@@ -163,20 +152,19 @@ recipe: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.to
 edits: 4 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
 recipe: 7 features, images 0 ms
 map floor: -17.91 m, from under the recipe's lowest bedrock in 2.8 ms
-stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 4 ms
-recipe: prepared 0 roads over 0 blocks in 7 ms
-cells: bare 24 ms, 4 op(s) replayed in 9 ms
-rocks: feature:3 throws 141 rocks over 256 blocks in 2 ms
+stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 3 ms
+recipe: prepared 0 roads over 0 blocks in 6 ms
+cells: bare 21 ms, 4 op(s) replayed in 8 ms
+rocks: feature:3 throws 141 rocks over 256 blocks in 1 ms
 ground probe (init): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
 ground probe (init): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
 ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-rest hold: 0 seed cells of 262144 in 5 ms
+rest hold: 0 seed cells of 262144 in 6 ms
 ground probe (start): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
 ground probe (start): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
 ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
 physics: 15 Jolt workers
 trees: planted 137 over 16 by 16 blocks in 1 ms, 4 us a block
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/truck.walk.toml, 94 hulls on 1 bodies in 14.7 ms
 drill: kept off the body by 1323 hull points (`drillClear`)
 avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
 avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
@@ -189,13 +177,12 @@ avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the
 avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
 avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
 avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
-sheet rows: 16 x 16 blocks, 5 ms
-site 'start' loaded in 454 ms: cells 34, tiles 32, trees 1, objects 0, far 0, the rest 387
+sheet rows: 16 x 16 blocks, 4 ms
+site 'start' loaded in 367 ms: cells 30, tiles 31, trees 1, objects 0, far 0, the rest 305
 station: lists mod item 'bagger288' as a vehicle
 station: lists mod item 'bulldozer_d11' as a vehicle
 station: lists mod item 'cat995_native' as a vehicle
 station: lists mod item 'cat995_bigbucket' as a vehicle
-station: lists mod item 'crusher1000' as a vehicle
 station: lists mod item 'cz_580_paver' as a vehicle
 station: lists mod item 'dragline' as a vehicle
 station: lists mod item 'liebherr_r9350' as a vehicle
@@ -206,25 +193,24 @@ station: lists mod item 'hauler_l60d' as a vehicle
 station: lists mod item 'paver_6908_v1' as a vehicle
 station: lists mod item 'scraper_627f' as a vehicle
 station: lists mod item 'scraper_657e' as a vehicle
-station: lists mod item 'screener1000' as a vehicle
-station: lists mod item 'stackerhd' as a vehicle
 station: lists mod item 'strip_miner' as a vehicle
 station: lists mod item 'tracked_crusher' as a vehicle
 station: lists mod item 'tracked_stacker' as a vehicle
 station: lists mod item 'tracked_stacker_long' as a vehicle
-found: truck at tick 0
-backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the truck and 60 ticks run in 554 ms, 1 loading frame(s) drawn, 411 ms the longest without one
+found: compactor at tick 0
+backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the compactor and 60 ticks run in 474 ms, 1 loading frame(s) drawn, 326 ms the longest without one
 sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder is off, saved here
 sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D is right stick, saved here
 sticks: Shaul Eizikovich vJoy - Virtual Joystick is pedals, saved here
 sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D is left stick, saved here
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 42 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 41 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 8 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 12 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 9 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 9 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 40 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 41 ms
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
 bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
 main menu: mods read again
 audio: diesel plays 4 recorded loops, 700 to 1750 rpm
@@ -237,9 +223,6 @@ audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
 audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
 audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: diesel plays 3 recorded loops, 800 to 2000 rpm
-audio: Crusher-1000 tools, 2 of 2 takes: start 0, klonks 2, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: Crusher-1000 tracks, 2 of 2 hits, 0 of 0 beds
 audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
 audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
@@ -263,11 +246,6 @@ audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
 audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
 audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: diesel plays 3 recorded loops, 800 to 2000 rpm
-audio: Screener-1000 tools, 2 of 2 takes: start 0, klonks 2, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
-audio: Screener-1000 tracks, 2 of 2 hits, 0 of 0 beds
-audio: diesel plays 3 recorded loops, 800 to 2000 rpm
-audio: Stacker-HD tracks, 2 of 2 hits, 0 of 0 beds
 audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
 audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
@@ -282,9 +260,6 @@ mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188
 mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
 mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
 mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
-mod: loaded 'generic_crusher1000' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\crusher_1000
-mod: loaded 'generic_screener1000' 34 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\screener_1000
-mod: loaded 'generic_stackerhd' 19 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\stacker_1000
 mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
 mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
 mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
@@ -293,12 +268,12 @@ mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\11884
 mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
 mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
 mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
 bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
 station: lists mod item 'bagger288' as a vehicle
 station: lists mod item 'bulldozer_d11' as a vehicle
 station: lists mod item 'cat995_native' as a vehicle
 station: lists mod item 'cat995_bigbucket' as a vehicle
-station: lists mod item 'crusher1000' as a vehicle
 station: lists mod item 'cz_580_paver' as a vehicle
 station: lists mod item 'dragline' as a vehicle
 station: lists mod item 'liebherr_r9350' as a vehicle
@@ -309,384 +284,511 @@ station: lists mod item 'hauler_l60d' as a vehicle
 station: lists mod item 'paver_6908_v1' as a vehicle
 station: lists mod item 'scraper_627f' as a vehicle
 station: lists mod item 'scraper_657e' as a vehicle
-station: lists mod item 'screener1000' as a vehicle
-station: lists mod item 'stackerhd' as a vehicle
 station: lists mod item 'strip_miner' as a vehicle
 station: lists mod item 'tracked_crusher' as a vehicle
 station: lists mod item 'tracked_stacker' as a vehicle
 station: lists mod item 'tracked_stacker_long' as a vehicle
-main menu: 17 site row(s) read in 130.8 ms
-sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder rests at -0.008
-sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 0.000 0.000 0.000
-sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at -0.985 -1.000 0.000 0.000 0.000 0.000 0.000 0.000
-sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 0.000 0.000 0.000
-net: the welcome carries C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/sites\test\test.toml itself, 3046 byte(s) and 0 file(s) of 0 byte(s)
-net: hosting on Steam as 76561197961454165
-steam: creating a lobby
-data stamp: e5a79a4a2b4e6880 over C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data in 4429 ms
-steam: lobby 109775243528292201 created
-24 row(s) from C:/Users/timd6/AppData/Roaming/Dirt Town/1188437/sites/test/test.toml's recipe
-edits: 22 op(s) in the log, built into the blocks; 3 spawn op(s) resolved before the build
-overlay: 137 byte(s) of TOML and 0 image file(s) hashed in 0 ms
-overlay: ground stamp c81089b67ac883c6, the site's rows less its 10 machine, camera, track, ride, text and paint row(s)
-recipe: 2 features, images 0 ms
-map floor: -16.00 m, from under the recipe's lowest bedrock in 56.2 ms
-recipe: 1 of 1 logged ribbons made again
-recipe: prepared 0 roads over 0 blocks in 65 ms
-cells: bare 25 ms, 13 op(s) replayed in 75 ms
-ground probe (init): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
-ground probe (init): block (0, 0) slot 0: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
-ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-rest hold: 0 seed cells of 262144 in 5 ms
-ground probe (start): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
-ground probe (start): block (0, 0) slot 0: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
-ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-physics: 15 Jolt workers
-poles: planted 56 every 10.0 m of road
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/dozer.walk.toml, 305 hulls on 3 bodies in 36.3 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.walk.toml, 292 hulls on 4 bodies in 38.9 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.bucket.walk.toml, 32 hulls on 1 bodies in 3.4 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.walk.toml, 449 hulls on 6 bodies in 55.1 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.excavator_bucket.walk.toml, 29 hulls on 1 bodies in 4.5 ms
-drill: kept off the body by 1323 hull points (`drillClear`)
-avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
-avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
-avatar: the figure's step-up leads with the left foot, its toe rising 0.95 m over 1.03 s; the walk stands the trailing toe 0.34 m ahead as it begins and the lead 0.43 m ahead as it ends, 0.50 m on
-avatar: the figure's vault was made on a 0.79 m ledge over 3.30 s; its face stands 0.74 m ahead as it begins and 0.46 m at its latest start, the hands planted -1.00--1.00 and -1.00--1.00, the walker up the ledge by 0.31, 1.55 m on at the end
-avatar: the figure's push-off Slope_Jog_Over_50, made on 50 degrees, over 1.30 s, its lip 1.26 m ahead and 1.55 m over its origin, its hips ending 0.96 m past it; it begins with the edge 0.96, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
-avatar: the figure's push-off Slope_Jog_Over, made on 60 degrees, over 1.30 s, its lip 0.97 m ahead and 1.75 m over its origin, its hips ending 0.96 m past it; it begins with the edge 0.97, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
-avatar: the tow chain's take is 1.03 s and stow is 1.03 s
-avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the side the cling rungs hold the wall with
-avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
-avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
-avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
-sheet rows: 16 x 16 blocks, 4 ms
-remove: excavator_own_bucket, the site's own, away at tick 25531, 0 machine(s) with it
-save: 1 machine(s) removed, 0 built, 13 machine(s) in 14 numbers
-spawn: delivered_breaker at (98.87, 88.91) yaw 0, machine 14
-spawn: delivered_crusher1000 at (104.74, 78.50) yaw 0, machine 15
-spawn: delivered_stackerhd at (109.60, 50.91) yaw 0, machine 16
-spawn: delivered_screener1000 at (100.74, 55.32) yaw 0, machine 17
-overlay: 22 block(s) from the save, 22 laid
-walker shown at tick 25531, 1 player(s)
-save: loaded at tick 25531, 18 of 18 record(s) on 17 machine(s), on foot, from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save
-mission: task 0, pad, done at tick 25531
-site 'test' loaded in 868 ms: cells 119, tiles 30, trees 0, objects 0, far 0, the rest 719
-memory: footprint 1846 MB of 95890 MB, 262144 cells
-net: ghosts every 6 tick(s), cell diffs every 6 and machine states every 2, 10.0, 10.0 and 30.0 Hz of the sim's 60
-net: a re-marked column already sent waits until its surface moves 5.0 mm, for at most 36 tick(s)
-net: remote machines and figures drawn 2 to 12 tick(s) behind their sender, by the arrival jitter measured
-net: a remote machine's proxy is placed whole past 3.0 m and resists a push with 1.00 of its weight across its roll and its owner's wheel hold along it, at least 0.10, and lets go of its owner's standing hold on its own speed; standing on a still stream it rights itself with its weight over 1.00 of its half track
-net: a remote machine's proxy is carried home over 1.0 s after 0.5 s off its still stream with nothing of this peer's on it
-net: a winch line's said pull holds a proxy past 250 N of this peer's own copy's, and a line this peer stops solving eases into its shapes over 0.25 s
-mod generic_crusher1000: print: C1000 intake unavailable step.luau:660: need a ready solo site
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 41 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 8 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 11 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 8 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 41 ms
-tick 25710 stick hint: Press 5 for the grade sticks
-toast: Press 5 for the grade sticks
-walker stowed at tick 25914, 1 player(s)
-spawn: delivered_rock_claw at (93.71, 90.37) yaw 0, machine 18
-put down: delivered_rock_claw at (93.4, 84.0) at tick 26256
-switch: delivered_rock_claw brought beside excavator at (93.4, 84.0) for player 0 at tick 26256, out of the depot
-swap: delivered_breaker to the depot at tick 26256
-remove: delivered_breaker at tick 26256, 0 machine(s) with it
-equip: delivered_rock_claw on excavator at tick 26256
-tick 26703 rock at (103.43, 30.32, 92.81) yanked by a push of 1.2 kN over 30 ticks against a hold of 1.0 kN
-tick 26759 rock at (104.26, 30.31, 92.42) yanked by a push of 0.4 kN over 30 ticks against a hold of 0.3 kN
-tick 27576 rock at (104.00, 30.66, 92.18) yanked by a push of 0.3 kN over 30 ticks against a hold of 0.0 kN
-tick 27580 rock at (101.73, 30.41, 93.27) yanked by a push of 3.0 kN over 30 ticks against a hold of 2.8 kN
-tick 27829 claw: 1 caught, 1 new
-tick 28065 rock at (102.61, 30.43, 91.71) yanked by a push of 1.0 kN over 30 ticks against a hold of 0.9 kN
-tick 28099 claw: 1 caught let go, the jaws opened
-walker shown at tick 28261, 1 player(s)
-walker stowed at tick 28783, 1 player(s)
-mod generic_crusher1000: print: C1000 intake unavailable step.luau:660: need a ready solo site
-mod generic_crusher1000: toast: Intake unavailable. Check C1000 log.
-toast: Intake unavailable. Check C1000 log.
-mod generic_crusher1000: toast: Stopping jaw and belts. Transfer paused.
-toast: Stopping jaw and belts. Transfer paused.
-clock: 2026-12-17 18:03:58 -0700
-tick cost: 3585 ticks, tick_ms 2.61/3.64/19.94, snow_ms 0.00/0.00, props_ms 0.12/0.15, soil_ms 0.57/0.74, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.02/0.10, draws_ms 0.79/0.86, controls_ms 0.40/0.62, rocks_ms 0.04/0.24, physics_ms 0.17/0.28, chains_ms 0.00/0.00, grains_ms 0.00/0.29, ground_ms 0.13/1.29, gpu_wait_ms 0.00/0.00, other_ms 0.11/0.13, grains 147, fps 194.1, graphics ultra 100%, 2560x1440 px
-frame cost: 11646 frames, wall_ms 5.01/8.41/155.03, over 20 ms 2, 33 ms 2, 50 ms 2, 100 ms 2, 0 on the swapchain's watchdog
-machine cost: 3585 ticks to 29116, excavator 0.15/1.08 ms awake 67%, delivered_crusher1000 0.06/0.66 ms awake 15%, dozer 0.01/0.49 ms awake 1%, delivered_stackerhd 0.01/0.49 ms awake 1%, delivered_screener1000 0.01/0.42 ms awake 1%, 4 more 0.01 ms
-state sent: 3585 ticks to 29116, 17 machines 14158 B/s a link, excavator 17.1/s 4050 B/s b3.pos, walker 9.6/s 2593 B/s b0.pos, delivered_rock_claw 18.7/s 1680 B/s b0.pos, delivered_crusher1000 4.5/s 732 B/s mod, delivered_screener1000 2.2/s 399 B/s mod, delivered_stackerhd 2.1/s 371 B/s mod, 4 more, 7 at the heartbeat 3290 B/s
-audio cost: 11646 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.47/0.63/0.98 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 20 voices
-gpu cost: 11644 frames, ground_ms 0.00/0.16, grains_ms 0.00/0.00, shadow_ms 0.15/0.15, mirrors_ms 0.08/0.10, scene_ms 1.74/2.56, post_ms 0.11/0.13, ui_ms 0.01/0.01, all_ms 2.11/3.00
-mod generic_crusher1000: toast: Stopping jaw and belts. Transfer paused.
-mod generic_crusher1000: toast: Stopping jaw and belts. Transfer paused.
-mod generic_crusher1000: toast: Stopping jaw and belts. Transfer paused.
-walker shown at tick 29628, 1 player(s)
-walker stowed at tick 30373, 1 player(s)
-mod generic_crusher1000: print: C1000 intake unavailable step.luau:660: need a ready solo site
-mod generic_crusher1000: toast: Intake unavailable. Check C1000 log.
-toast: Intake unavailable. Check C1000 log.
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 0.9 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed 0.00 m/s, pitch 0.02 deg, left rise 0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-toast: Intake unavailable | Rock x2 | Plugin 8/8
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 0.9 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed 0.00 m/s, pitch 0.02 deg, left rise 0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 0.9 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed 0.00 m/s, pitch 0.02 deg, left rise 0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: a toast within 1 s of its last was dropped; dropped toasts are counted, not told again
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: lines past 10 a second are dropped
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 0.9 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed 0.00 m/s, pitch 0.02 deg, left rise 0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: lines past 10 a second are dropped
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 0.9 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed 0.00 m/s, pitch 0.02 deg, left rise -0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-mod generic_crusher1000: print: C1000 span 2s deg front 0.000 tip 0.000 peak lift demand 0.000
-mod generic_crusher1000: print: C1000 pad min gap mm fl=-3 fr=0 rl=-4 rr=-5
-mod generic_crusher1000: print: C1000 API axis, body, brake_share, braking, chain_pull, chains, contacts, cut_force, drive_load, engine, forward_speed, grade, hands, impacts, is_copy, joint, j
-mod generic_crusher1000: print: C1000 API oint_ask, joint_load, joint_range, joint_speed, lever, load, occupied, part, pressed, pump_load, ram, release, rpm, running, speed, stalled, stick, st
-mod generic_crusher1000: print: C1000 API ream_held, throttle, time, toast, top_speed, towing, track_speed, voice, wet
-clock: 2026-12-17 18:04:58 -0700
-tick cost: 3600 ticks, tick_ms 2.13/3.26/4.49, snow_ms 0.00/0.00, props_ms 0.12/0.16, soil_ms 0.46/0.61, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.01, draws_ms 0.59/0.67, controls_ms 0.44/0.55, rocks_ms 0.03/0.03, physics_ms 0.18/0.23, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.30, gpu_wait_ms 0.00/0.01, other_ms 0.11/0.14, grains 0, fps 199.0, graphics ultra 100%, 2560x1440 px
-frame cost: 11939 frames, wall_ms 5.01/8.63/36.99, over 20 ms 2, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 32716, delivered_crusher1000 0.26/0.78 ms awake 80%, delivered_stackerhd 0.01/0.05 ms awake 0%, dozer 0.01/0.06 ms awake 0%, 6 more 0.03 ms
-state sent: 3600 ticks to 32716, 17 machines 7135 B/s a link, walker 2.8/s 759 B/s b3.av.x, delivered_crusher1000 4.5/s 732 B/s mod, 15 at the heartbeat 5644 B/s
-audio cost: 11939 frames, wait 0.00/0.00/0.09 ms a frame, 0 over 2 ms, mix 0.40/0.73/1.17 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 11939 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.09/0.11, mirrors_ms 0.00/0.00, scene_ms 1.51/2.42, post_ms 0.11/0.13, ui_ms 0.01/0.01, all_ms 1.85/2.66
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 0.9 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed -0.00 m/s, pitch 0.02 deg, left rise -0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-toast: Intake unavailable | Rock x2 | Plugin 8/8
-mod generic_crusher1000: print: C1000 span 2s deg front 0.000 tip 0.000 peak lift demand 0.000
-mod generic_crusher1000: print: C1000 pad min gap mm fl=-3 fr=0 rl=-4 rr=-6
-mod generic_crusher1000: print: C1000 API axis, body, brake_share, braking, chain_pull, chains, contacts, cut_force, drive_load, engine, forward_speed, grade, hands, impacts, is_copy, joint, j
-mod generic_crusher1000: print: C1000 API oint_ask, joint_load, joint_range, joint_speed, lever, load, occupied, part, pressed, pump_load, ram, release, rpm, running, speed, stalled, stick, st
-mod generic_crusher1000: print: C1000 API ream_held, throttle, time, toast, top_speed, towing, track_speed, voice, wet
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 59.2 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed -0.00 m/s, pitch 0.02 deg, left rise -0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-toast: Intake unavailable | Rock x2 | Plugin 8/8
-mod generic_crusher1000: print: C1000 span 2s deg front 0.000 tip 0.000 peak lift demand 0.000
-mod generic_crusher1000: print: C1000 pad min gap mm fl=-3 fr=-0 rl=-4 rr=-6
-mod generic_crusher1000: print: C1000 API axis, body, brake_share, braking, chain_pull, chains, contacts, cut_force, drive_load, engine, forward_speed, grade, hands, impacts, is_copy, joint, j
-mod generic_crusher1000: print: C1000 API oint_ask, joint_load, joint_range, joint_speed, lever, load, occupied, part, pressed, pump_load, ram, release, rpm, running, speed, stalled, stick, st
-mod generic_crusher1000: print: C1000 API ream_held, throttle, time, toast, top_speed, towing, track_speed, voice, wet
-clock: 2026-12-17 18:05:58 -0700
-tick cost: 3600 ticks, tick_ms 2.16/3.19/10.36, snow_ms 0.00/0.00, props_ms 0.12/0.15, soil_ms 0.45/0.58, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.01, draws_ms 0.58/0.70, controls_ms 0.45/0.62, rocks_ms 0.03/0.03, physics_ms 0.18/0.22, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.20, gpu_wait_ms 0.00/0.02, other_ms 0.11/0.13, grains 0, fps 198.8, graphics ultra 100%, 2560x1440 px
-frame cost: 11929 frames, wall_ms 5.01/8.27/18.65, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3601 ticks to 36316, delivered_crusher1000 0.32/1.48 ms awake 100%, excavator 0.01/0.67 ms awake 3%, delivered_stackerhd 0.01/0.23 ms awake 0%, 6 more 0.03 ms
-state sent: 3600 ticks to 36316, 17 machines 6817 B/s a link, excavator 2.7/s 637 B/s b3.lv.x, delivered_crusher1000 2.5/s 402 B/s mod, delivered_rock_claw 2.8/s 252 B/s b0.lv.y, 14 at the heartbeat 5526 B/s
-audio cost: 11929 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.39/0.62/1.04 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 20 voices
-gpu cost: 11929 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.09/0.10, mirrors_ms 0.00/0.00, scene_ms 1.77/2.52, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 2.02/2.80
-mod generic_crusher1000: toast: Stopping jaw and belts. Transfer paused.
-toast: Stopping jaw and belts. Transfer paused.
-mod generic_crusher1000: print: BELT input parked=false engine=true stage=nil steer=0.00 LSx=0.00 LSy=0.00 RSx=0.00 RSy=0.00 arrows=0.00 lift=0.00 ask=0.00
-mod generic_crusher1000: print: C1000 Front only | solid rock to gravel x2 | loose x1
-mod generic_crusher1000: print: C1000 v1.0.1 crusher_rocks 8/8
-mod generic_crusher1000: print: C1000 site rock=6 gravel=1
-mod generic_crusher1000: print: C1000 selector 59.3 deg (0 off, 60 on), engine true
-mod generic_crusher1000: print: C1000 v1.0.1 speed -0.00 m/s, pitch 0.02 deg, left rise -0.00 deg, stage hold
-mod generic_crusher1000: print: C1000 deg / target / deg per s  nose 5.99 / 5.99 / 0.00  tip 1.49 / 1.49 / 0.00
-mod generic_crusher1000: print: C1000 beam m / jack m / touching  fl 0.63 / 0.40 / nil  fr 0.63 / 0.40 / nil  rl 0.63 / 0.40 / nil  rr 0.63 / 0.40 / nil
-mod generic_crusher1000: toast: Intake unavailable | Rock x2 | Plugin 8/8
-toast: Intake unavailable | Rock x2 | Plugin 8/8
-walker shown at tick 36659, 1 player(s)
-walker stowed at tick 36685, 1 player(s)
-mod generic_crusher1000: print: C1000 intake unavailable step.luau:660: need a ready solo site
-mod generic_crusher1000: toast: Intake unavailable. Check C1000 log.
-toast: Intake unavailable. Check C1000 log.
-clock: 2026-12-17 18:06:58 -0700
-tick cost: 3601 ticks, tick_ms 2.18/3.21/5.57, snow_ms 0.00/0.00, props_ms 0.12/0.16, soil_ms 0.46/0.57, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.02, draws_ms 0.59/0.68, controls_ms 0.46/0.60, rocks_ms 0.03/0.03, physics_ms 0.18/0.23, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.18, gpu_wait_ms 0.00/0.03, other_ms 0.11/0.13, grains 0, fps 195.8, graphics ultra 100%, 2560x1440 px
-frame cost: 11748 frames, wall_ms 5.02/7.01/35.59, over 20 ms 2, 33 ms 2, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 39917, delivered_crusher1000 0.32/0.91 ms awake 100%, delivered_stackerhd 0.01/0.12 ms awake 0%, 7 more 0.04 ms
-state sent: 3601 ticks to 39917, 17 machines 6976 B/s a link, delivered_crusher1000 4.0/s 662 B/s mod, walker 2.2/s 587 B/s b0.lv.y, excavator 2.2/s 527 B/s b3.lv.x, delivered_rock_claw 2.3/s 205 B/s b0.pos, 13 at the heartbeat 4995 B/s
-audio cost: 11748 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.41/0.72/1.04 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 11748 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.09/0.10, mirrors_ms 0.00/0.00, scene_ms 1.53/2.29, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 1.88/2.54
-clock: 2026-12-17 18:07:58 -0700
-tick cost: 3600 ticks, tick_ms 2.22/3.21/3.90, snow_ms 0.00/0.00, props_ms 0.12/0.16, soil_ms 0.46/0.55, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.02, draws_ms 0.60/0.68, controls_ms 0.46/0.57, rocks_ms 0.03/0.03, physics_ms 0.18/0.23, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.16, gpu_wait_ms 0.00/0.03, other_ms 0.11/0.14, grains 0, fps 196.5, graphics ultra 100%, 2560x1440 px
-frame cost: 11789 frames, wall_ms 5.02/6.97/16.58, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 43517, delivered_crusher1000 0.33/0.81 ms awake 100%, delivered_stackerhd 0.02/0.12 ms awake 0%, dozer 0.01/0.08 ms awake 0%, 6 more 0.03 ms
-state sent: 3600 ticks to 43517, 17 machines 6547 B/s a link, delivered_crusher1000 2.2/s 365 B/s mod, 16 at the heartbeat 6182 B/s
-audio cost: 11789 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.41/0.66/1.09 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 20 voices
-gpu cost: 11789 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.09/0.10, mirrors_ms 0.00/0.00, scene_ms 1.53/2.25, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 1.88/2.54
-overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save collects 22 block(s); 8 block(s) carried the changed bit; the records carry 0.000000 m3 of water
-save: set C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save aside as C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/backup\player-test.116-20261217-180758.save
-save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save at tick 43531, 19 machine(s), 0.07 MB of which 0.06 MB is ground
-save: 22 block(s) of ground, 22 redone, in 5 ms: stall 2.1 (objects 0.0, test 0.0, copy 1.8, state 0.3), redo 0.8, encode 0.0, pack 0.0, write 1.0, aside 1.2
-toast: saved
-site map: 761 x 761 px, 0.17 m a pixel, relief 8.3 m, contours every 0.5 m, 23 ms, shows road grass contour index
-walker shown at tick 43749, 1 player(s)
-clock: 2026-12-17 18:08:58 -0700
-tick cost: 3600 ticks, tick_ms 1.87/3.55/6.90, snow_ms 0.00/0.00, props_ms 0.11/0.16, soil_ms 0.49/0.68, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.01, draws_ms 0.61/0.71, controls_ms 0.21/0.45, rocks_ms 0.01/0.03, physics_ms 0.07/0.18, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.86, gpu_wait_ms 0.00/0.02, other_ms 0.11/0.14, grains 0, fps 200.8, graphics ultra 100%, 2560x1440 px
-frame cost: 12049 frames, wall_ms 5.00/6.75/27.39, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 47117, walker 0.06/0.36 ms awake 94%, delivered_crusher1000 0.04/0.69 ms awake 7%, dozer 0.01/0.06 ms awake 0%, delivered_stackerhd 0.01/0.05 ms awake 0%, delivered_screener1000 0.01/0.18 ms awake 0%, 5 more 0.02 ms
-state sent: 3600 ticks to 47117, 17 machines 6844 B/s a link, walker 2.9/s 788 B/s b3.av.x, delivered_crusher1000 2.5/s 411 B/s mod, 15 at the heartbeat 5644 B/s
-audio cost: 12049 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.40/0.66/1.00 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 20 voices
-gpu cost: 12049 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.27/1.96, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.66/2.28
-clock: 2026-12-17 18:09:58 -0700
-tick cost: 3600 ticks, tick_ms 1.86/3.58/6.53, snow_ms 0.00/0.00, props_ms 0.11/0.16, soil_ms 0.50/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.01, draws_ms 0.62/0.72, controls_ms 0.21/0.29, rocks_ms 0.01/0.01, physics_ms 0.07/0.09, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.88, gpu_wait_ms 0.00/0.02, other_ms 0.12/0.15, grains 0, fps 203.3, graphics ultra 100%, 2560x1440 px
-frame cost: 12199 frames, wall_ms 5.00/6.49/13.63, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 50717, walker 0.06/0.24 ms awake 100%, delivered_crusher1000 0.02/0.16 ms awake 0%, dozer 0.01/0.07 ms awake 0%, delivered_stackerhd 0.01/0.16 ms awake 0%, delivered_screener1000 0.01/0.13 ms awake 0%, 5 more 0.02 ms
-state sent: 3600 ticks to 50717, 17 machines 6509 B/s a link, 17 at the heartbeat 6509 B/s
-audio cost: 12199 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.40/0.65/1.22 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 12199 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.22/1.81, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.59/2.17
-tick 53052 stick hint: Press 5 for the grade sticks
-toast: Press 5 for the grade sticks
-clock: 2026-12-17 18:10:58 -0700
-tick cost: 3600 ticks, tick_ms 1.85/3.58/5.10, snow_ms 0.00/0.00, props_ms 0.11/0.16, soil_ms 0.49/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.01, draws_ms 0.61/0.71, controls_ms 0.21/0.29, rocks_ms 0.01/0.01, physics_ms 0.07/0.09, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.89, gpu_wait_ms 0.00/0.01, other_ms 0.12/0.15, grains 0, fps 203.7, graphics ultra 100%, 2560x1440 px
-frame cost: 12224 frames, wall_ms 4.99/6.42/13.57, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 54317, walker 0.06/0.27 ms awake 100%, delivered_crusher1000 0.02/0.07 ms awake 0%, dozer 0.01/0.26 ms awake 0%, delivered_stackerhd 0.01/0.04 ms awake 0%, delivered_screener1000 0.01/0.05 ms awake 0%, 5 more 0.02 ms
-state sent: 3600 ticks to 54317, 17 machines 6510 B/s a link, 17 at the heartbeat 6510 B/s
-audio cost: 12224 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.40/0.70/1.10 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 12224 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.21/1.84, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.58/2.18
-clock: 2026-12-17 18:11:58 -0700
-tick cost: 3600 ticks, tick_ms 1.85/3.57/5.07, snow_ms 0.00/0.00, props_ms 0.11/0.16, soil_ms 0.49/0.72, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.01, draws_ms 0.61/0.73, controls_ms 0.21/0.29, rocks_ms 0.01/0.01, physics_ms 0.07/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.89, gpu_wait_ms 0.00/0.02, other_ms 0.11/0.14, grains 0, fps 203.2, graphics ultra 100%, 2560x1440 px
-frame cost: 12192 frames, wall_ms 5.00/6.46/42.36, over 20 ms 1, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3601 ticks to 57917, walker 0.06/0.24 ms awake 100%, delivered_crusher1000 0.02/0.22 ms awake 0%, dozer 0.01/0.05 ms awake 0%, delivered_stackerhd 0.01/0.06 ms awake 0%, 6 more 0.03 ms
-state sent: 3600 ticks to 57917, 17 machines 6510 B/s a link, 17 at the heartbeat 6510 B/s
-audio cost: 12192 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.40/0.66/1.08 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 20 voices
-gpu cost: 12192 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.22/1.87, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.59/2.18
-clock: 2026-12-17 18:12:58 -0700
-tick cost: 3600 ticks, tick_ms 1.85/3.57/5.04, snow_ms 0.00/0.00, props_ms 0.11/0.15, soil_ms 0.49/0.70, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.01, draws_ms 0.61/0.71, controls_ms 0.21/0.29, rocks_ms 0.01/0.01, physics_ms 0.07/0.09, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.92, gpu_wait_ms 0.00/0.01, other_ms 0.11/0.14, grains 0, fps 203.6, graphics ultra 100%, 2560x1440 px
-frame cost: 12217 frames, wall_ms 4.99/6.41/13.07, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 61517, walker 0.06/0.26 ms awake 100%, delivered_crusher1000 0.02/0.54 ms awake 0%, dozer 0.01/0.05 ms awake 0%, delivered_stackerhd 0.01/0.05 ms awake 0%, 6 more 0.03 ms
-state sent: 3600 ticks to 61517, 17 machines 6510 B/s a link, 17 at the heartbeat 6510 B/s
-audio cost: 12217 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.40/0.67/1.12 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 12217 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.21/1.82, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.59/2.16
-overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save collects 22 block(s); 8 block(s) carried the changed bit; the records carry 0.000000 m3 of water
-save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save at tick 61531, 19 machine(s), 0.07 MB of which 0.06 MB is ground
-save: 22 block(s) of ground, 5 redone, in 2 ms: stall 0.4 (objects 0.0, test 0.0, copy 0.0, state 0.3), redo 0.6, encode 0.0, pack 0.0, write 1.3
-toast: saved
-tick 63852 stick hint: Press 5 for the grade sticks
-toast: Press 5 for the grade sticks
-clock: 2026-12-17 18:13:58 -0700
-tick cost: 3601 ticks, tick_ms 1.82/3.57/4.14, snow_ms 0.00/0.00, props_ms 0.10/0.15, soil_ms 0.49/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.01, draws_ms 0.61/0.70, controls_ms 0.20/0.28, rocks_ms 0.01/0.01, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.93, gpu_wait_ms 0.00/0.02, other_ms 0.11/0.14, grains 0, fps 203.7, graphics ultra 100%, 2560x1440 px
-frame cost: 12224 frames, wall_ms 5.00/6.37/12.61, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 65118, walker 0.06/0.22 ms awake 100%, delivered_crusher1000 0.02/0.27 ms awake 0%, dozer 0.01/0.17 ms awake 0%, delivered_stackerhd 0.01/0.33 ms awake 0%, 6 more 0.03 ms
-state sent: 3601 ticks to 65118, 17 machines 6512 B/s a link, 17 at the heartbeat 6512 B/s
-audio cost: 12224 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.39/0.66/1.06 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 12224 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.21/1.81, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.59/2.13
-clock: 2026-12-17 18:14:58 -0700
-tick cost: 3600 ticks, tick_ms 1.86/3.57/10.28, snow_ms 0.00/0.00, props_ms 0.11/0.16, soil_ms 0.50/0.70, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.03, sync_ms 0.01/0.01, draws_ms 0.61/0.74, controls_ms 0.21/0.29, rocks_ms 0.01/0.01, physics_ms 0.07/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.88, gpu_wait_ms 0.00/0.01, other_ms 0.11/0.15, grains 0, fps 202.9, graphics ultra 100%, 2560x1440 px
-frame cost: 12175 frames, wall_ms 5.00/6.47/14.78, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 68718, walker 0.06/0.26 ms awake 100%, delivered_crusher1000 0.02/0.10 ms awake 0%, dozer 0.01/0.05 ms awake 0%, delivered_stackerhd 0.01/0.19 ms awake 0%, delivered_screener1000 0.01/0.05 ms awake 0%, 5 more 0.02 ms
-state sent: 3600 ticks to 68718, 17 machines 6510 B/s a link, 17 at the heartbeat 6510 B/s
-audio cost: 12175 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.39/0.63/1.09 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 12175 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.21/1.89, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.59/2.21
-clock: 2026-12-17 18:15:58 -0700
-tick cost: 3600 ticks, tick_ms 1.82/3.55/4.34, snow_ms 0.00/0.00, props_ms 0.10/0.16, soil_ms 0.49/0.70, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.01, draws_ms 0.60/0.70, controls_ms 0.20/0.29, rocks_ms 0.01/0.01, physics_ms 0.06/0.09, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.90, gpu_wait_ms 0.00/0.01, other_ms 0.11/0.14, grains 0, fps 203.6, graphics ultra 100%, 2560x1440 px
-frame cost: 12219 frames, wall_ms 5.00/6.35/11.02, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 72318, walker 0.06/0.29 ms awake 100%, delivered_crusher1000 0.02/0.23 ms awake 0%, dozer 0.01/0.28 ms awake 0%, delivered_stackerhd 0.01/0.18 ms awake 0%, 6 more 0.03 ms
-state sent: 3600 ticks to 72318, 17 machines 6510 B/s a link, 17 at the heartbeat 6510 B/s
-audio cost: 12219 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.40/0.75/1.09 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 20 voices
-gpu cost: 12219 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.21/1.81, post_ms 0.12/0.13, ui_ms 0.01/0.01, all_ms 1.59/2.16
-site map: 761 x 761 px, 0.17 m a pixel, relief 8.3 m, contours every 0.5 m, 23 ms, shows road grass contour index
-leave: Leave site on the esc menu's ARE YOU SURE? at tick 73022
-clock: 2026-12-17 18:16:10 -0700
-tick cost: 704 ticks, tick_ms 1.78/3.54/3.97, snow_ms 0.00/0.00, props_ms 0.10/0.15, soil_ms 0.47/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.01, draws_ms 0.60/0.69, controls_ms 0.20/0.31, rocks_ms 0.01/0.01, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.93, gpu_wait_ms 0.00/0.03, other_ms 0.11/0.14, grains 0, fps 202.3, graphics ultra 100%, 2560x1440 px
-frame cost: 2373 frames, wall_ms 5.00/6.38/27.60, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 704 ticks to 73022, walker 0.06/0.35 ms awake 100%, delivered_crusher1000 0.02/0.13 ms awake 0%, dozer 0.01/0.03 ms awake 0%, 7 more 0.04 ms
-state sent: 704 ticks to 73022, 17 machines 6772 B/s a link, walker 2.8/s 757 B/s b3.av.x, 16 at the heartbeat 6016 B/s
-audio cost: 2373 frames, wait 0.00/0.00/0.05 ms a frame, 0 over 2 ms, mix 0.40/0.69/1.07 ms per 10 ms of sound over 1173 callbacks, gave way 0.00 ms at most, 20 voices
-gpu cost: 2373 frames, ground_ms 0.00/0.14, grains_ms 0.00/0.00, shadow_ms 0.10/0.11, mirrors_ms 0.00/0.00, scene_ms 1.32/1.81, post_ms 0.12/0.13, ui_ms 0.01/0.06, all_ms 1.71/2.21
-overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save collects 22 block(s); 8 block(s) carried the changed bit; the records carry 0.000000 m3 of water
-save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.116.save at tick 73022, 19 machine(s), 0.07 MB of which 0.06 MB is ground
-save: 22 block(s) of ground, 5 redone, in 2 ms: stall 0.3 (objects 0.0, test 0.0, copy 0.0, state 0.2), redo 0.6, encode 0.0, pack 0.0, write 0.9
-net: left the session, 0.00 s to send what was queued
-steam: left lobby 109775243528292201
+main menu: 17 site row(s) read in 135.6 ms
+sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder rests at 0.000
+sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 0.000 0.000 -1.000
+sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 -0.028 0.042 -1.000
+steam: item 3856509453 installed
 workshop item 3855973040: the author's update waits, a save stands on C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop\3855973040\sawtooth_basin.toml
-main menu
-1 row(s) from C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml's recipe
-recipe: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml lays 3 feature(s) of a row's kind as [[feature]]; read as recipe rows
-edits: 4 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
-recipe: 7 features, images 0 ms
-map floor: -17.91 m, from under the recipe's lowest bedrock in 2.6 ms
-stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 3 ms
-recipe: prepared 0 roads over 0 blocks in 6 ms
-cells: bare 17 ms, 4 op(s) replayed in 6 ms
-rocks: feature:3 throws 141 rocks over 256 blocks in 2 ms
-ground probe (init): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
-ground probe (init): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
-ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-rest hold: 0 seed cells of 262144 in 5 ms
-ground probe (start): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
-ground probe (start): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
-ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-physics: 15 Jolt workers
-trees: planted 137 over 16 by 16 blocks in 1 ms, 4 us a block
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.walk.toml, 449 hulls on 6 bodies in 56.1 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.excavator_bucket.walk.toml, 29 hulls on 1 bodies in 4.4 ms
-drill: kept off the body by 1323 hull points (`drillClear`)
-avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
-avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
-avatar: the figure's step-up leads with the left foot, its toe rising 0.95 m over 1.03 s; the walk stands the trailing toe 0.34 m ahead as it begins and the lead 0.43 m ahead as it ends, 0.50 m on
-avatar: the figure's vault was made on a 0.79 m ledge over 3.30 s; its face stands 0.74 m ahead as it begins and 0.46 m at its latest start, the hands planted -1.00--1.00 and -1.00--1.00, the walker up the ledge by 0.31, 1.55 m on at the end
-avatar: the figure's push-off Slope_Jog_Over_50, made on 50 degrees, over 1.30 s, its lip 1.26 m ahead and 1.55 m over its origin, its hips ending 0.96 m past it; it begins with the edge 0.96, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
-avatar: the figure's push-off Slope_Jog_Over, made on 60 degrees, over 1.30 s, its lip 0.97 m ahead and 1.75 m over its origin, its hips ending 0.96 m past it; it begins with the edge 0.97, 1.06 and 0.82 m ahead of the walker up 45, 50 and 60 degree faces, at the climb ladder's stride 0.45 of a cycle, and hands the walk on at its stride 0.63
-avatar: the tow chain's take is 1.03 s and stow is 1.03 s
-avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the side the cling rungs hold the wall with
-avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
-avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
-avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
-sheet rows: 16 x 16 blocks, 5 ms
-site 'start' loaded in 475 ms: cells 25, tiles 32, trees 1, objects 0, far 0, the rest 418
-found: excavator at tick 0
-found: excavator_bucket at tick 0
-backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the excavator and 60 ticks run in 597 ms, 1 loading frame(s) drawn, 433 ms the longest without one
-main menu: 17 site row(s) read in 133.9 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 40 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 9 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 10 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 9 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 41 ms
+workshop mod 3856509453: snapshot made C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453, 48 file(s)
+main menu: mods read again, a Workshop mod's snapshot changed
+audio: diesel plays 4 recorded loops, 700 to 1750 rpm
+audio: TAKRAF SRs(H) 1050 tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Bulldozer D11 tools, 8 of 8 takes: start 1, klonks 7, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Bulldozer D11 tracks, 24 of 24 hits, 4 of 4 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Dragline tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Dragline tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Liebherr R 9350 tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9350 tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L30D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L40D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L50D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L60D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: PAVER 6908 V2.3 tracks, 6 of 6 hits, 4 of 4 beds
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
+audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Crusher-Screener tools, 10 of 10 takes: start 0, klonks 10, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 15 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 24 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
+audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
+mod: loaded 'bagger288' 16 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\Bagger
+mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
+mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
+mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
+mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
+mod: loaded 'electric_rope_shovel' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453
+mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
+mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
+mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
+mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_657
+mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
+mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
+mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+station: lists mod item 'bagger288' as a vehicle
+station: lists mod item 'bulldozer_d11' as a vehicle
+station: lists mod item 'cat995_native' as a vehicle
+station: lists mod item 'cat995_bigbucket' as a vehicle
+station: lists mod item 'cz_580_paver' as a vehicle
+station: lists mod item 'dragline' as a vehicle
+station: lists mod item 'liebherr_r9350' as a vehicle
+station: lists mod item 'hauler_l30d' as a vehicle
+station: lists mod item 'hauler_l40d' as a vehicle
+station: lists mod item 'hauler_l50d' as a vehicle
+station: lists mod item 'hauler_l60d' as a vehicle
+station: lists mod item 'paver_6908_v1' as a vehicle
+station: lists mod item 'scraper_627f' as a vehicle
+station: lists mod item 'scraper_657e' as a vehicle
+station: lists mod item 'strip_miner' as a vehicle
+station: lists mod item 'tracked_crusher' as a vehicle
+station: lists mod item 'tracked_stacker' as a vehicle
+station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'electric_rope_shovel' as a vehicle
+main menu: 17 site row(s) read in 137.4 ms
+steam: item 3855655662 installed
+workshop item 3855973040: the author's update waits, a save stands on C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop\3855973040\sawtooth_basin.toml
+workshop mod 3855655662: snapshot made C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662, 23 file(s)
+main menu: mods read again, a Workshop mod's snapshot changed
+audio: diesel plays 4 recorded loops, 700 to 1750 rpm
+audio: TAKRAF SRs(H) 1050 tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Bulldozer D11 tools, 8 of 8 takes: start 1, klonks 7, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Bulldozer D11 tracks, 24 of 24 hits, 4 of 4 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Dragline tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Dragline tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Liebherr R 9350 tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9350 tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L30D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L40D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L50D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L60D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: PAVER 6908 V2.3 tracks, 6 of 6 hits, 4 of 4 beds
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
+audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Crusher-Screener tools, 10 of 10 takes: start 0, klonks 10, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 15 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 24 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
+audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
+mod: loaded 'bagger288' 16 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\Bagger
+mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
+mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
+mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
+mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
+mod: loaded 'electric_rope_shovel' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453
+mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
+mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
+mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
+mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_657
+mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
+mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
+mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+mod: refused C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662: mod id 'bagger288' is your own mod's in the folder C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\Bagger, which is read in place of this Workshop item
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+station: lists mod item 'bagger288' as a vehicle
+station: lists mod item 'bulldozer_d11' as a vehicle
+station: lists mod item 'cat995_native' as a vehicle
+station: lists mod item 'cat995_bigbucket' as a vehicle
+station: lists mod item 'cz_580_paver' as a vehicle
+station: lists mod item 'dragline' as a vehicle
+station: lists mod item 'liebherr_r9350' as a vehicle
+station: lists mod item 'hauler_l30d' as a vehicle
+station: lists mod item 'hauler_l40d' as a vehicle
+station: lists mod item 'hauler_l50d' as a vehicle
+station: lists mod item 'hauler_l60d' as a vehicle
+station: lists mod item 'paver_6908_v1' as a vehicle
+station: lists mod item 'scraper_627f' as a vehicle
+station: lists mod item 'scraper_657e' as a vehicle
+station: lists mod item 'strip_miner' as a vehicle
+station: lists mod item 'tracked_crusher' as a vehicle
+station: lists mod item 'tracked_stacker' as a vehicle
+station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'electric_rope_shovel' as a vehicle
+main menu: 17 site row(s) read in 135.7 ms
+main menu: mods read again
+audio: diesel plays 4 recorded loops, 700 to 1750 rpm
+audio: TAKRAF SRs(H) 1050 tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Bulldozer D11 tools, 8 of 8 takes: start 1, klonks 7, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Bulldozer D11 tracks, 24 of 24 hits, 4 of 4 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Dragline tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Dragline tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Liebherr R 9350 tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9350 tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L30D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L40D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L50D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L60D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: PAVER 6908 V2.3 tracks, 6 of 6 hits, 4 of 4 beds
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
+audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Crusher-Screener tools, 10 of 10 takes: start 0, klonks 10, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 15 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 24 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
+audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
+mod: loaded 'bagger288' 16 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\Bagger
+mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
+mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
+mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
+mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
+mod: loaded 'electric_rope_shovel' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453
+mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
+mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
+mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
+mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_657
+mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
+mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
+mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+mod: refused C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662: mod id 'bagger288' is your own mod's in the folder C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\Bagger, which is read in place of this Workshop item
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+station: lists mod item 'bagger288' as a vehicle
+station: lists mod item 'bulldozer_d11' as a vehicle
+station: lists mod item 'cat995_native' as a vehicle
+station: lists mod item 'cat995_bigbucket' as a vehicle
+station: lists mod item 'cz_580_paver' as a vehicle
+station: lists mod item 'dragline' as a vehicle
+station: lists mod item 'liebherr_r9350' as a vehicle
+station: lists mod item 'hauler_l30d' as a vehicle
+station: lists mod item 'hauler_l40d' as a vehicle
+station: lists mod item 'hauler_l50d' as a vehicle
+station: lists mod item 'hauler_l60d' as a vehicle
+station: lists mod item 'paver_6908_v1' as a vehicle
+station: lists mod item 'scraper_627f' as a vehicle
+station: lists mod item 'scraper_657e' as a vehicle
+station: lists mod item 'strip_miner' as a vehicle
+station: lists mod item 'tracked_crusher' as a vehicle
+station: lists mod item 'tracked_stacker' as a vehicle
+station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'electric_rope_shovel' as a vehicle
+sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at -0.991 0.000 0.000 0.000 0.000 0.000 0.000 0.000
+main menu: mods read again
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Bulldozer D11 tools, 8 of 8 takes: start 1, klonks 7, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Bulldozer D11 tracks, 24 of 24 hits, 4 of 4 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Dragline tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Dragline tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Liebherr R 9350 tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9350 tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L30D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L40D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L50D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L60D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: PAVER 6908 V2.3 tracks, 6 of 6 hits, 4 of 4 beds
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
+audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Crusher-Screener tools, 10 of 10 takes: start 0, klonks 10, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 15 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 24 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: diesel plays 4 recorded loops, 700 to 1750 rpm
+audio: TAKRAF SRs(H) 1050 tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
+audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
+mod: loaded 'bagger288' 36 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
+mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
+mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
+mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
+mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
+mod: loaded 'electric_rope_shovel' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453
+mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
+mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
+mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
+mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_657
+mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
+mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
+mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+station: lists mod item 'bulldozer_d11' as a vehicle
+station: lists mod item 'cat995_native' as a vehicle
+station: lists mod item 'cat995_bigbucket' as a vehicle
+station: lists mod item 'cz_580_paver' as a vehicle
+station: lists mod item 'dragline' as a vehicle
+station: lists mod item 'liebherr_r9350' as a vehicle
+station: lists mod item 'hauler_l30d' as a vehicle
+station: lists mod item 'hauler_l40d' as a vehicle
+station: lists mod item 'hauler_l50d' as a vehicle
+station: lists mod item 'hauler_l60d' as a vehicle
+station: lists mod item 'paver_6908_v1' as a vehicle
+station: lists mod item 'scraper_627f' as a vehicle
+station: lists mod item 'scraper_657e' as a vehicle
+station: lists mod item 'strip_miner' as a vehicle
+station: lists mod item 'tracked_crusher' as a vehicle
+station: lists mod item 'tracked_stacker' as a vehicle
+station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'bagger288' as a vehicle
+station: lists mod item 'electric_rope_shovel' as a vehicle
+sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at -0.993 -1.000 0.000 0.000 0.000 0.000 0.000 0.000
+main menu: mods read again
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Bulldozer D11 tools, 8 of 8 takes: start 1, klonks 7, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Bulldozer D11 tracks, 24 of 24 hits, 4 of 4 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Dragline tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Dragline tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Liebherr R 9350 tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9350 tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L30D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L40D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L50D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L60D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: PAVER 6908 V2.3 tracks, 6 of 6 hits, 4 of 4 beds
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
+audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Crusher-Screener tools, 10 of 10 takes: start 0, klonks 10, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 15 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 24 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: diesel plays 4 recorded loops, 700 to 1750 rpm
+audio: TAKRAF SRs(H) 1050 tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
+audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
+mod: loaded 'bagger288' 36 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
+mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
+mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
+mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
+mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
+mod: loaded 'electric_rope_shovel' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453
+mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
+mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
+mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
+mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_657
+mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
+mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
+mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+station: lists mod item 'bulldozer_d11' as a vehicle
+station: lists mod item 'cat995_native' as a vehicle
+station: lists mod item 'cat995_bigbucket' as a vehicle
+station: lists mod item 'cz_580_paver' as a vehicle
+station: lists mod item 'dragline' as a vehicle
+station: lists mod item 'liebherr_r9350' as a vehicle
+station: lists mod item 'hauler_l30d' as a vehicle
+station: lists mod item 'hauler_l40d' as a vehicle
+station: lists mod item 'hauler_l50d' as a vehicle
+station: lists mod item 'hauler_l60d' as a vehicle
+station: lists mod item 'paver_6908_v1' as a vehicle
+station: lists mod item 'scraper_627f' as a vehicle
+station: lists mod item 'scraper_657e' as a vehicle
+station: lists mod item 'strip_miner' as a vehicle
+station: lists mod item 'tracked_crusher' as a vehicle
+station: lists mod item 'tracked_stacker' as a vehicle
+station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'bagger288' as a vehicle
+station: lists mod item 'electric_rope_shovel' as a vehicle
+main menu: mods read again
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Bulldozer D11 tools, 8 of 8 takes: start 1, klonks 7, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Bulldozer D11 tracks, 24 of 24 hits, 4 of 4 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Small Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: CAT 995 Big Bucket tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: CZ 580 Paver tools, 9 of 9 takes: start 1, klonks 8, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: CZ 580 Paver tracks, 6 of 6 hits, 4 of 4 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Dragline tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Dragline tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1745 rpm
+audio: Liebherr R 9350 tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9350 tracks, 24 of 24 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L30D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L40D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L50D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 644 to 1909 rpm
+audio: L60D tools, 14 of 14 takes: start 1, klonks 0, bed 3 and 1, loops 1, jolts 5, hiss 1, parking brake 1
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: PAVER 6908 V2.3 tracks, 6 of 6 hits, 4 of 4 beds
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 627F-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: voice_front plays 4 recorded loops, 700 to 1900 rpm
+audio: 657-style Scraper tools, 1 of 1 takes: start 1, klonks 0, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 3 recorded loops, 950 to 1750 rpm
+audio: Strip Miner (small) tools, 6 of 6 takes: start 1, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Strip Miner (small) tracks, 4 of 4 hits, 1 of 1 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Crusher-Screener tools, 10 of 10 takes: start 0, klonks 10, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 15 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Tracked Stacker 24 m tools, 5 of 5 takes: start 0, klonks 5, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: diesel plays 4 recorded loops, 700 to 1750 rpm
+audio: TAKRAF SRs(H) 1050 tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
+audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
+audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
+mod: loaded 'bagger288' 36 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
+mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
+mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
+mod: loaded 'cz_580_paver' 18 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cz_580_paver
+mod: loaded 'dragline' 40 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline
+mod: loaded 'electric_rope_shovel' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856509453
+mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
+mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
+mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
+mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_657
+mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
+mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
+mod: loaded 'tracked_stacker_mod' 10 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+bindings: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml: unknown control mod.crusher1000.throttle, kept
+bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
+station: lists mod item 'bulldozer_d11' as a vehicle
+station: lists mod item 'cat995_native' as a vehicle
+station: lists mod item 'cat995_bigbucket' as a vehicle
+station: lists mod item 'cz_580_paver' as a vehicle
+station: lists mod item 'dragline' as a vehicle
+station: lists mod item 'liebherr_r9350' as a vehicle
+station: lists mod item 'hauler_l30d' as a vehicle
+station: lists mod item 'hauler_l40d' as a vehicle
+station: lists mod item 'hauler_l50d' as a vehicle
+station: lists mod item 'hauler_l60d' as a vehicle
+station: lists mod item 'paver_6908_v1' as a vehicle
+station: lists mod item 'scraper_627f' as a vehicle
+station: lists mod item 'scraper_657e' as a vehicle
+station: lists mod item 'strip_miner' as a vehicle
+station: lists mod item 'tracked_crusher' as a vehicle
+station: lists mod item 'tracked_stacker' as a vehicle
+station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'bagger288' as a vehicle
+station: lists mod item 'electric_rope_shovel' as a vehicle
 quit: main menu

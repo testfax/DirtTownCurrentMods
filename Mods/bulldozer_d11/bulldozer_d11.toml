@@ -1,0 +1,468 @@
+# Bulldozer D11 au format 2 du jeu : le bouteur du jeu, 105 t, lame de 6 m. Genere par outils/creer_d11_format2.py.
+
+name = "Bulldozer D11"
+
+[scripts]
+step = "bulldozer_d11.luau"
+cab = "bulldozer_d11_cab.luau"
+render = "bulldozer_d11_render.luau"
+
+[tune]
+hold_gain = { value = 10.0, min = 0.0, max = 50.0 }
+hold_release = { value = 0.1, min = 0.0, max = 0.5 }
+float_at_stop_deg = { value = 1.0, min = 0.0, max = 5.0 }
+lever_deg = { value = 18.0, min = 0.0, max = 45.0 }
+pedal_deg = { value = 14.0, min = 0.0, max = 40.0 }
+lever_s = { value = 0.08, min = 0.01, max = 0.5 }
+gauge_s = { value = 0.15, min = 0.01, max = 1.0 }
+rev_full = { value = 2500.0, min = 1000.0, max = 4000.0 }
+gauge_sweep_deg = { value = 270.0, min = 90.0, max = 330.0 }
+klonk_from = { value = 0.5, min = 0.0, max = 2.0 }
+klonk_hard = { value = 1.2, min = 0.1, max = 3.0 }
+land_from = { value = 0.4, min = 0.0, max = 3.0 }
+land_hard = { value = 1.5, min = 0.1, max = 5.0 }
+cut_grip = { value = 1.0, min = 0.1, max = 3.0 }
+
+[model]
+file = "dozer_d11.mesh"
+rig = "dozer_d11_rig.toml"
+axes = ["forward", "left", "up"]
+offset = [0.0, -1.47, 2.337]
+inside = ["cab_blade", "cab_console", "cab_dash", "cab_fittings", "cab_gaskets", "cab_headliner", "cab_key", "cab_needle", "cab_overhead", "cab_pedal", "cab_pillar", "cab_seat", "cab_storage", "cab_tiller"]
+lit = ["cab_needle"]
+color = [0.99, 0.7, 0.015]
+trim = [0.33, 0.34, 0.37]
+station_color = [0.16, 0.16, 0.17]
+
+[model.paint]
+hood = [0.99, 0.7, 0.015]
+cab = [0.99, 0.7, 0.015]
+fenders = [0.99, 0.7, 0.015]
+roof = [0.99, 0.7, 0.015]
+rear = [0.99, 0.7, 0.015]
+track_frames = [0.99, 0.7, 0.015]
+push_frame = [0.99, 0.7, 0.015]
+blade = [0.99, 0.7, 0.015]
+track_wheels = [0.99, 0.7, 0.015]
+
+[[body]]
+name = "hull"
+part = "d5_body"
+mass = 90255.6
+center_of_mass = [0.0, -0.72, 0.0]
+inertia_box = [1.35, 0.75, 2.7]
+friction = 0.6
+damping = { linear = 0.05, angular = 0.3 }
+hull = true
+shape = [{ box = [1.35, 0.2025, 2.7], at = [0, -0.5475, 0], grains = true }, { box = [0.9, 0.6075, 2.5125], at = [0, 0.2625, 0.0375], grains = true }, { box = [0.825, 0.405, 1.17], at = [0, 1.275, 1.365], grains = true }, { box = [0.78, 0.24, 1.14], at = [0, 1.671, 1.371], rot_deg = [11.31, 0, 0], grains = true }, { box = [1.155, 1.23, 0.9375], at = [0, 2.1, -1.5375], grains = true }, { box = [0.99, 1.23, 0.225], at = [0, 2.1, -0.375], grains = true }, { box = [0.78, 1.23, 0.1725], at = [0, 2.1, 0.0225], grains = true }, { box = [1.2, 0.255, 0.2625], at = [0, 3.075, -2.7375], grains = true }, { box = [0.1725, 0.42, 0.975], at = [1.3275, 1.425, -1.725], grains = true }, { box = [0.1725, 0.42, 0.975], at = [-1.3275, 1.425, -1.725], grains = true }, { box = [0.375, 0.2925, 0.3], at = [1.275, 1.2225, -0.75], grains = true }, { box = [0.375, 0.2925, 0.3], at = [-1.275, 1.2225, -0.75], grains = true }, { box = [1.425, 0.42, 0.285], at = [0, 0.96, -2.76], grains = true }, { box = [0.45, 0.45, 0.285], at = [0, 0.09, -2.76], grains = true }]
+
+[[body]]
+name = "push_frame"
+origin = [0.0, -0.66, 2.727]
+part = "d5_frame"
+mass = 6480
+center_of_mass = [0.0, -0.66, 2.727]
+inertia = [5250.74, 18874.94, 14013.0]
+friction = 0.6
+sleeps = false
+solver = { velocity_steps = 40, position_steps = 8 }
+shape = [{ box = [0.1875, 0.225, 1.3125], at = [1.0575, -0.63, 2.2845], ground = false, grains = true }, { box = [0.1875, 0.225, 1.3125], at = [-1.0575, -0.63, 2.2845], ground = false, grains = true }, { box = [1.05, 0.21, 0.3], at = [0.0, -0.645, 3.897], ground = false, grains = true }, { box = [0.24, 0.6, 0.36], at = [0.99, 0.165, 2.382], ground = false, grains = true }, { box = [0.24, 0.6, 0.36], at = [-0.99, 0.165, 2.382], ground = false, grains = true }]
+
+[[body]]
+name = "blade"
+origin = [0.0, -0.63, 4.257]
+part = "d5_blade"
+mass = 8478
+inertia = "shapes"
+cut = { sharpness = 0.02, face = { width = 6.12, height = 2.4945, thickness = 0.15, at = [0.0, -0.63, 4.257] } }
+shape = [{ profile = [[-0.69, 0.705], [-0.42, 0.465], [0.09, 0.27], [0.855, 0.255], [1.665, 0.36]], width = 6.12, thickness = 0.15, at = [0.0, -0.63, 4.257], grains = true }]
+
+[[joint]]
+name = "lift"
+kind = "hinge"
+parent = "hull"
+child = "push_frame"
+at = [0.0, -0.66, 1.197]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -16
+max_deg = 25
+
+[[joint]]
+name = "blade_mount"
+kind = "gimbal"
+parent = "push_frame"
+child = "blade"
+at = [0.0, -0.63, 4.257]
+axes = [{ name = "level", axis = [1.0, 0.0, 0.0], set = true, reads = "lift" }, { name = "angle", axis = [0.0, 1.0, 0.0], min_deg = -24, max_deg = 24, part = "d5_yaw" }, { name = "tilt", axis = [0.0, 0.0, -1.0], min_deg = -8.5, max_deg = 8.5 }, { name = "pitch", axis = [-1.0, 0.0, 0.0], min_deg = -6, max_deg = 6 }]
+
+[[ram]]
+name = "lift_ram"
+joint = "lift"
+pump = "pump"
+ask = "blade_lift.value"
+rate_deg = 28.64789
+force = 1749600
+lever = 3.06
+inertia = 99609.98
+float_relief = 27000
+
+[[ram]]
+name = "angle_ram"
+joint = "blade_mount.angle"
+pump = "pump"
+ask = "blade_angle.value"
+rate_deg = 28.64789
+inertia = 79384.6
+
+[[ram]]
+name = "tilt_ram"
+joint = "blade_mount.tilt"
+pump = "pump"
+ask = "blade_tilt.value"
+rate_deg = 22.918312
+force = 972000
+lever = 2.55
+inertia = 55128.19
+
+[[ram]]
+name = "pitch_ram"
+joint = "blade_mount.pitch"
+pump = "pump"
+ask = "blade_pitch.value"
+rate_deg = 28.64789
+force = 1134000
+lever = 1.2
+inertia = 12208.32
+
+[[track_pair]]
+name = "tracks"
+x = 1.45
+axle_y = -0.87
+stations = 8
+spacing = 0.667714
+radius = 0.6
+width = 2.0
+seat = 0.002
+friction = 1.0
+keyed = 1.0
+shear_gain = 1
+wear = 3
+flat_length = 0.667714
+longitudinal_friction = 2.25
+lateral_friction = 1.0
+rolling_resistance = 0.05
+compact_depth = 0.45
+
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 0.83
+idle_rpm = 800
+rated_rpm = 2200
+power = 810000
+governor = { range = "range.position", range_rpm = [1300, 1800, 1800], load_rpm = 500, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "travel.left"
+right = "travel.right"
+brake = "brake.value"
+range = { share = "range.value" }
+rimpull = 2000000
+top_speed = 3.12
+stroke_s = 0.52
+brake_rise_s = 0.1
+pivot_speed = 0.4845
+turn_speed = 0.289
+load_sense = 1.0
+
+[[seat]]
+name = "cab"
+body = "hull"
+eye = [0.0, 2.355, -1.53]
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+part = "cab_seat_sprung"
+fov_deg = 80
+chase_focus = { body = "blade", at = [0.0, -0.63, 4.257], up = 1.0 }
+float = "float"
+
+[[control]]
+name = "throttle"
+label = "Throttle"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "-LS y"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+label = "Steer"
+kind = "axis"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.4, 0.7, 1.0]
+start = 2
+
+[[control]]
+name = "blade_lift"
+label = "Blade lift"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "Down / Up"
+pad = "LB + RS y"
+stick = "right y"
+
+[[control]]
+name = "blade_tilt"
+label = "Blade tilt"
+kind = "axis"
+ends = ["tilt right", "tilt left"]
+key = "Left / Right"
+pad = "LB + -RS x"
+stick = "-right x"
+
+[[control]]
+name = "blade_angle"
+label = "Blade angle"
+kind = "axis"
+ends = ["right end back", "left end back"]
+key = "E / Q"
+pad = "d-pad left / d-pad right"
+stick = "right hat right / right hat left"
+
+[[control]]
+name = "blade_pitch"
+label = "Blade pitch"
+kind = "axis"
+ends = ["pitch forward", "pitch back"]
+key = "Z / X"
+pad = "d-pad down / d-pad up"
+stick = "right hat up / right hat down"
+
+[[control]]
+name = "horn"
+label = "Horn"
+kind = "hold"
+key = "M"
+
+[[control]]
+name = "attach"
+label = "Attachment"
+kind = "press"
+key = "T"
+
+[[control]]
+name = "float"
+label = "Float"
+kind = "toggle"
+key = "N"
+pad = "B"
+stick = "right button 4"
+
+[[filter]]
+name = "travel"
+throttle = "throttle.value"
+steer = "steer.value"
+
+[[grade_hold]]
+name = "hold"
+body = "hull"
+edge = { body = "blade", across = [1.0, 0.0, 0.0], width = 6.12 }
+engine = "engine"
+tilt_lock = true
+releases = "float"
+step = 0.02
+offset_max = 3.0
+
+[[hitch]]
+name = "hitch"
+body = "hull"
+at = [0.0, -0.27, -3.513]
+ask_reach = 4.0
+keep_reach = 8.0
+couple = "attach.value"
+brake = "drive.brake"
+
+[[recovery]]
+body = "blade"
+side = "front"
+at = [3.0225, 0.57, 4.512]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[[recovery]]
+body = "blade"
+side = "front"
+at = [-3.0225, 0.57, 4.512]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[[recovery]]
+body = "hull"
+side = "rear"
+at = [0.0, -0.27, -3.513]
+through = [1.0, 0.0, 0.0]
+drawn = false
+
+[wipers]
+sweep_deg = 93
+period_s = 1.3
+
+[[lamp]]
+part = "d5_body_geo"
+at = [-2.031, 0.615, 4.5525]
+aim = [1.0, 0.0, -0.4]
+
+[[lamp]]
+part = "d5_body_geo"
+at = [-2.031, -0.615, 4.5525]
+aim = [1.0, 0.0, -0.4]
+
+[[lamp]]
+kind = "backup"
+part = "ext_rear_work_light_left"
+at = [-5.6115, 0.855, 4.44]
+aim = [-1.0, 0.0, -0.4]
+
+[[lamp]]
+kind = "backup"
+part = "ext_rear_work_light_right"
+at = [-5.6115, -0.855, 4.44]
+aim = [-1.0, 0.0, -0.4]
+
+[[lamp]]
+kind = "tail"
+part = "ext_taillight_left"
+at = [-5.3055, 1.245, 2.67]
+aim = [-1.0, 0.0, -0.15]
+
+[[lamp]]
+kind = "tail"
+part = "ext_taillight_right"
+at = [-5.3055, -1.245, 2.67]
+aim = [-1.0, 0.0, -0.15]
+
+[exhaust]
+part = "ext_exhaust"
+at = [-1.35, -0.405, 4.545]
+aim = [0.0, -0.7, 0.7]
+
+[[key_fob]]
+part = "cab_key_fob"
+length = 0.0675
+damping = 0.08
+max_deg = 100
+
+[[driver]]
+seat = "cab"
+clip = "Drive_Dozer"
+on = "cab_seat_sprung"
+hands = [{ part = "cab_tiller", mark = "grip" }, { part = "cab_blade_stick", mark = "grip" }]
+feet = [{ part = "cab_pedal_decel", mark = "pad" }, { part = "cab_pedal_brake", mark = "pad" }]
+
+[[screen]]
+name = "grade_screen"
+anchor = "cab_dash"
+needle = "cab_needle_rev"
+from_needle = [-0.1575, 0.108, 0.00525]
+half = [0.219, 0.144]
+hold = "hold"
+rev = "engine.rpm"
+rev_full = 2500
+gauge_s = 0.15
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "hold"
+end = "left"
+at = [-0.6, 0.495, -0.15]
+turn_deg = 20
+height = 0.4
+width = 0.075
+step = 0.05
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "hold"
+end = "right"
+at = [0.6, 0.495, -0.15]
+turn_deg = -20
+height = 0.4
+width = 0.075
+step = 0.05
+
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.25
+load_lift = 0.45
+cylinders = 6
+pipe_m = 1.4
+muffler_m = 0.7
+stack_m = 1.1
+knock = 1.0
+block_modes_hz = [520, 910, 1480, 2250, 3400]
+valves = 1.0
+turbo = 1.0
+spool_s = 1.0
+fan = 1.0
+wander = 0.012
+samples = [{ file = "engine_dozer_1.wav", rpm = 850 }, { file = "engine_dozer_2.wav", rpm = 966, at_rpm = 1300 }, { file = "engine_dozer_3.wav", rpm = 982, at_rpm = 1800 }, { file = "engine_dozer_4.wav", rpm = 1238 }]
+sample_gain = 1.38
+sample_load_db = 3.0
+start = { file = "dozer_start.wav", gain = 1.6, fade_s = 0.3 }
+
+[[pump_voice]]
+pump = "pump"
+relief = { file = "relief_valve_hiss.wav", gain = 2.9, pitch = 0.8 }
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["track_hit_1.wav", "track_hit_2.wav", "track_hit_3.wav", "track_hit_4.wav", "track_hit_5.wav", "track_hit_6.wav", "track_hit_7.wav", "track_hit_8.wav", "track_hit_9.wav", "track_hit_10.wav", "track_hit_11.wav", "track_hit_12.wav", "track_hit_13.wav", "track_hit_14.wav", "track_hit_15.wav", "track_hit_16.wav", "track_hit_17.wav", "track_hit_18.wav", "track_hit_19.wav", "track_hit_20.wav", "track_hit_21.wav", "track_hit_22.wav", "track_hit_23.wav", "track_hit_24.wav"]
+beds = [{ file = "track_bed_1.wav", speed = 0.5 }, { file = "track_bed_2.wav", speed = 1.0 }, { file = "track_bed_3.wav", speed = 1.6 }, { file = "track_bed_4.wav", speed = 2.4 }]
+hit_gain = 1.0
+bed_gain = 2.0
+bed_stretch = 1.25
+full_speed = 1.5
+pick_spread = 0.35
+pitch_spread = 0.075
+level_spread_db = 2.0
+asphalt_hz = 20000
+dirt_hz = 5000
+grass_hz = 4500
+gravel_hz = 8000
+mud_hz = 2500
+snow_hz = 3000
+asphalt_gain = 2.0
+gravel_gain = 1.4
+
+[[klonk]]
+name = "klonk"
+files = ["dozer_klonk_1.wav", "dozer_klonk_2.wav", "dozer_klonk_3.wav", "dozer_klonk_7.wav", "dozer_klonk_5.wav", "dozer_klonk_6.wav", "dozer_klonk_4.wav"]
+gain = 1.5
+pitch = 0.2
+rattle_s = 0.12
+
+[[horn]]
+control = "horn"
+file = "horn_2.wav"
+release_s = 3.71
+pitch = 0.954

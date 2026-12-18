@@ -1,0 +1,389 @@
+# Tracked crusher with a built-in screen, Dirt Town mod format 2.
+# Built by tools/build_model.js from tools/src: edit that one, not the copy in the mod.
+# Metres, kilograms, newtons, degrees. +x left, +y up, +z forward (the main belt's end).
+# The root's origin stands 1.0 m over the ground. `box` and `inertia_box` are HALF sizes.
+name = "Tracked Crusher-Screener"
+
+[scripts]
+step = "step.luau"
+render = "render.luau"
+
+[tune]
+crush_lps = { value = 140.0, min = 5.0, max = 500.0 }      # litres a second of boulders into the jaw; they come out as twice that
+pass_lps = { value = 200.0, min = 5.0, max = 500.0 }       # the same of what is loose already: it only falls through, so it goes faster
+belt_speed = { value = 2.6, min = 0.1, max = 4.0 }        # m/s, how fast the belts look
+debug_log = { value = 0, min = 0, max = 1 }               # 1: a line every 2 s in mods\modloader.log
+
+[model]
+file = "tracked_crusher.mesh"
+rig = "tracked_crusher_rig.toml"
+offset = [0.0, -1.0, 0.0]
+color = [0.93, 0.62, 0.10]
+trim = [0.20, 0.21, 0.23]
+
+# ---------------------------------------------------------------- bodies
+[[body]]
+name = "frame"
+part = "frame"
+mass = 23000
+center_of_mass = [0.0, -0.15, -0.05]
+inertia_box = [1.25, 0.85, 2.6]
+hull = true
+shape = [
+  # belly: the lowest box, in front of the feed chute
+  { box = [0.66, 0.30, 1.23], at = [0.0, -0.18, 0.62], grains = true },
+  # deck and cabinets, engine house, crusher housing
+  { box = [0.39, 0.25, 0.68], at = [-1.01, 0.22, 0.26], grains = true },
+  { box = [0.39, 0.25, 0.48], at = [1.01, 0.18, 1.46], grains = true },
+  { box = [0.39, 0.25, 0.48], at = [-1.01, 0.18, 1.46], grains = true },
+  { box = [0.82, 0.72, 0.47], at = [0.0, 1.14, 1.43], grains = true },
+  { box = [0.74, 0.92, 0.58], at = [0.0, 1.04, 0.24], grains = true },
+  # main rails beside the chute, rear truss
+  { box = [0.09, 0.14, 0.95], at = [0.71, 0.0, -1.55], grains = true },
+  { box = [0.09, 0.14, 0.95], at = [-0.71, 0.0, -1.55], grains = true },
+  { box = [0.08, 0.09, 1.24], at = [0.98, 0.74, -1.95], grains = true },
+  { box = [0.08, 0.09, 1.24], at = [-0.98, 0.74, -1.95], grains = true },
+  { box = [0.98, 0.08, 0.08], at = [0.0, 0.74, -3.15], grains = true },
+  # hopper: its walls from the feeder's sides, its back and the jaw's lip up to the rim, and its own walls under them up to the
+  # feeder (the model's plates, 6 cm thick)
+  { box = [0.658, 0.03, 1.1872], at = [1.2078, 1.9058, -1.9872], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.658, 0.03, 0.0703], at = [1.2078, 1.9058, -3.2446], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.5484, 0.03, 0.0703], at = [1.2961, 1.9708, -3.3851], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.4387, 0.03, 0.0703], at = [1.3844, 2.0358, -3.5257], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.329, 0.03, 0.0703], at = [1.4728, 2.1008, -3.6662], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.2193, 0.03, 0.0703], at = [1.5611, 2.1658, -3.8068], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.1097, 0.03, 0.0703], at = [1.6494, 2.2308, -3.9473], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.658, 0.03, 0.0786], at = [1.2078, 1.9058, -0.7214], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.329, 0.03, 0.0786], at = [1.4728, 2.1008, -0.5643], rot_deg = [0, 0, 36.3475], grains = true },
+  { box = [0.658, 0.03, 1.1872], at = [-1.2078, 1.9058, -1.9872], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.658, 0.03, 0.0703], at = [-1.2078, 1.9058, -3.2446], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.5484, 0.03, 0.0703], at = [-1.2961, 1.9708, -3.3851], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.4387, 0.03, 0.0703], at = [-1.3844, 2.0358, -3.5257], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.329, 0.03, 0.0703], at = [-1.4728, 2.1008, -3.6662], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.2193, 0.03, 0.0703], at = [-1.5611, 2.1658, -3.8068], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.1097, 0.03, 0.0703], at = [-1.6494, 2.2308, -3.9473], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.658, 0.03, 0.0786], at = [-1.2078, 1.9058, -0.7214], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.329, 0.03, 0.0786], at = [-1.4728, 2.1008, -0.5643], rot_deg = [0, 0, -36.3475], grains = true },
+  { box = [0.66, 0.03, 0.5743], at = [0, 1.908, -3.6163], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.5743], at = [-0.7925, 1.908, -3.6163], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.4308], at = [-1.0575, 2.0055, -3.7217], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.2872], at = [-1.3225, 2.103, -3.8271], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.1436], at = [-1.5875, 2.2005, -3.9325], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.5743], at = [0.7925, 1.908, -3.6163], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.4308], at = [1.0575, 2.0055, -3.7217], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.2872], at = [1.3225, 2.103, -3.8271], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.1325, 0.03, 0.1436], at = [1.5875, 2.2005, -3.9325], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.66, 0.03, 0.4205], at = [0, 1.9188, -0.615], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.1767, 0.03, 0.4205], at = [-0.8367, 1.9188, -0.615], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.1767, 0.03, 0.2803], at = [-1.19, 2.0488, -0.5626], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.1767, 0.03, 0.1402], at = [-1.5433, 2.1788, -0.5102], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.1767, 0.03, 0.4205], at = [0.8367, 1.9188, -0.615], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.1767, 0.03, 0.2803], at = [1.19, 2.0488, -0.5626], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.1767, 0.03, 0.1402], at = [1.5433, 2.1788, -0.5102], rot_deg = [-68.0516, 0, 0], grains = true },
+  { box = [0.6276, 0.03, 0.625], at = [0.8762, 1.0032, -1.425], rot_deg = [0, 0, 55.9541], grains = true },
+  { box = [0.6276, 0.03, 0.2811], at = [0.8762, 1.0032, -2.3311], rot_deg = [0, 0, 55.9541], grains = true },
+  { box = [0.3138, 0.03, 0.2811], at = [1.0519, 1.2632, -2.8932], rot_deg = [0, 0, 55.9541], grains = true },
+  { box = [0.6276, 0.03, 0.0984], at = [0.8762, 1.0032, -0.7016], rot_deg = [0, 0, 55.9541], grains = true },
+  { box = [0.6276, 0.03, 0.625], at = [-0.8762, 1.0032, -1.425], rot_deg = [0, 0, -55.9541], grains = true },
+  { box = [0.6276, 0.03, 0.2811], at = [-0.8762, 1.0032, -2.3311], rot_deg = [0, 0, -55.9541], grains = true },
+  { box = [0.3138, 0.03, 0.2811], at = [-1.0519, 1.2632, -2.8932], rot_deg = [0, 0, -55.9541], grains = true },
+  { box = [0.6276, 0.03, 0.0984], at = [-0.8762, 1.0032, -0.7016], rot_deg = [0, 0, -55.9541], grains = true },
+  { box = [0.5, 0.03, 0.7658], at = [0, 0.998, -2.6325], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.3514, 0.03, 0.7658], at = [-0.8514, 0.998, -2.6325], rot_deg = [42.7688, 0, 0], grains = true },
+  { box = [0.3514, 0.03, 0.7658], at = [0.8514, 0.998, -2.6325], rot_deg = [42.7688, 0, 0], grains = true },
+  # the spill plate over the crusher housing, and its cheeks
+  { box = [1.75, 0.03, 0.526], at = [0, 2.6858, -0.0073], rot_deg = [-36.1075, 0, 0], grains = true },
+  { box = [0.03, 0.09, 0.526], at = [1.78, 2.7342, -0.0427], rot_deg = [-36.1075, 0, 0], grains = true },
+  { box = [0.03, 0.09, 0.526], at = [-1.78, 2.7342, -0.0427], rot_deg = [-36.1075, 0, 0], grains = true },
+  # the feed belt, and the chute over it down between the tracks
+  { box = [0.55, 0.04, 0.675], at = [0, 0.1223, -1.4238], rot_deg = [-2.8, 0.0, 0.0], grains = true },
+  # the feeder's deck, on over the jaw's mouth: loose soil and boulders lie on it till the crusher takes them
+  { box = [0.66, 0.03, 1.1767], at = [0, 1.287, -1.9748], rot_deg = [5.0266, 0.0, 0.0], grains = true },
+]
+
+[[body]]
+name = "main_conveyor"
+part = "main_conveyor"
+origin = [0, 0.15, 1.9]
+mass = 1300
+center_of_mass = [0, 1.1959, 4.1729]
+inertia = [2708.3333, 2708.3333, 190.0]
+shape = [
+  { box = [0.5, 0.17, 2.55], at = [0, 1.2413, 4.262], rot_deg = [-27, 0.0, 0.0], ground = false },
+]
+
+[[body]]
+name = "side_conveyor"
+part = "side_conveyor"
+origin = [1.6709, 0.4852, 0.3]
+mass = 520
+center_of_mass = [3.2086, 0.9384, 0.3]
+inertia = [60.0, 443.7333, 443.7333]
+shape = [
+  { box = [1.65, 0.16, 0.38], at = [3.3026, 0.9726, 0.3], rot_deg = [0.0, 0.0, 20], ground = false },
+]
+
+# An arm shut up in the engine house, seen by nobody. Joints are what the game sends to every player: up means that the
+# crusher runs. A ram lifts it while the engine runs; let go, its own weight brings it down, engine or no engine.
+[[body]]
+name = "works_arm"
+part = "works_arm"
+origin = [0, 1, 1.2]
+mass = 20
+center_of_mass = [0, 1, 1.45]
+inertia = [2.0, 2.0, 1.0]
+shape = [
+  { box = [0.02, 0.02, 0.1], at = [0, 1, 1.4], ground = false },
+]
+
+# ---------------------------------------------------------------- joints
+[[joint]]
+name = "works"
+kind = "hinge"
+parent = "frame"
+child = "works_arm"
+at = [0, 1, 1.2]
+axis = [-1.0, 0.0, 0.0]
+min_deg = 0
+max_deg = 50
+
+[[joint]]
+name = "main_raise"
+kind = "hinge"
+parent = "frame"
+child = "main_conveyor"
+at = [0, 0.15, 1.9]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -8
+max_deg = 12
+
+[[joint]]
+name = "side_fold"
+kind = "hinge"
+parent = "frame"
+child = "side_conveyor"
+at = [1.6709, 0.4852, 0.3]
+axis = [0.0, 0.0, 1.0]
+min_deg = 0
+max_deg = 62
+
+# ---------------------------------------------------------------- tracks
+# Road pads: no grousers to key into the ground, so it turns on asphalt without tearing it up (as the asphalt paver does).
+[[track_pair]]
+name = "tracks"
+x = 1.2
+axle_y = -0.62
+stations = 8
+spacing = 0.5
+radius = 0.38
+width = 0.48
+keyed = 0.0
+shear_gain = 0.11
+wear = 0
+flat_length = 0.5
+longitudinal_friction = 2.25
+lateral_friction = 1.0
+rolling_resistance = 0.05
+compact_depth = 0.04
+
+# ---------------------------------------------------------------- seat and operator
+[[seat]]
+name = "seat"
+body = "frame"
+part = "driver_seat"
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+eye = [-1.13, 1.80, 0.32]
+fov_deg = 82
+
+[[driver]]
+seat = "seat"
+on = "driver_seat"
+clip = "Drive_Dozer"
+hands = [{ part = "joy_l", mark = "grip" }, { part = "joy_r", mark = "grip" }]
+feet = [{ part = "foot_l", mark = "pad" }, { part = "foot_r", mark = "pad" }]
+
+# ---------------------------------------------------------------- controls
+[[control]]
+name = "throttle"
+label = "Drive"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+label = "Steer"
+kind = "axis"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+stick = "left button 2"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.4, 0.7, 1.0]
+start = 1
+
+[[control]]
+name = "main_belt"
+label = "Main belt"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "Down / Up"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "side_belt"
+label = "Side belt"
+kind = "axis"
+ends = ["unfold", "fold up"]
+key = "Left / Right"
+pad = "-RS x"
+stick = "-right x"
+
+[[control]]
+name = "crusher"
+label = "Crusher on / off"
+kind = "press"
+key = "K"
+pad = "Y"
+stick = "right button 2"
+
+[[filter]]
+name = "travel"
+throttle = "throttle.value"
+steer = "steer.value"
+
+# ---------------------------------------------------------------- engine, drive, hydraulics
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 0.83
+idle_rpm = 800
+rated_rpm = 2200
+power = 190000
+governor = { range = "range.position", range_rpm = [1300, 1800, 1900], load_rpm = 500, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "travel.left"
+right = "travel.right"
+brake = "brake.value"
+range = { share = "range.value" }
+rimpull = 520000
+top_speed = 1.8
+stroke_s = 0.6
+brake_rise_s = 0.1
+pivot_speed = 0.40
+turn_speed = 0.26
+load_sense = 1.0
+
+[[ram]]
+name = "works_ram"
+joint = "works"
+pump = "pump"
+rate_deg = 120.0
+force = 4000
+float_relief = 20
+lever = 0.3
+inertia = 5.0
+
+[[ram]]
+name = "main_ram"
+joint = "main_raise"
+pump = "pump"
+ask = "main_belt.value"
+rate_deg = 7.0
+force = 160000
+lever = 0.6
+inertia = 10833.3333
+
+[[ram]]
+name = "side_ram"
+joint = "side_fold"
+pump = "pump"
+ask = "side_belt.value"
+rate_deg = 14.0
+force = 80000
+lever = 0.3
+inertia = 1774.9333
+
+# ---------------------------------------------------------------- recovery points, lamps, exhaust
+[[recovery]]
+body = "frame"
+side = "rear"
+at = [0.71, 0.0, -2.5]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "rear"
+at = [-0.71, 0.0, -2.5]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "front"
+at = [0.71, 0.0, 2.0]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "front"
+at = [-0.71, 0.0, 2.0]
+drawn = false
+
+[[lamp]]
+part = "frame"
+at = [0.62, 2.57, 2.0]
+aim = [0.0, -0.35, 1.0]
+
+[[lamp]]
+part = "frame"
+at = [-0.62, 2.57, 2.0]
+aim = [0.0, -0.35, 1.0]
+
+[exhaust]
+part = "frame"
+at = [0.42, 3.34, 1.06]
+aim = [0.0, 0.8, -0.6]
+
+# ---------------------------------------------------------------- sounds (the game's crawler recordings, as the other tracked mods use)
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.26
+load_lift = 0.45
+cylinders = 6
+samples = [{ file = "engine_dozer_1.wav", rpm = 850 }, { file = "engine_dozer_2.wav", rpm = 966, at_rpm = 1300 }, { file = "engine_dozer_3.wav", rpm = 982, at_rpm = 1800 }, { file = "engine_dozer_4.wav", rpm = 1238 }]
+sample_gain = 1.38
+sample_load_db = 3.0
+
+[[pump_voice]]
+pump = "pump"
+relief = { file = "relief_valve_hiss.wav", gain = 2.0, pitch = 0.8 }
+
+[[klonk]]
+name = "crusher"
+files = ["crusher_stop.wav", "crusher_stop_2.wav", "crusher_empty.wav", "crusher_empty_2.wav", "crusher_empty_3.wav", "crusher_empty_4.wav", "crusher_run.wav", "crusher_run_2.wav", "crusher_run_3.wav", "crusher_run_4.wav"] # the soft one ends a hard one: a klonk has one voice; four hard ones, so the game cannot miss them
+gain = 0.75 # 3.6: a little louder, the user's wish (0.55 before, +2.7 dB)
+pitch = 0
+spread = 0

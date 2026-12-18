@@ -1,4 +1,0 @@
-misplaced|Bagger|dragline|scraper_627f|scraper_657|strip_miner
-misplaced|maz_haulers
-misplaced|screener_1000
-misplaced|crusher_1000|stacker_1000

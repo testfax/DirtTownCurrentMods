@@ -1,5 +1,13 @@
+format = 2
+id = "tracked_stacker_mod"
 name = "Tracked Stackers"
-version = "0.2.8"
 author = "volsa"
-description = "Two tracked stacking conveyors, 15 m and 24 m: fill the hopper with loose material and they pile it up high."
-loader = "3.0"
+version = 10
+
+[[item]]
+id = "tracked_stacker"
+file = "tracked_stacker.toml"
+
+[[item]]
+id = "tracked_stacker_long"
+file = "tracked_stacker_long.toml"
