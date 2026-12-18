@@ -1,0 +1,9 @@
+format = 2
+id = "generic_stackerhd"
+name = "TDD Stacker-HD (v2.0.5 MP test 1)"
+author = "TDD Industries"
+version = 21
+
+[[item]]
+id = "stackerhd"
+file = "stacker_hd.toml"

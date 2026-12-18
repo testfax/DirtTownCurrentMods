@@ -1,0 +1,9 @@
+format = 2
+id = "generic_crusher1000"
+name = "TDD Crusher-1000 (v1.0.2 MP test 1)"
+author = "TDD Industries"
+version = 20
+
+[[item]]
+id = "crusher1000"
+file = "crusher_1000.toml"

@@ -1,5 +1,5 @@
 name = "DirtTownMoneyMatters"
-version = "0.2.35"
+version = "0.2.56"
 loader = "4.0.1"
 game = ["any"]
 needs = ["DirtTownMoneyMatters.dll"]
@@ -9,3 +9,58 @@ events = ["tick", "frame"]
 name = "host controls"
 default = "F2"
 help = "Open host controls or guest Shop Rules for the current map."
+
+[[setting]]
+name = "rental_period"
+default = "3"
+help = "Host setting. In-game hours for each new rental, starting at delivery."
+
+[[setting]]
+name = "starting_money_max"
+default = "20400"
+help = "Host setting. Opening balance and maximum starting funds in whole dollars."
+
+[[setting]]
+name = "max_allowed_pricing"
+default = "1200000"
+help = "Host setting. Maximum shop price in whole dollars. Sets the adaptive price scale and rental company brackets."
+
+[[setting]]
+name = "restriction_hours"
+default = "24"
+help = "Host setting. Real-world hours each newly enabled restriction must stay on. Zero removes the wait."
+
+[[setting]]
+name = "ironhorn_color"
+default = "[0.170, 0.650, 0.630]"
+help = "Host setting. Ironhorn Earthmoving & Civil rental paint and swatch. Enter [red, green, blue] from 0 to 1."
+
+[[setting]]
+name = "blackridge_color"
+default = "[0.950, 0.900, 0.180]"
+help = "Host setting. Blackridge Construction rental paint and swatch. Enter [red, green, blue] from 0 to 1."
+
+[[setting]]
+name = "redstone_color"
+default = "[0.910, 0.000, 0.000]"
+help = "Host setting. Redstone Heavy Industries rental paint and swatch. Enter [red, green, blue] from 0 to 1."
+
+[[setting]]
+name = "gravel_creek_color"
+default = "[0.790, 0.790, 0.770]"
+help = "Host setting. Gravel Creek Excavating rental paint and swatch. Enter [red, green, blue] from 0 to 1."
+
+[[setting]]
+name = "hired_gun_color"
+default = "[0.170, 0.650, 0.630]"
+help = "Host setting. Hired Gun Earthworks (reserved) rental paint and swatch. Enter [red, green, blue] from 0 to 1."
+
+[[setting]]
+name = "vehicle_numbers"
+default = "false"
+help = "Local player only. Show numbers from Rented Items above vehicles and loose attachments."
+
+[[setting]]
+name = "rental_tag_distance"
+default = "25"
+help = "Local player only. Maximum distance in metres for rental number tags. Default 25."

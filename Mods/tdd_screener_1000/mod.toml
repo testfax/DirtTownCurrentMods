@@ -1,0 +1,9 @@
+format = 2
+id = "generic_screener1000"
+name = "TDD Screener-1000 (v1.0.2 MP test 1)"
+author = "TDD Industries"
+version = 36
+
+[[item]]
+id = "screener1000"
+file = "screener_1000.toml"

@@ -1,0 +1,768 @@
+name = "Stacker-HD"
+
+[scripts]
+step = "step.luau"
+render = "render.luau"
+
+[model]
+file = "stacker_hd.mesh"
+rig = "stacker_hd_rig.toml"
+offset = [0, -1, 0]
+color = [0.86, 0.62, 0.16]
+trim = [0.16, 0.19, 0.21]
+
+[[body]]
+name = "frame"
+part = "frame"
+mass = 10600
+center_of_mass = [0, 0.106, 0]
+inertia_box = [1.36, 0.82, 2.63]
+hull = true
+shape = [
+  { box = [0.876, 0.0396, 0.066], at = [0, -0.16608, -2.75], grains = true },
+  { box = [0.876, 0.0396, 0.066], at = [0, -0.16608, 2.75], grains = true },
+  { box = [0.092, 0.0696, 2.79], at = [-0.81, -0.1392, 0], grains = true },
+  { box = [0.092, 0.0696, 2.79], at = [0.81, -0.1392, 0], grains = true },
+  { box = [0.795, 0.1598, 1.685], at = [0, -0.3302, 0], grains = true },
+  { box = [0.97, 0.0456, 0.077], at = [0, -0.144, -2.12], grains = true },
+  { box = [0.97, 0.0456, 0.077], at = [0, -0.144, -0.92], grains = true },
+  { box = [0.97, 0.0456, 0.077], at = [0, -0.144, 0.34], grains = true },
+  { box = [0.97, 0.0456, 0.077], at = [0, -0.144, 1.7], grains = true },
+  { box = [0.97, 0.0456, 0.077], at = [0, -0.144, 2.12], grains = true },
+  { box = [1.099, 0.06048, 0.1265], at = [0, -0.14256, -2.59], grains = true },
+  { box = [1.099, 0.06048, 0.1265], at = [0, -0.14256, 2.59], grains = true },
+  { box = [0.431, 0.095, 0.105], at = [-0.966, -0.295, -2.59], grains = true },
+  { box = [0.431, 0.095, 0.105], at = [-0.966, -0.295, 2.59], grains = true },
+  { box = [0.431, 0.095, 0.105], at = [0.966, -0.295, -2.59], grains = true },
+  { box = [0.431, 0.095, 0.105], at = [0.966, -0.295, 2.59], grains = true },
+  { box = [1.035, 0.08, 0.975], at = [0, -0.11, 0], grains = true },
+  { box = [0.28, 0.235, 0.925], at = [-1.291, -0.07, 3.128], grains = true, rot_deg = [0, -36.86989765, 0] },
+  { box = [0.28, 0.235, 0.925], at = [1.291, -0.07, 3.128], grains = true, rot_deg = [0, 36.86989765, 0] },
+  { box = [0.28, 0.235, 0.925], at = [-1.291, -0.07, -3.128], grains = true, rot_deg = [0, 36.86989765, 0] },
+  { box = [0.28, 0.235, 0.925], at = [1.291, -0.07, -3.128], grains = true, rot_deg = [0, -36.86989765, 0] }
+]
+
+[[body]]
+name = "race"
+part = "race"
+damping = { linear = 0.08, angular = 0.98 }
+solver = { velocity_steps = 24, position_steps = 8 }
+origin = [0, 0.02, 0]
+mass = 620
+center_of_mass = [0, 0.1, 0]
+inertia_box = [0.91, 2.8, 0.91]
+shape = [
+  { box = [0.76, 0.072, 0.76], at = [0, 0.1, 0], grains = true }
+]
+
+[[body]]
+name = "slew"
+part = "slew"
+damping = { linear = 0.1, angular = 0.98 }
+solver = { velocity_steps = 24, position_steps = 8 }
+origin = [0, 0.18, 0]
+mass = 5000
+center_of_mass = [-0.03625, 0.79275, -0.12095]
+inertia_box = [1.68, 0.88, 2.78]
+shape = [
+  { box = [0.77, 0.061, 0.77], at = [0, 0.245, 0], grains = true },
+  { box = [0.3725, 0.045, 0.785], at = [-1.194, 0.64, 1.01], grains = true },
+  { box = [0.088, 0.192, 0.284], at = [-1.56, 0.97, 0.888], grains = true },
+  { box = [0.4985, 0.01, 1.44], at = [0.0, 1.26, 0.43], grains = true },
+  { box = [0.03, 0.218, 1.44], at = [-0.705, 1.0375, 0.43], grains = true },
+  { box = [0.03, 0.218, 1.44], at = [0.705, 1.0375, 0.43], grains = true },
+  { box = [0.0245, 0.086, 1.195], at = [-0.505, 1.335, 0.225], grains = true },
+  { box = [0.112793, 0.027, 1.2454], at = [-0.59206, 1.465903, 0.1746], rot_deg = [0, 0, -42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.2958], at = [-0.75746, 1.619303, 0.1242], rot_deg = [0, 0, -42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.3462], at = [-0.92286, 1.772703, 0.0738], rot_deg = [0, 0, -42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.3966], at = [-1.08826, 1.926103, 0.0234], rot_deg = [0, 0, -42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.447], at = [-1.25366, 2.079503, -0.027], rot_deg = [0, 0, -42.844338], grains = true },
+  { box = [0.0615, 0.045, 1.497], at = [-1.337, 2.176, -0.027], grains = true },
+  { box = [0.063, 0.0775, 0.0305], at = [-0.556, 1.513, 1.45], grains = true },
+  { box = [0.0245, 0.086, 1.195], at = [0.505, 1.335, 0.225], grains = true },
+  { box = [0.112793, 0.027, 1.2454], at = [0.59206, 1.465903, 0.1746], rot_deg = [0, 0, 42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.2958], at = [0.75746, 1.619303, 0.1242], rot_deg = [0, 0, 42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.3462], at = [0.92286, 1.772703, 0.0738], rot_deg = [0, 0, 42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.3966], at = [1.08826, 1.926103, 0.0234], rot_deg = [0, 0, 42.844338], grains = true },
+  { box = [0.112793, 0.027, 1.447], at = [1.25366, 2.079503, -0.027], rot_deg = [0, 0, 42.844338], grains = true },
+  { box = [0.0615, 0.045, 1.497], at = [1.337, 2.176, -0.027], grains = true },
+  { box = [0.063, 0.0775, 0.0305], at = [0.556, 1.513, 1.45], grains = true },
+  { box = [0.5265, 0.083, 0.026], at = [0.0, 1.339, -0.996], grains = true },
+  { box = [0.698375, 0.028, 0.114721], at = [0.0, 1.489499, -1.0564], rot_deg = [-123.30914, 0, 0], grains = true },
+  { box = [0.905125, 0.028, 0.114721], at = [0.0, 1.681249, -1.1824], rot_deg = [-123.30914, 0, 0], grains = true },
+  { box = [1.111875, 0.028, 0.114721], at = [0.0, 1.872999, -1.3084], rot_deg = [-123.30914, 0, 0], grains = true },
+  { box = [1.318625, 0.028, 0.114721], at = [0.0, 2.064749, -1.4344], rot_deg = [-123.30914, 0, 0], grains = true },
+  { box = [1.371, 0.054, 0.052], at = [0.0, 2.176, -1.482], grains = true },
+  { box = [0.838, 0.07425, 0.0305], at = [0.0, 1.65625, 1.4505], grains = true },
+  { box = [0.998, 0.07425, 0.0305], at = [0.0, 1.80475, 1.4505], grains = true },
+  { box = [1.158, 0.07425, 0.0305], at = [0.0, 1.95325, 1.4505], grains = true },
+  { box = [1.318, 0.07425, 0.0305], at = [0.0, 2.10175, 1.4505], grains = true },
+  { box = [1.3695, 0.044, 0.054], at = [0.0, 2.176, 1.452], grains = true },
+  { box = [1.037, 0.095, 1.06], at = [0.0, 0.399, 0.0], grains = true },
+  { box = [0.99, 0.147, 0.09], at = [0.0, 0.51, -1.51], grains = true },
+  { box = [0.99, 0.147, 0.09], at = [0.0, 0.51, -0.88], grains = true },
+  { box = [0.99, 0.147, 0.09], at = [0.0, 0.51, 0.0], grains = true },
+  { box = [0.99, 0.147, 0.09], at = [0.0, 0.51, 0.91], grains = true },
+  { box = [0.99, 0.147, 0.09], at = [0.0, 0.51, 1.82], grains = true },
+  { box = [0.99, 0.147, 0.09], at = [0.0, 0.51, 2.77], grains = true },
+  { box = [0.1765, 0.201, 2.895], at = [-0.8, 0.524, 0.2], grains = true },
+  { box = [0.155, 0.0465, 1.345], at = [-0.77, 0.79, 0.335], grains = true },
+  { box = [0.091, 0.23, 0.176], at = [-0.809, 0.89, 1.87], grains = true },
+  { box = [0.1765, 0.201, 2.895], at = [0.8, 0.524, 0.2], grains = true },
+  { box = [0.155, 0.0465, 1.345], at = [0.77, 0.79, 0.335], grains = true },
+  { box = [0.091, 0.23, 0.176], at = [0.809, 0.89, 1.87], grains = true },
+  { box = [1.79, 0.112, 0.415], at = [0.0, 0.462, -2.04], grains = true },
+  { box = [1.797, 0.4775, 0.304], at = [0.0, 1.03, -2.04], grains = true },
+  { box = [0.1825, 0.16, 0.189], at = [-0.93, 0.535, 3.01], grains = true },
+  { box = [0.1825, 0.16, 0.189], at = [0.93, 0.535, 3.01], grains = true }
+]
+
+[[body]]
+name = "nose"
+part = "nose"
+damping = { linear = 0.22, angular = 0.98 }
+solver = { velocity_steps = 24, position_steps = 8 }
+origin = [0.0, 1.12, 1.87]
+mass = 1850
+center_of_mass = [0, 1.045, 5.4]
+inertia_box = [0.81, 0.36, 3.91]
+shape = [
+  { box = [0.4985, 0.01, 3.91], at = [0.0, 1.26, 5.78], grains = true },
+  { box = [0.03, 0.218, 3.91], at = [-0.705, 1.0375, 5.78], grains = true },
+  { box = [0.03, 0.218, 3.91], at = [0.705, 1.0375, 5.78], grains = true }
+]
+
+[[body]]
+name = "middle"
+part = "middle"
+damping = { linear = 0.48, angular = 0.98 }
+solver = { velocity_steps = 24, position_steps = 8 }
+origin = [0.0, 1.12, 2.49]
+mass = 780
+center_of_mass = [0.0, 1.04, 6.09]
+inertia_box = [0.64, 0.23, 3.6]
+shape = [
+  { box = [0.4985, 0.01, 3.6], at = [0.0, 1.248, 6.09], grains = true },
+  { box = [0.03, 0.218, 3.6], at = [-0.623, 1.0375, 6.09], grains = true },
+  { box = [0.03, 0.218, 3.6], at = [0.623, 1.0375, 6.09], grains = true }
+]
+
+[[body]]
+name = "tip"
+part = "tip"
+damping = { linear = 0.78, angular = 0.98 }
+solver = { velocity_steps = 24, position_steps = 8 }
+origin = [0.0, 1.04, 2.49]
+mass = 710
+center_of_mass = [0.0, 1.04, 6.54]
+inertia_box = [0.56, 0.23, 3.75]
+shape = [
+  { box = [0.4985, 0.01, 3.75], at = [0.0, 1.236, 6.24], grains = true },
+  { box = [0.03, 0.218, 3.75], at = [-0.541, 1.0375, 6.24], grains = true },
+  { box = [0.03, 0.218, 3.75], at = [0.541, 1.0375, 6.24], grains = true }
+]
+
+[[body]]
+name = "leg_rr"
+part = "leg_rr"
+origin = [-1.87, -0.07, -3.9]
+mass = 562
+center_of_mass = [-1.582, -0.07, -3.516]
+inertia_box = [0.55, 0.48, 0.74]
+shape = [
+  { box = [0.202, 0.1785, 1.058], at = [-1.2352, -0.07, -3.0536], grains = true, rot_deg = [0, 36.86989765, 0] },
+  { box = [0.238, 0.45, 0.238], at = [-1.87, 0.2, -3.9], grains = true }
+]
+
+[[body]]
+name = "pad_rr"
+part = "pad_rr"
+origin = [-1.87, -0.39, -3.9]
+mass = 225
+center_of_mass = [-1.87, -0.38, -3.9]
+inertia_box = [0.615, 0.16, 0.615]
+bears = true
+shape = [
+  { box = [0.615, 0.074, 0.615], at = [-1.87, -0.476, -3.9], grains = true }
+]
+
+[[body]]
+name = "leg_fr"
+part = "leg_fr"
+origin = [-1.87, -0.07, 3.9]
+mass = 562
+center_of_mass = [-1.582, -0.07, 3.516]
+inertia_box = [0.55, 0.48, 0.74]
+shape = [
+  { box = [0.202, 0.1785, 1.058], at = [-1.2352, -0.07, 3.0536], grains = true, rot_deg = [0, -36.86989765, 0] },
+  { box = [0.238, 0.45, 0.238], at = [-1.87, 0.2, 3.9], grains = true }
+]
+
+[[body]]
+name = "pad_fr"
+part = "pad_fr"
+origin = [-1.87, -0.39, 3.9]
+mass = 225
+center_of_mass = [-1.87, -0.38, 3.9]
+inertia_box = [0.615, 0.16, 0.615]
+bears = true
+shape = [
+  { box = [0.615, 0.074, 0.615], at = [-1.87, -0.476, 3.9], grains = true }
+]
+
+[[body]]
+name = "leg_rl"
+part = "leg_rl"
+origin = [1.87, -0.07, -3.9]
+mass = 562
+center_of_mass = [1.582, -0.07, -3.516]
+inertia_box = [0.55, 0.48, 0.74]
+shape = [
+  { box = [0.202, 0.1785, 1.058], at = [1.2352, -0.07, -3.0536], grains = true, rot_deg = [0, -36.86989765, 0] },
+  { box = [0.238, 0.45, 0.238], at = [1.87, 0.2, -3.9], grains = true }
+]
+
+[[body]]
+name = "pad_rl"
+part = "pad_rl"
+origin = [1.87, -0.39, -3.9]
+mass = 225
+center_of_mass = [1.87, -0.38, -3.9]
+inertia_box = [0.615, 0.16, 0.615]
+bears = true
+shape = [
+  { box = [0.615, 0.074, 0.615], at = [1.87, -0.476, -3.9], grains = true }
+]
+
+[[body]]
+name = "leg_fl"
+part = "leg_fl"
+origin = [1.87, -0.07, 3.9]
+mass = 562
+center_of_mass = [1.582, -0.07, 3.516]
+inertia_box = [0.55, 0.48, 0.74]
+shape = [
+  { box = [0.202, 0.1785, 1.058], at = [1.2352, -0.07, 3.0536], grains = true, rot_deg = [0, 36.86989765, 0] },
+  { box = [0.238, 0.45, 0.238], at = [1.87, 0.2, 3.9], grains = true }
+]
+
+[[body]]
+name = "pad_fl"
+part = "pad_fl"
+origin = [1.87, -0.39, 3.9]
+mass = 225
+center_of_mass = [1.87, -0.38, 3.9]
+inertia_box = [0.615, 0.16, 0.615]
+bears = true
+shape = [
+  { box = [0.615, 0.074, 0.615], at = [1.87, -0.476, 3.9], grains = true }
+]
+
+[[body]]
+name = "work_selector"
+part = "work_selector"
+origin = [-1.679, 0.867, 0.888]
+mass = 5
+center_of_mass = [-1.679, 0.867, 0.888]
+inertia_box = [0.06, 0.065, 0.065]
+shape = [
+  { box = [0.026, 0.045, 0.045], at = [-1.679, 0.867, 0.888], ground = false }
+]
+
+[[joint]]
+name = "race_pin"
+kind = "hinge"
+parent = "frame"
+child = "race"
+at = [0, 0.02, 0]
+axis = [0, 1, 0]
+min_deg = -92
+max_deg = 92
+
+[[joint]]
+name = "slew_pin"
+kind = "hinge"
+parent = "race"
+child = "slew"
+at = [0, 0.18, 0]
+axis = [0, 1, 0]
+min_deg = -92
+max_deg = 92
+
+[[joint]]
+name = "nose_pin"
+kind = "hinge"
+parent = "slew"
+child = "nose"
+at = [0.0, 1.12, 1.87]
+axis = [-1, 0, 0]
+min_deg = 0
+max_deg = 22
+start_deg = 0
+
+[[joint]]
+name = "middle_pin"
+kind = "slider"
+parent = "nose"
+child = "middle"
+at = [0.0, 1.12, 2.49]
+axis = [0, 0, 1]
+min = 0
+max = 5.5
+
+[[joint]]
+name = "tip_pin"
+kind = "slider"
+parent = "middle"
+child = "tip"
+at = [0.0, 1.04, 2.49]
+axis = [0, 0, 1]
+min = 0
+max = 5.5
+
+[[joint]]
+name = "leg_rr_pin"
+kind = "slider"
+parent = "frame"
+child = "leg_rr"
+at = [-1.87, -0.07, -3.9]
+axis = [-0.6, -0.0, -0.8]
+min = 0
+max = 1.8
+
+[[joint]]
+name = "pad_rr_pin"
+kind = "slider"
+parent = "leg_rr"
+child = "pad_rr"
+at = [-1.87, -0.39, -3.9]
+axis = [0, -1, 0]
+min = 0
+max = 0.73
+
+[[joint]]
+name = "leg_fr_pin"
+kind = "slider"
+parent = "frame"
+child = "leg_fr"
+at = [-1.87, -0.07, 3.9]
+axis = [-0.6, 0.0, 0.8]
+min = 0
+max = 1.8
+
+[[joint]]
+name = "pad_fr_pin"
+kind = "slider"
+parent = "leg_fr"
+child = "pad_fr"
+at = [-1.87, -0.39, 3.9]
+axis = [0, -1, 0]
+min = 0
+max = 0.73
+
+[[joint]]
+name = "leg_rl_pin"
+kind = "slider"
+parent = "frame"
+child = "leg_rl"
+at = [1.87, -0.07, -3.9]
+axis = [0.6, 0.0, -0.8]
+min = 0
+max = 1.8
+
+[[joint]]
+name = "pad_rl_pin"
+kind = "slider"
+parent = "leg_rl"
+child = "pad_rl"
+at = [1.87, -0.39, -3.9]
+axis = [0, -1, 0]
+min = 0
+max = 0.73
+
+[[joint]]
+name = "leg_fl_pin"
+kind = "slider"
+parent = "frame"
+child = "leg_fl"
+at = [1.87, -0.07, 3.9]
+axis = [0.6, 0.0, 0.8]
+min = 0
+max = 1.8
+
+[[joint]]
+name = "pad_fl_pin"
+kind = "slider"
+parent = "leg_fl"
+child = "pad_fl"
+at = [1.87, -0.39, 3.9]
+axis = [0, -1, 0]
+min = 0
+max = 0.73
+
+[[joint]]
+name = "selector_pin"
+kind = "hinge"
+parent = "slew"
+child = "work_selector"
+at = [-1.679, 0.867, 0.888]
+axis = [1, 0, 0]
+min_deg = 0
+max_deg = 60
+
+[[ram]]
+name = "middle_ram"
+joint = "middle_pin"
+pump = "pump"
+rate = 0.32
+relief = 260000
+inertia = 1490
+
+[[ram]]
+name = "tip_ram"
+joint = "tip_pin"
+pump = "pump"
+rate = 0.32
+relief = 260000
+inertia = 710
+
+[[ram]]
+name = "race_ram"
+joint = "race_pin"
+pump = "pump"
+rate_deg = 5
+force = 660000
+lever = 0.74
+inertia = 520000
+
+[[ram]]
+name = "slew_ram"
+joint = "slew_pin"
+pump = "pump"
+rate_deg = 5
+force = 660000
+lever = 0.74
+inertia = 520000
+
+[[ram]]
+name = "nose_ram"
+joint = "nose_pin"
+pump = "pump"
+rate_deg = 3
+force = 950000
+lever = 1.75
+inertia = 480000
+
+[[ram]]
+name = "leg_rr_ram"
+joint = "leg_rr_pin"
+pump = "pump"
+rate = 0.46
+relief = 430000
+inertia = 787
+
+[[ram]]
+name = "pad_rr_ram"
+joint = "pad_rr_pin"
+pump = "pump"
+rate = 0.45
+relief = 1250000
+inertia = 6100
+
+[[ram]]
+name = "leg_fr_ram"
+joint = "leg_fr_pin"
+pump = "pump"
+rate = 0.46
+relief = 430000
+inertia = 787
+
+[[ram]]
+name = "pad_fr_ram"
+joint = "pad_fr_pin"
+pump = "pump"
+rate = 0.45
+relief = 1250000
+inertia = 6100
+
+[[ram]]
+name = "leg_rl_ram"
+joint = "leg_rl_pin"
+pump = "pump"
+rate = 0.46
+relief = 430000
+inertia = 787
+
+[[ram]]
+name = "pad_rl_ram"
+joint = "pad_rl_pin"
+pump = "pump"
+rate = 0.45
+relief = 1250000
+inertia = 6100
+
+[[ram]]
+name = "leg_fl_ram"
+joint = "leg_fl_pin"
+pump = "pump"
+rate = 0.46
+relief = 430000
+inertia = 787
+
+[[ram]]
+name = "pad_fl_ram"
+joint = "pad_fl_pin"
+pump = "pump"
+rate = 0.45
+relief = 1250000
+inertia = 6100
+
+[[ram]]
+name = "selector_ram"
+joint = "selector_pin"
+pump = "pump"
+rate_deg = 120
+force = 360
+lever = 0.05
+inertia = 0.012
+
+[[control]]
+name = "reach"
+kind = "axis"
+ends = ["retract", "extend"]
+key = "Right / Left"
+label = "Telescope (arrows)"
+
+[[control]]
+name = "reach_keys"
+kind = "axis"
+ends = ["retract", "extend"]
+key = "Keypad 8 / Keypad 2"
+stick = "right x"
+pad = "RS click + RS x"
+label = "Retract / extend"
+
+[[control]]
+name = "throttle"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "RT / LT"
+label = "Drive"
+
+[[control]]
+name = "steer"
+kind = "axis"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+label = "Steer"
+
+[[control]]
+name = "brake"
+kind = "toggle"
+key = "Space"
+label = "Parking brake"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.69565217, 1.0]
+start = 1
+
+[[control]]
+name = "screen"
+label = "Log motion and material"
+kind = "press"
+key = "K"
+pad = "Y"
+
+[[control]]
+name = "centre"
+label = "Centre upper carriage"
+key = "Keypad 0"
+kind = "press"
+
+[[control]]
+name = "stow"
+label = "Lower / raise stacker to 18 degrees"
+key = "L"
+kind = "press"
+
+[[control]]
+name = "level"
+label = "Level / retract legs"
+key = "J"
+kind = "press"
+
+[[control]]
+name = "choose"
+label = "Select foot for trim"
+key = "N"
+kind = "press"
+
+[[control]]
+name = "nose_height"
+label = "Discharge height"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "Up / Down"
+
+[[control]]
+name = "left_height"
+kind = "axis"
+ends = ["lower", "raise"]
+stick = "-left y"
+pad = "RS click + -LS y"
+label = "Main belt height"
+
+[[control]]
+name = "belt_x"
+kind = "axis"
+label = "Swivel"
+pad = "RS click + LS x"
+
+[[control]]
+name = "look_y_lock"
+kind = "axis"
+label = "Vertical look locked"
+pad = "RS click + RS y"
+
+[[control]]
+name = "drive_lock"
+kind = "axis"
+label = "Travel locked"
+pad = "RS click + RT / RS click + LT"
+
+[[control]]
+name = "trim"
+label = "Selected foot"
+key = "Keypad 4 / Keypad 6"
+kind = "axis"
+ends = ["retract", "extend"]
+
+[[control]]
+name = "work_cycle"
+label = "Run / pause belts"
+kind = "press"
+key = "O"
+
+[[control]]
+name = "belt_zero"
+label = "Run / pause (alternate)"
+kind = "press"
+key = "0"
+
+[[control]]
+name = "belt_speed"
+label = "Belt speed slow / fast"
+key = "Keypad 7"
+kind = "press"
+
+[[control]]
+name = "pad_check"
+label = "Check levelling"
+kind = "press"
+key = "Keypad 1"
+
+[[track_pair]]
+name = "tracks"
+x = 1.49
+axle_y = -0.62
+stations = 8
+spacing = 0.5
+radius = 0.38
+width = 0.82
+keyed = 0.0
+shear_gain = 0.11
+wear = 0
+flat_length = 0.5
+longitudinal_friction = 2.15
+lateral_friction = 0.62
+rolling_resistance = 0.05
+compact_depth = 0.04
+
+[[seat]]
+name = "seat"
+body = "slew"
+part = "driver_seat"
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+eye = [-1.177, 1.85, 0.9]
+fov_deg = 82
+
+[[filter]]
+name = "travel"
+throttle = "throttle.value"
+steer = "steer.value"
+
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 0.83
+idle_rpm = 800
+rated_rpm = 2200
+power = 75000
+governor = { range = "range.position", range_rpm = [1800, 1900], load_rpm = 500, demand = "drive.push", demand_free = 0.3, demand_full = 0.75 }
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "travel.left"
+right = "travel.right"
+brake = "brake.value"
+range = { share = "range.value" }
+rimpull = 300000
+top_speed = 2.3
+stroke_s = 0.36
+brake_rise_s = 0.1
+pivot_speed = 0.73
+turn_speed = 0.52
+load_sense = 1.0
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[engine_voice]]
+name = "diesel"
+engine = "engine"
+cylinders = 6
+strokes = 4
+ignition = "compression"
+gain = 0.27
+load_lift = 0.4
+samples = [{ file = "diesel_800.wav", rpm = 800 }, { file = "diesel_1400.wav", rpm = 1400 }, { file = "diesel_2000.wav", rpm = 2000 }]
+sample_gain = 1.25
+sample_load_db = 3.5
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["crawler_1.wav", "crawler_2.wav"]
+hit_gain = 0.48
+full_speed = 2.3
+
+[[recovery]]
+body = "frame"
+side = "rear"
+at = [-0.49, -0.16656, -2.961]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "rear"
+at = [0.49, -0.16656, -2.961]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "front"
+at = [-0.49, -0.16656, 2.961]
+drawn = false
+
+[[recovery]]
+body = "frame"
+side = "front"
+at = [0.49, -0.16656, 2.961]
+drawn = false

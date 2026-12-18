@@ -16543,3 +16543,1219 @@
 2026-12-17   19:43:27  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
 2026-12-17   19:43:27  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
 2026-12-17   19:43:35  host  map=Fishing Retreat!  SESSION_END revision=27
+2026-12-17   20:00:58  host  map=  MAP_OPEN version=0.2.35 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   20:00:58  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-17   20:00:58  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-17   20:01:16  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-17   20:26:21  host  map=  SESSION_END revision=2
+2026-12-17   20:26:26  host  map=  MAP_OPEN version=0.2.35 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   20:26:26  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-17   20:26:26  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-17   20:26:38  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-17   20:26:54  host  map=  SESSION_END revision=2
+2026-12-17   20:32:44  host  map=  MAP_OPEN version=0.2.35 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   20:32:45  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-17   20:32:45  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=27
+2026-12-17   20:32:45  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=21837 stage=1 candidates=2
+2026-12-17   20:32:45  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-17   20:32:45  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-17   20:32:45  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:32:45  host  map=Fishing Retreat!  OBJECTIVES revision=28 done=0 total=7 eligible=0
+2026-12-17   20:37:45  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-17   20:39:03  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-17   20:39:13  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:39:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-17   20:41:38  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:42:45  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-17   20:43:00  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-17   20:43:18  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:44:16  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-17   20:44:30  host  map=Fishing Retreat!  RESCUE_START revision=29 steam=76561197961454165 vehicle=truck cause=tipped seconds=900 deadline=1797566370
+2026-12-17   20:44:53  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:45:03  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.240 engine=ok position=ok kg=14500
+2026-12-17   20:45:04  host  map=Fishing Retreat!  RECOVERY_PROMPT incident=29 vehicle=truck action=respawn
+2026-12-17   20:45:04  host  map=Fishing Retreat!  RESPAWN_DIALOG vehicle=truck result=replaced mode=1
+2026-12-17   20:45:15  host  map=Fishing Retreat!  RESPAWN_DIALOG vehicle=truck result=canceled
+2026-12-17   20:45:16  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:45:17  host  map=Fishing Retreat!  RESCUE_CLEARED revision=30 steam=76561197961454165 name=Medi0cr3 item=truck amount=0.00 balance=20400.00
+2026-12-17   20:45:20  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.991 engine=ok position=ok kg=14500
+2026-12-17   20:46:20  host  map=Fishing Retreat!  RESCUE_START revision=31 steam=76561197961454165 vehicle=truck cause=flooded seconds=900 deadline=1797566480
+2026-12-17   20:46:25  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:46:25  host  map=Fishing Retreat!  RESCUE_CLEARED revision=32 steam=76561197961454165 name=Medi0cr3 item=truck amount=0.00 balance=20400.00
+2026-12-17   20:46:32  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.990 engine=flooded position=ok kg=14500
+2026-12-17   20:46:36  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:47:16  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.989 engine=flooded position=ok kg=14500
+2026-12-17   20:47:21  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=0.000 engine=ok position=unknown kg=10000
+2026-12-17   20:47:45  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-17   20:48:11  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck_2 pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-17   20:48:56  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-17   20:48:56  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-17   20:49:04  host  map=Fishing Retreat!  SESSION_END revision=32
+2026-12-17   21:27:02  host  map=  MAP_OPEN version=0.2.35 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   21:27:02  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-17   21:27:02  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-17   21:27:13  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-17   21:29:10  host  map=  SESSION_END revision=2
+2026-12-17   22:43:16  host  map=  MAP_OPEN version=0.2.37 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   22:43:16  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-17   22:43:16  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=32
+2026-12-17   22:43:16  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=21837 stage=1 candidates=0
+2026-12-17   22:43:16  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   22:44:30  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-17   22:44:30  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-17   22:44:30  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   22:45:38  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-17   22:45:38  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.37 guest=0.2.37
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=1 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  F10 TX guest slot 1 revision 4 block (submitted)
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  JOIN revision=33 steam=76561198302340328 name=Saurus item= amount=20400.00 balance=20400.00
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=9
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=1
+2026-12-17   22:45:38  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=33
+2026-12-17   22:45:38  host  map=Fishing Retreat!  F10 ACK guest slot 1 revision 4 blocked
+2026-12-17   22:47:49  host  map=Fishing Retreat!  POOL_DEPOSIT revision=34 steam=76561198302340328 name=Saurus item=pool amount=5.00 balance=20395.00
+2026-12-17   22:47:49  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=34 last=34 submitted
+2026-12-17   22:47:51  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=34
+2026-12-17   22:48:16  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-17   22:50:42  host  map=Fishing Retreat!  DISCONNECTED slot=1 steam=76561198302340328
+2026-12-17   22:51:29  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-17   22:51:29  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-17   22:51:37  host  map=Fishing Retreat!  SESSION_END revision=34
+2026-12-17   23:02:46  host  map=  MAP_OPEN version=0.2.38 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   23:02:47  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-17   23:02:47  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=34
+2026-12-17   23:02:47  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=21837 stage=1 candidates=0
+2026-12-17   23:02:47  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:07:25  host  map=Fishing Retreat!  POOL_DEPOSIT revision=35 steam=76561197961454165 name=Medi0cr3 item=pool amount=5000.00 balance=15400.00
+2026-12-17   23:07:28  host  map=Fishing Retreat!  RENT revision=36 steam=76561197961454165 name=Medi0cr3 item=hauler amount=5000.00 balance=15400.00
+2026-12-17   23:07:47  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-17   23:07:59  host  map=Fishing Retreat!  DISPATCH revision=37 steam=76561197961454165 name=Medi0cr3 item=36/ amount=0.00 balance=15400.00
+2026-12-17   23:08:00  host  map=Fishing Retreat!  SPAWN_RENTAL revision=38 rental=36 ticks=648000 instance=hauler_mm_21837_37
+2026-12-17   23:08:10  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_mm_21837_37 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-17   23:08:45  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:08:47  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_mm_21837_37 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-17   23:08:57  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-17   23:08:57  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-17   23:09:05  host  map=Fishing Retreat!  SESSION_END revision=39
+2026-12-17   23:09:34  host  map=  MAP_OPEN version=0.2.38 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   23:09:34  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-17   23:09:34  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=39
+2026-12-17   23:09:34  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=21837 stage=1 candidates=0
+2026-12-17   23:09:34  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:09:38  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_mm_21837_37 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-17   23:09:40  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:09:43  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_mm_21837_37 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-17   23:09:47  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:09:52  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_mm_21837_37 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-17   23:09:55  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:10:30  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_mm_21837_37 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-17   23:10:34  host  map=Fishing Retreat!  RENTAL_TIME revision=40 rental=36 ticks=640981 instance=
+2026-12-17   23:11:34  host  map=Fishing Retreat!  RENTAL_TIME revision=41 rental=36 ticks=637381 instance=
+2026-12-17   23:12:07  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:12:34  host  map=Fishing Retreat!  RENTAL_TIME revision=42 rental=36 ticks=633781 instance=
+2026-12-17   23:13:34  host  map=Fishing Retreat!  RENTAL_TIME revision=43 rental=36 ticks=630181 instance=
+2026-12-17   23:14:34  host  map=Fishing Retreat!  RENTAL_TIME revision=44 rental=36 ticks=626581 instance=
+2026-12-17   23:14:34  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-17   23:14:41  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-17   23:14:41  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-17   23:14:49  host  map=Fishing Retreat!  SESSION_END revision=45
+2026-12-17   23:32:27  host  map=  MAP_OPEN version=0.2.39 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   23:32:27  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-17   23:32:27  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=24
+2026-12-17   23:32:27  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=89690 stage=1 candidates=2
+2026-12-17   23:32:27  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-17   23:32:27  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-17   23:32:27  host  map=Fishing Retreat!  OBJECTIVES revision=25 done=0 total=7 eligible=0
+2026-12-17   23:33:10  host  map=Fishing Retreat!  POOL_DEPOSIT revision=26 steam=76561197961454165 name=Medi0cr3 item=pool amount=5000.00 balance=15400.00
+2026-12-17   23:33:14  host  map=Fishing Retreat!  RENT revision=27 steam=76561197961454165 name=Medi0cr3 item=hauler amount=5000.00 balance=15400.00
+2026-12-17   23:36:31  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-17   23:36:31  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-17   23:36:39  host  map=Fishing Retreat!  SESSION_END revision=27
+2026-12-17   23:45:11  host  map=  MAP_OPEN version=0.2.40 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-17   23:45:11  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-17   23:45:11  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=27
+2026-12-17   23:45:12  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=56732 stage=1 candidates=2
+2026-12-17   23:45:12  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-17   23:45:12  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-17   23:45:12  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:45:12  host  map=Fishing Retreat!  OBJECTIVES revision=28 done=0 total=7 eligible=0
+2026-12-17   23:46:56  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-17   23:46:56  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-17   23:46:56  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:47:13  host  map=Fishing Retreat!  POOL_DEPOSIT revision=29 steam=76561197961454165 name=Medi0cr3 item=pool amount=4000.00 balance=16400.00
+2026-12-17   23:47:26  host  map=Fishing Retreat!  RENT revision=30 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=4000.00 balance=16400.00
+2026-12-17   23:47:45  host  map=Fishing Retreat!  DISPATCH revision=31 steam=76561197961454165 name=Medi0cr3 item=30/ amount=0.00 balance=16400.00
+2026-12-17   23:47:45  host  map=Fishing Retreat!  SPAWN_RENTAL revision=32 rental=30 ticks=648000 instance=large_loader_9567320000031
+2026-12-17   23:48:04  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-17   23:48:05  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.40 guest=0.2.38
+2026-12-17   23:48:24  host  map=Fishing Retreat!  VERSION_OK slot=1 steam=76561198302340328 kick=sent
+2026-12-17   23:48:24  host  map=Fishing Retreat!  DISCONNECTED slot=1 steam=76561198302340328
+2026-12-17   23:48:37  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9567320000031 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-17   23:48:45  host  map=Fishing Retreat!  RENTAL_TIME revision=33 rental=30 ticks=644400 instance=
+2026-12-17   23:48:57  host  map=Fishing Retreat!  RESCUE_START revision=34 steam=76561197961454165 vehicle=large_loader_9567320000031 cause=tipped seconds=900 deadline=1797577437
+2026-12-17   23:49:06  host  map=Fishing Retreat!  RECOVERY_PROMPT incident=34 vehicle=large_loader_9567320000031 action=respawn
+2026-12-17   23:49:06  host  map=Fishing Retreat!  RESPAWN_DIALOG vehicle=large_loader_9567320000031 result=replaced mode=1
+2026-12-17   23:49:09  host  map=Fishing Retreat!  RESCUE_CHARGE revision=35 steam=76561197961454165 vehicle=large_loader_9567320000031 reason=respawn amount=10000.00 balance=6400.00
+2026-12-17   23:49:09  host  map=Fishing Retreat!  RECOVERY_SETTLED incident=34 vehicle=large_loader_9567320000031 action=respawn resume=1
+2026-12-17   23:49:09  host  map=Fishing Retreat!  RESPAWN_DIALOG vehicle=large_loader_9567320000031 result=confirmed
+2026-12-17   23:49:09  host  map=Fishing Retreat!  RESCUE_CLEARED revision=36 steam=76561197961454165 name=Medi0cr3 item=large_loader_9567320000031 amount=0.00 balance=6400.00
+2026-12-17   23:49:12  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-17   23:49:19  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-17   23:49:19  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-17   23:49:27  host  map=Fishing Retreat!  SESSION_END revision=37
+2026-12-18   00:02:30  host  map=  MAP_OPEN version=0.2.41 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   00:02:31  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   00:02:31  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=24
+2026-12-18   00:02:31  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=64024 stage=1 candidates=2
+2026-12-18   00:02:31  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-18   00:02:31  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-18   00:02:31  host  map=Fishing Retreat!  OBJECTIVES revision=25 done=0 total=7 eligible=0
+2026-12-18   00:03:14  host  map=Fishing Retreat!  POOL_DEPOSIT revision=26 steam=76561197961454165 name=Medi0cr3 item=pool amount=4000.00 balance=16400.00
+2026-12-18   00:03:17  host  map=Fishing Retreat!  RENT revision=27 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=4000.00 balance=16400.00
+2026-12-18   00:04:10  host  map=Fishing Retreat!  DISPATCH revision=28 steam=76561197961454165 name=Medi0cr3 item=27/large_bucket amount=0.00 balance=16400.00
+2026-12-18   00:04:10  host  map=Fishing Retreat!  RENTAL_READY id=27 model=large_loader tool=large_bucket tilt=0
+2026-12-18   00:04:10  host  map=Fishing Retreat!  SPAWN_RENTAL revision=29 rental=27 ticks=648000 instance=large_loader_9640240000028
+2026-12-18   00:04:55  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   00:04:55  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   00:05:03  host  map=Fishing Retreat!  SESSION_END revision=30
+2026-12-18   00:27:28  host  map=  MAP_OPEN version=0.2.42 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   00:27:28  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   00:27:28  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=27
+2026-12-18   00:27:28  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=51338 stage=1 candidates=2
+2026-12-18   00:27:28  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-18   00:27:28  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-18   00:27:28  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   00:27:28  host  map=Fishing Retreat!  OBJECTIVES revision=28 done=0 total=7 eligible=0
+2026-12-18   00:28:22  host  map=Fishing Retreat!  POOL_DEPOSIT revision=29 steam=76561197961454165 name=Medi0cr3 item=pool amount=4000.00 balance=16400.00
+2026-12-18   00:28:37  host  map=Fishing Retreat!  RENT revision=30 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=4000.00 balance=16400.00
+2026-12-18   00:28:49  host  map=Fishing Retreat!  DISPATCH revision=31 steam=76561197961454165 name=Medi0cr3 item=30/large_bucket amount=0.00 balance=16400.00
+2026-12-18   00:28:49  host  map=Fishing Retreat!  RENTAL_READY id=30 model=large_loader tool=large_bucket tilt=0
+2026-12-18   00:28:49  host  map=Fishing Retreat!  SPAWN_RENTAL revision=32 rental=30 ticks=648000 instance=large_loader_9513380000031
+2026-12-18   00:28:56  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9513380000031 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-18   00:29:29  host  map=Fishing Retreat!  RESCUE_START revision=33 steam=76561197961454165 vehicle=large_loader_9513380000031 cause=stuck seconds=900 deadline=1797579884
+2026-12-18   00:29:31  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   00:29:37  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9513380000031 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-18   00:29:42  host  map=Fishing Retreat!  RESCUE_CLEARED revision=34 steam=76561197961454165 name=Medi0cr3 item=large_loader_9513380000031 amount=0.00 balance=16400.00
+2026-12-18   00:29:49  host  map=Fishing Retreat!  RENTAL_TIME revision=35 rental=30 ticks=644400 instance=
+2026-12-18   00:30:49  host  map=Fishing Retreat!  RENTAL_TIME revision=36 rental=30 ticks=640800 instance=
+2026-12-18   00:31:49  host  map=Fishing Retreat!  RENTAL_TIME revision=37 rental=30 ticks=637200 instance=
+2026-12-18   00:32:29  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   00:32:29  host  map=Fishing Retreat!  RENTAL_TIME revision=38 rental=30 ticks=634853 instance=
+2026-12-18   00:32:38  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   00:33:29  host  map=Fishing Retreat!  RENTAL_TIME revision=39 rental=30 ticks=631253 instance=
+2026-12-18   00:34:29  host  map=Fishing Retreat!  RENTAL_TIME revision=40 rental=30 ticks=627653 instance=
+2026-12-18   00:35:29  host  map=Fishing Retreat!  RENTAL_TIME revision=41 rental=30 ticks=624053 instance=
+2026-12-18   00:35:31  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   00:35:31  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   00:35:42  host  map=Fishing Retreat!  SESSION_END revision=42
+2026-12-18   00:53:41  host  map=  MAP_OPEN version=0.2.43 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   00:53:41  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=7 armed=1
+2026-12-18   00:53:41  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=32
+2026-12-18   00:53:41  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=62271 stage=1 candidates=2
+2026-12-18   00:53:41  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-18   00:53:41  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-18   00:53:41  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   00:53:41  host  map=Fishing Retreat!  OBJECTIVES revision=33 done=0 total=7 eligible=0
+2026-12-18   00:54:28  host  map=Fishing Retreat!  POOL_DEPOSIT revision=34 steam=76561197961454165 name=Medi0cr3 item=pool amount=4000.00 balance=16400.00
+2026-12-18   00:54:53  host  map=Fishing Retreat!  RENT revision=35 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=4000.00 balance=16400.00
+2026-12-18   00:55:01  host  map=Fishing Retreat!  DISPATCH revision=36 steam=76561197961454165 name=Medi0cr3 item=35/large_bucket amount=0.00 balance=16400.00
+2026-12-18   00:55:01  host  map=Fishing Retreat!  RENTAL_READY id=35 model=large_loader tool=large_bucket tilt=0
+2026-12-18   00:55:01  host  map=Fishing Retreat!  SPAWN_RENTAL revision=37 rental=35 ticks=648000 instance=large_loader_9622710000036
+2026-12-18   00:55:08  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=38 rental=134420951104186081 ticks=647558 instance=35/large_loader_9622710000036
+2026-12-18   00:55:08  host  map=Fishing Retreat!  RETURNED revision=39 rental=1 ticks=0 instance=
+2026-12-18   00:55:15  host  map=Fishing Retreat!  DISPATCH revision=40 steam=76561197961454165 name=Medi0cr3 item=35/large_bucket amount=0.00 balance=16400.00
+2026-12-18   00:55:15  host  map=Fishing Retreat!  RENTAL_READY id=35 model=large_loader tool=large_bucket tilt=0
+2026-12-18   00:55:15  host  map=Fishing Retreat!  SPAWN_RENTAL revision=41 rental=35 ticks=647558 instance=large_loader_9622710000040
+2026-12-18   00:56:15  host  map=Fishing Retreat!  RENTAL_TIME revision=42 rental=35 ticks=643958 instance=
+2026-12-18   00:57:15  host  map=Fishing Retreat!  RENTAL_TIME revision=43 rental=35 ticks=640358 instance=
+2026-12-18   00:57:31  host  map=Fishing Retreat!  POOL_DEPOSIT revision=44 steam=76561197961454165 name=Medi0cr3 item=pool amount=3000.00 balance=13400.00
+2026-12-18   00:57:33  host  map=Fishing Retreat!  RENT revision=45 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=3000.00 balance=13400.00
+2026-12-18   00:57:41  host  map=Fishing Retreat!  DISPATCH revision=46 steam=76561197961454165 name=Medi0cr3 item=45/large_bucket amount=0.00 balance=13400.00
+2026-12-18   00:57:41  host  map=Fishing Retreat!  RENTAL_READY id=45 model=large_loader tool=large_bucket tilt=0
+2026-12-18   00:57:41  host  map=Fishing Retreat!  SPAWN_RENTAL revision=47 rental=45 ticks=648000 instance=large_loader_9622710000046
+2026-12-18   00:58:15  host  map=Fishing Retreat!  RENTAL_TIME revision=48 rental=35 ticks=636758 instance=
+2026-12-18   00:58:21  host  map=Fishing Retreat!  POOL_DEPOSIT revision=49 steam=76561197961454165 name=Medi0cr3 item=pool amount=3000.00 balance=10400.00
+2026-12-18   00:58:25  host  map=Fishing Retreat!  RENT revision=50 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=3000.00 balance=10400.00
+2026-12-18   00:58:34  host  map=Fishing Retreat!  DISPATCH revision=51 steam=76561197961454165 name=Medi0cr3 item=50/large_bucket amount=0.00 balance=10400.00
+2026-12-18   00:58:34  host  map=Fishing Retreat!  RENTAL_READY id=50 model=large_loader tool=large_bucket tilt=0
+2026-12-18   00:58:34  host  map=Fishing Retreat!  SPAWN_RENTAL revision=52 rental=50 ticks=648000 instance=large_loader_9622710000051
+2026-12-18   00:58:41  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   00:58:41  host  map=Fishing Retreat!  RENTAL_TIME revision=53 rental=35 ticks=635210 instance=
+2026-12-18   00:58:41  host  map=Fishing Retreat!  RENTAL_TIME revision=54 rental=45 ticks=644416 instance=
+2026-12-18   00:58:41  host  map=Fishing Retreat!  RENTAL_TIME revision=55 rental=50 ticks=647601 instance=
+2026-12-18   00:59:41  host  map=Fishing Retreat!  RENTAL_TIME revision=56 rental=35 ticks=631610 instance=
+2026-12-18   00:59:41  host  map=Fishing Retreat!  RENTAL_TIME revision=57 rental=45 ticks=640816 instance=
+2026-12-18   00:59:41  host  map=Fishing Retreat!  RENTAL_TIME revision=58 rental=50 ticks=644001 instance=
+2026-12-18   01:00:41  host  map=Fishing Retreat!  RENTAL_TIME revision=59 rental=35 ticks=628010 instance=
+2026-12-18   01:00:41  host  map=Fishing Retreat!  RENTAL_TIME revision=60 rental=45 ticks=637216 instance=
+2026-12-18   01:00:41  host  map=Fishing Retreat!  RENTAL_TIME revision=61 rental=50 ticks=640401 instance=
+2026-12-18   01:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=62 rental=35 ticks=624410 instance=
+2026-12-18   01:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=63 rental=45 ticks=633616 instance=
+2026-12-18   01:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=64 rental=50 ticks=636801 instance=
+2026-12-18   01:02:19  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=65 rental=134420951104186089 ticks=631329 instance=45/large_loader_9622710000046
+2026-12-18   01:02:19  host  map=Fishing Retreat!  RETURNED revision=66 rental=2 ticks=0 instance=
+2026-12-18   01:02:20  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=67 rental=134420951104186090 ticks=622077 instance=35/large_loader_9622710000040
+2026-12-18   01:02:20  host  map=Fishing Retreat!  RETURNED revision=68 rental=3 ticks=0 instance=
+2026-12-18   01:02:21  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=69 rental=134420951104186091 ticks=634411 instance=50/large_loader_9622710000051
+2026-12-18   01:02:21  host  map=Fishing Retreat!  RETURNED revision=70 rental=4 ticks=0 instance=
+2026-12-18   01:02:45  host  map=Fishing Retreat!  DISPATCH revision=71 steam=76561197961454165 name=Medi0cr3 item=35/large_bucket amount=0.00 balance=10400.00
+2026-12-18   01:02:45  host  map=Fishing Retreat!  RENTAL_READY id=35 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:02:45  host  map=Fishing Retreat!  SPAWN_RENTAL revision=72 rental=35 ticks=622077 instance=large_loader_9622710000071
+2026-12-18   01:02:56  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=73 rental=134420951104186093 ticks=621453 instance=35/large_loader_9622710000071
+2026-12-18   01:02:56  host  map=Fishing Retreat!  RETURNED revision=74 rental=5 ticks=0 instance=
+2026-12-18   01:03:41  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   01:05:41  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   01:05:41  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   01:05:49  host  map=Fishing Retreat!  SESSION_END revision=74
+2026-12-18   01:16:15  host  map=  MAP_OPEN version=0.2.44 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   01:16:15  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=7 armed=1
+2026-12-18   01:16:15  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=74
+2026-12-18   01:16:15  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=62271 stage=1 candidates=0
+2026-12-18   01:16:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:16:46  host  map=Fishing Retreat!  DISPATCH revision=75 steam=76561197961454165 name=Medi0cr3 item=35/large_bucket amount=0.00 balance=10400.00
+2026-12-18   01:16:46  host  map=Fishing Retreat!  RENTAL_READY id=35 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:16:46  host  map=Fishing Retreat!  SPAWN_RENTAL revision=76 rental=35 ticks=621453 instance=large_loader_9622710000075
+2026-12-18   01:16:49  host  map=Fishing Retreat!  DISPATCH revision=77 steam=76561197961454165 name=Medi0cr3 item=45/large_bucket amount=0.00 balance=10400.00
+2026-12-18   01:16:49  host  map=Fishing Retreat!  RENTAL_READY id=45 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:16:49  host  map=Fishing Retreat!  SPAWN_RENTAL revision=78 rental=45 ticks=631329 instance=large_loader_9622710000077
+2026-12-18   01:16:50  host  map=Fishing Retreat!  DISPATCH revision=79 steam=76561197961454165 name=Medi0cr3 item=50/large_bucket amount=0.00 balance=10400.00
+2026-12-18   01:16:50  host  map=Fishing Retreat!  RENTAL_READY id=50 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:16:50  host  map=Fishing Retreat!  SPAWN_RENTAL revision=80 rental=50 ticks=634411 instance=large_loader_9622710000079
+2026-12-18   01:17:46  host  map=Fishing Retreat!  RENTAL_TIME revision=81 rental=35 ticks=617853 instance=
+2026-12-18   01:17:49  host  map=Fishing Retreat!  RENTAL_TIME revision=82 rental=45 ticks=627729 instance=
+2026-12-18   01:17:50  host  map=Fishing Retreat!  RENTAL_TIME revision=83 rental=50 ticks=630811 instance=
+2026-12-18   01:18:46  host  map=Fishing Retreat!  RENTAL_TIME revision=84 rental=35 ticks=614253 instance=
+2026-12-18   01:18:49  host  map=Fishing Retreat!  RENTAL_TIME revision=85 rental=45 ticks=624129 instance=
+2026-12-18   01:18:50  host  map=Fishing Retreat!  RENTAL_TIME revision=86 rental=50 ticks=627211 instance=
+2026-12-18   01:19:14  host  map=Fishing Retreat!  POOL_DEPOSIT revision=87 steam=76561197961454165 name=Medi0cr3 item=pool amount=1925.00 balance=8475.00
+2026-12-18   01:19:30  host  map=Fishing Retreat!  POOL_DEPOSIT revision=88 steam=76561197961454165 name=Medi0cr3 item=pool amount=5.00 balance=8470.00
+2026-12-18   01:19:46  host  map=Fishing Retreat!  RENTAL_TIME revision=89 rental=35 ticks=610653 instance=
+2026-12-18   01:19:49  host  map=Fishing Retreat!  RENTAL_TIME revision=90 rental=45 ticks=620529 instance=
+2026-12-18   01:19:50  host  map=Fishing Retreat!  RENTAL_TIME revision=91 rental=50 ticks=623611 instance=
+2026-12-18   01:20:06  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-18   01:20:06  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   01:20:06  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:20:47  host  map=Fishing Retreat!  RENTAL_TIME revision=92 rental=35 ticks=607053 instance=
+2026-12-18   01:20:49  host  map=Fishing Retreat!  RENTAL_TIME revision=93 rental=45 ticks=616929 instance=
+2026-12-18   01:20:51  host  map=Fishing Retreat!  RENTAL_TIME revision=94 rental=50 ticks=620011 instance=
+2026-12-18   01:21:12  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   01:21:13  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.44 guest=0.2.44
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=0 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=3 armed=1 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=4 armed=0 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=5 armed=1 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=6 armed=0 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=7 armed=1 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  F10 TX guest slot 1 revision 9 block (submitted)
+2026-12-18   01:21:13  host  map=Fishing Retreat!  JOIN revision=95 steam=76561198302340328 name=Saurus item= amount=20400.00 balance=20400.00
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=9
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=34 last=36 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=37 last=39 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=40 last=42 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=43 last=45 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=46 last=48 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=49 last=51 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=52 last=54 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=55 last=57 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=58 last=60 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=61 last=63 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=64 last=66 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=67 last=69 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=70 last=72 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=73 last=75 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=76 last=78 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=79 last=81 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=82 last=84 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=85 last=87 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=88 last=90 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=91 last=93 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=94 last=95 submitted
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=93
+2026-12-18   01:21:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=94 last=95 submitted
+2026-12-18   01:21:15  host  map=Fishing Retreat!  SYSTEM_ACK slot=1 steam=76561198302340328 revision=7 armed=1
+2026-12-18   01:21:15  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=95
+2026-12-18   01:21:15  host  map=Fishing Retreat!  F10 ACK guest slot 1 revision 9 blocked
+2026-12-18   01:21:15  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   01:21:15  host  map=Fishing Retreat!  RENTAL_TIME revision=96 rental=35 ticks=605336 instance=
+2026-12-18   01:21:15  host  map=Fishing Retreat!  RENTAL_TIME revision=97 rental=45 ticks=615371 instance=
+2026-12-18   01:21:15  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=96 last=97 submitted
+2026-12-18   01:21:15  host  map=Fishing Retreat!  RENTAL_TIME revision=98 rental=50 ticks=618532 instance=
+2026-12-18   01:21:15  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=98 last=98 submitted
+2026-12-18   01:21:17  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=98
+2026-12-18   01:21:32  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=99 rental=134416734917843586 ticks=617556 instance=50/large_loader_9622710000079
+2026-12-18   01:21:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=99 last=99 submitted
+2026-12-18   01:21:32  host  map=Fishing Retreat!  RETURNED revision=100 rental=6 ticks=0 instance=
+2026-12-18   01:21:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=100 last=100 submitted
+2026-12-18   01:21:32  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=100
+2026-12-18   01:21:32  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=101 rental=134416734917843587 ticks=614359 instance=45/large_loader_9622710000077
+2026-12-18   01:21:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=101 last=101 submitted
+2026-12-18   01:21:32  host  map=Fishing Retreat!  RETURNED revision=102 rental=7 ticks=0 instance=
+2026-12-18   01:21:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=102 last=102 submitted
+2026-12-18   01:21:33  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=102
+2026-12-18   01:21:33  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=103 rental=134416734917843588 ticks=604281 instance=35/large_loader_9622710000075
+2026-12-18   01:21:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=103 last=103 submitted
+2026-12-18   01:21:33  host  map=Fishing Retreat!  RETURNED revision=104 rental=8 ticks=0 instance=
+2026-12-18   01:21:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=104 last=104 submitted
+2026-12-18   01:21:35  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=104
+2026-12-18   01:22:05  host  map=Fishing Retreat!  POOL_DEPOSIT revision=105 steam=76561198302340328 name=Saurus item=pool amount=11000.00 balance=9400.00
+2026-12-18   01:22:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=105 last=105 submitted
+2026-12-18   01:22:07  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=105
+2026-12-18   01:22:17  host  map=Fishing Retreat!  RENT revision=106 steam=76561198302340328 name=Saurus item=excavator amount=11000.00 balance=9400.00
+2026-12-18   01:22:17  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=106 last=106 submitted
+2026-12-18   01:22:19  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=106
+2026-12-18   01:22:32  host  map=Fishing Retreat!  RENTAL_TIME revision=107 rental=50 ticks=613956 instance=
+2026-12-18   01:22:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=107 last=107 submitted
+2026-12-18   01:22:32  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=107
+2026-12-18   01:22:32  host  map=Fishing Retreat!  RENTAL_TIME revision=108 rental=45 ticks=610759 instance=
+2026-12-18   01:22:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=108 last=108 submitted
+2026-12-18   01:22:33  host  map=Fishing Retreat!  RENTAL_TIME revision=109 rental=35 ticks=600681 instance=
+2026-12-18   01:22:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=109 last=109 submitted
+2026-12-18   01:22:34  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=109
+2026-12-18   01:22:40  host  map=Fishing Retreat!  POOL_DEPOSIT revision=110 steam=76561198302340328 name=Saurus item=pool amount=1000.00 balance=8400.00
+2026-12-18   01:22:40  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=110 last=110 submitted
+2026-12-18   01:22:42  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=110
+2026-12-18   01:23:03  host  map=Fishing Retreat!  RENT_ATTACHMENT revision=111 steam=76561198302340328 name=Saurus item=106/planing_bucket amount=2117.50 balance=8400.00
+2026-12-18   01:23:03  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=111 last=111 submitted
+2026-12-18   01:23:05  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=111
+2026-12-18   01:23:18  host  map=Fishing Retreat!  DISPATCH revision=112 steam=76561198302340328 name=Saurus item=106/planing_bucket amount=0.00 balance=8400.00
+2026-12-18   01:23:18  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=112 last=112 submitted
+2026-12-18   01:23:19  host  map=Fishing Retreat!  RENTAL_READY id=106 model=excavator tool=planing_bucket tilt=0
+2026-12-18   01:23:19  host  map=Fishing Retreat!  SPAWN_RENTAL revision=113 rental=106 ticks=648000 instance=excavator_9622710000112
+2026-12-18   01:23:19  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=113 last=113 submitted
+2026-12-18   01:23:20  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=113
+2026-12-18   01:23:25  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=excavator_9622710000112 pose=unknown up=nan engine=ok position=unknown kg=27500
+2026-12-18   01:23:32  host  map=Fishing Retreat!  RENTAL_TIME revision=114 rental=50 ticks=610356 instance=
+2026-12-18   01:23:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=114 last=114 submitted
+2026-12-18   01:23:32  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:23:32  host  map=Fishing Retreat!  RENTAL_TIME revision=115 rental=45 ticks=607159 instance=
+2026-12-18   01:23:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=115 last=115 submitted
+2026-12-18   01:23:33  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=115
+2026-12-18   01:23:33  host  map=Fishing Retreat!  RENTAL_TIME revision=116 rental=35 ticks=597081 instance=
+2026-12-18   01:23:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=116 last=116 submitted
+2026-12-18   01:23:35  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=116
+2026-12-18   01:24:19  host  map=Fishing Retreat!  RENTAL_TIME revision=117 rental=106 ticks=644400 instance=
+2026-12-18   01:24:19  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=117 last=117 submitted
+2026-12-18   01:24:20  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=117
+2026-12-18   01:24:32  host  map=Fishing Retreat!  RENTAL_TIME revision=118 rental=50 ticks=606756 instance=
+2026-12-18   01:24:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=118 last=118 submitted
+2026-12-18   01:24:32  host  map=Fishing Retreat!  RENTAL_TIME revision=119 rental=45 ticks=603559 instance=
+2026-12-18   01:24:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=119 last=119 submitted
+2026-12-18   01:24:33  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=119
+2026-12-18   01:24:33  host  map=Fishing Retreat!  RENTAL_TIME revision=120 rental=35 ticks=593481 instance=
+2026-12-18   01:24:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=120 last=120 submitted
+2026-12-18   01:24:34  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=120
+2026-12-18   01:25:19  host  map=Fishing Retreat!  RENTAL_TIME revision=121 rental=106 ticks=640800 instance=
+2026-12-18   01:25:19  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=121 last=121 submitted
+2026-12-18   01:25:20  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=121
+2026-12-18   01:25:32  host  map=Fishing Retreat!  RENTAL_TIME revision=122 rental=50 ticks=603156 instance=
+2026-12-18   01:25:32  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=122 last=122 submitted
+2026-12-18   01:25:32  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=122
+2026-12-18   01:25:33  host  map=Fishing Retreat!  RENTAL_TIME revision=123 rental=45 ticks=599959 instance=
+2026-12-18   01:25:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=123 last=123 submitted
+2026-12-18   01:25:33  host  map=Fishing Retreat!  RENTAL_TIME revision=124 rental=35 ticks=589881 instance=
+2026-12-18   01:25:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=124 last=124 submitted
+2026-12-18   01:25:34  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=124
+2026-12-18   01:26:07  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=125 rental=134420956437602805 ticks=637879 instance=106/excavator_9622710000112
+2026-12-18   01:26:07  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=125 last=125 submitted
+2026-12-18   01:26:07  host  map=Fishing Retreat!  RETURNED revision=126 rental=9 ticks=0 instance=
+2026-12-18   01:26:07  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=126 last=126 submitted
+2026-12-18   01:26:09  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=126
+2026-12-18   01:26:13  host  map=Fishing Retreat!  DISPATCH revision=127 steam=76561197961454165 name=Medi0cr3 item=106/planing_bucket amount=0.00 balance=8470.00
+2026-12-18   01:26:13  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=127 last=127 submitted
+2026-12-18   01:26:13  host  map=Fishing Retreat!  RENTAL_READY id=106 model=excavator tool=planing_bucket tilt=0
+2026-12-18   01:26:14  host  map=Fishing Retreat!  SPAWN_RENTAL revision=128 rental=106 ticks=637514 instance=excavator_9622710000127
+2026-12-18   01:26:14  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=128 last=128 submitted
+2026-12-18   01:26:14  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=128
+2026-12-18   01:26:16  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   01:26:16  host  map=Fishing Retreat!  RENTAL_TIME revision=129 rental=35 ticks=587336 instance=
+2026-12-18   01:26:16  host  map=Fishing Retreat!  RENTAL_TIME revision=130 rental=45 ticks=597371 instance=
+2026-12-18   01:26:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=129 last=130 submitted
+2026-12-18   01:26:16  host  map=Fishing Retreat!  RENTAL_TIME revision=131 rental=50 ticks=600532 instance=
+2026-12-18   01:26:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=131 last=131 submitted
+2026-12-18   01:26:16  host  map=Fishing Retreat!  RENTAL_TIME revision=132 rental=106 ticks=637383 instance=
+2026-12-18   01:26:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=132 last=132 submitted
+2026-12-18   01:26:16  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=132
+2026-12-18   01:27:16  host  map=Fishing Retreat!  RENTAL_TIME revision=133 rental=35 ticks=583736 instance=
+2026-12-18   01:27:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=133 last=133 submitted
+2026-12-18   01:27:16  host  map=Fishing Retreat!  RENTAL_TIME revision=134 rental=45 ticks=593771 instance=
+2026-12-18   01:27:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=134 last=134 submitted
+2026-12-18   01:27:16  host  map=Fishing Retreat!  RENTAL_TIME revision=135 rental=50 ticks=596932 instance=
+2026-12-18   01:27:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=135 last=135 submitted
+2026-12-18   01:27:16  host  map=Fishing Retreat!  RENTAL_TIME revision=136 rental=106 ticks=633783 instance=
+2026-12-18   01:27:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=136 last=136 submitted
+2026-12-18   01:27:16  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=136
+2026-12-18   01:28:16  host  map=Fishing Retreat!  RENTAL_TIME revision=137 rental=35 ticks=580136 instance=
+2026-12-18   01:28:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=137 last=137 submitted
+2026-12-18   01:28:16  host  map=Fishing Retreat!  RENTAL_TIME revision=138 rental=45 ticks=590171 instance=
+2026-12-18   01:28:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=138 last=138 submitted
+2026-12-18   01:28:16  host  map=Fishing Retreat!  RENTAL_TIME revision=139 rental=50 ticks=593332 instance=
+2026-12-18   01:28:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=139 last=139 submitted
+2026-12-18   01:28:16  host  map=Fishing Retreat!  RENTAL_TIME revision=140 rental=106 ticks=630183 instance=
+2026-12-18   01:28:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=140 last=140 submitted
+2026-12-18   01:28:17  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=140
+2026-12-18   01:29:16  host  map=Fishing Retreat!  RENTAL_TIME revision=141 rental=35 ticks=576536 instance=
+2026-12-18   01:29:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=141 last=141 submitted
+2026-12-18   01:29:16  host  map=Fishing Retreat!  RENTAL_TIME revision=142 rental=45 ticks=586571 instance=
+2026-12-18   01:29:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=142 last=142 submitted
+2026-12-18   01:29:16  host  map=Fishing Retreat!  RENTAL_TIME revision=143 rental=50 ticks=589732 instance=
+2026-12-18   01:29:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=143 last=143 submitted
+2026-12-18   01:29:16  host  map=Fishing Retreat!  RENTAL_TIME revision=144 rental=106 ticks=626583 instance=
+2026-12-18   01:29:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=144 last=144 submitted
+2026-12-18   01:29:17  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=144
+2026-12-18   01:30:16  host  map=Fishing Retreat!  RENTAL_TIME revision=145 rental=35 ticks=572936 instance=
+2026-12-18   01:30:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=145 last=145 submitted
+2026-12-18   01:30:16  host  map=Fishing Retreat!  RENTAL_TIME revision=146 rental=45 ticks=582971 instance=
+2026-12-18   01:30:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=146 last=146 submitted
+2026-12-18   01:30:16  host  map=Fishing Retreat!  RENTAL_TIME revision=147 rental=50 ticks=586132 instance=
+2026-12-18   01:30:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=147 last=147 submitted
+2026-12-18   01:30:16  host  map=Fishing Retreat!  RENTAL_TIME revision=148 rental=106 ticks=622983 instance=
+2026-12-18   01:30:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=148 last=148 submitted
+2026-12-18   01:30:17  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=148
+2026-12-18   01:31:16  host  map=Fishing Retreat!  RENTAL_TIME revision=149 rental=35 ticks=569336 instance=
+2026-12-18   01:31:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=149 last=149 submitted
+2026-12-18   01:31:16  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   01:31:16  host  map=Fishing Retreat!  RENTAL_TIME revision=150 rental=45 ticks=579371 instance=
+2026-12-18   01:31:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=150 last=150 submitted
+2026-12-18   01:31:16  host  map=Fishing Retreat!  RENTAL_TIME revision=151 rental=50 ticks=582532 instance=
+2026-12-18   01:31:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=151 last=151 submitted
+2026-12-18   01:31:16  host  map=Fishing Retreat!  RENTAL_TIME revision=152 rental=106 ticks=619383 instance=
+2026-12-18   01:31:16  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=152 last=152 submitted
+2026-12-18   01:31:17  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=152
+2026-12-18   01:31:44  host  map=Fishing Retreat!  DISCONNECTED slot=1 steam=76561198302340328
+2026-12-18   01:31:56  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   01:31:56  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   01:32:04  host  map=Fishing Retreat!  SESSION_END revision=156
+2026-12-18   01:48:01  host  map=  MAP_OPEN version=0.2.46 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   01:48:01  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   01:48:01  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=27
+2026-12-18   01:48:01  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=2
+2026-12-18   01:48:01  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-18   01:48:01  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-18   01:48:01  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:48:01  host  map=Fishing Retreat!  OBJECTIVES revision=28 done=0 total=7 eligible=0
+2026-12-18   01:48:58  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-18   01:48:58  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   01:48:58  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:50:04  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   01:50:05  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.46 guest=0.2.46
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=1 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  F10 TX guest slot 1 revision 6 block (submitted)
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  JOIN revision=29 steam=76561198302340328 name=Saurus item= amount=20400.00 balance=20400.00
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=28 last=29 submitted
+2026-12-18   01:50:05  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=29
+2026-12-18   01:50:07  host  map=Fishing Retreat!  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=1
+2026-12-18   01:50:07  host  map=Fishing Retreat!  F10 ACK guest slot 1 revision 6 blocked
+2026-12-18   01:50:22  host  map=Fishing Retreat!  POOL_DEPOSIT revision=30 steam=76561197961454165 name=Medi0cr3 item=pool amount=4400.00 balance=16000.00
+2026-12-18   01:50:22  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=30 last=30 submitted
+2026-12-18   01:50:23  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=30
+2026-12-18   01:50:29  host  map=Fishing Retreat!  POOL_DEPOSIT revision=31 steam=76561197961454165 name=Medi0cr3 item=pool amount=8000.00 balance=8000.00
+2026-12-18   01:50:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=31 last=31 submitted
+2026-12-18   01:50:30  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=31
+2026-12-18   01:50:38  host  map=Fishing Retreat!  RENT revision=32 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=4400.00 balance=8000.00
+2026-12-18   01:50:38  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=32 last=32 submitted
+2026-12-18   01:50:40  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=32
+2026-12-18   01:50:41  host  map=Fishing Retreat!  RENT revision=33 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=3300.00 balance=8000.00
+2026-12-18   01:50:41  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=33 last=33 submitted
+2026-12-18   01:50:41  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=33
+2026-12-18   01:50:42  host  map=Fishing Retreat!  RENT revision=34 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=3300.00 balance=8000.00
+2026-12-18   01:50:42  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=34 last=34 submitted
+2026-12-18   01:50:43  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=34
+2026-12-18   01:50:45  host  map=Fishing Retreat!  DISPATCH revision=35 steam=76561197961454165 name=Medi0cr3 item=32/large_bucket amount=0.00 balance=8000.00
+2026-12-18   01:50:45  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=35 last=35 submitted
+2026-12-18   01:50:45  host  map=Fishing Retreat!  RENTAL_READY id=32 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:50:45  host  map=Fishing Retreat!  SPAWN_RENTAL revision=36 rental=32 ticks=648000 instance=large_loader_9138070000035
+2026-12-18   01:50:45  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=36 last=36 submitted
+2026-12-18   01:50:47  host  map=Fishing Retreat!  DISPATCH revision=37 steam=76561197961454165 name=Medi0cr3 item=33/large_bucket amount=0.00 balance=8000.00
+2026-12-18   01:50:47  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=37 last=37 submitted
+2026-12-18   01:50:47  host  map=Fishing Retreat!  RENTAL_READY id=33 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:50:47  host  map=Fishing Retreat!  SPAWN_RENTAL revision=38 rental=33 ticks=648000 instance=large_loader_9138070000037
+2026-12-18   01:50:47  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=38 last=38 submitted
+2026-12-18   01:50:47  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=38
+2026-12-18   01:50:48  host  map=Fishing Retreat!  DISPATCH revision=39 steam=76561197961454165 name=Medi0cr3 item=34/large_bucket amount=0.00 balance=8000.00
+2026-12-18   01:50:48  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=39 last=39 submitted
+2026-12-18   01:50:48  host  map=Fishing Retreat!  RENTAL_READY id=34 model=large_loader tool=large_bucket tilt=0
+2026-12-18   01:50:48  host  map=Fishing Retreat!  SPAWN_RENTAL revision=40 rental=34 ticks=648000 instance=large_loader_9138070000039
+2026-12-18   01:50:48  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=40 last=40 submitted
+2026-12-18   01:50:49  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=40
+2026-12-18   01:51:33  host  map=Fishing Retreat!  POOL_DEPOSIT revision=41 steam=76561198302340328 name=Saurus item=pool amount=9600.00 balance=10800.00
+2026-12-18   01:51:33  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=41 last=41 submitted
+2026-12-18   01:51:35  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=41
+2026-12-18   01:51:40  host  map=Fishing Retreat!  RENT revision=42 steam=76561198302340328 name=Saurus item=excavator amount=11000.00 balance=10800.00
+2026-12-18   01:51:40  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=42 last=42 submitted
+2026-12-18   01:51:42  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=42
+2026-12-18   01:51:44  host  map=Fishing Retreat!  DISPATCH revision=43 steam=76561198302340328 name=Saurus item=42/excavator_bucket amount=0.00 balance=10800.00
+2026-12-18   01:51:44  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=43 last=43 submitted
+2026-12-18   01:51:44  host  map=Fishing Retreat!  RENTAL_READY id=42 model=excavator tool=excavator_bucket tilt=0
+2026-12-18   01:51:44  host  map=Fishing Retreat!  SPAWN_RENTAL revision=44 rental=42 ticks=648000 instance=excavator_9138070000043
+2026-12-18   01:51:44  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=44 last=44 submitted
+2026-12-18   01:51:45  host  map=Fishing Retreat!  RENTAL_TIME revision=45 rental=32 ticks=644400 instance=
+2026-12-18   01:51:45  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=45 last=45 submitted
+2026-12-18   01:51:45  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=45
+2026-12-18   01:51:47  host  map=Fishing Retreat!  RENTAL_TIME revision=46 rental=33 ticks=644400 instance=
+2026-12-18   01:51:47  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=46 last=46 submitted
+2026-12-18   01:51:48  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=46
+2026-12-18   01:51:48  host  map=Fishing Retreat!  RENTAL_TIME revision=47 rental=34 ticks=644400 instance=
+2026-12-18   01:51:48  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=47 last=47 submitted
+2026-12-18   01:51:50  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=47
+2026-12-18   01:51:56  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=excavator_9138070000043 pose=ok up=1.000 engine=ok position=ok kg=27500
+2026-12-18   01:52:03  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:52:44  host  map=Fishing Retreat!  RENTAL_TIME revision=48 rental=42 ticks=644400 instance=
+2026-12-18   01:52:44  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=48 last=48 submitted
+2026-12-18   01:52:44  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=48
+2026-12-18   01:52:45  host  map=Fishing Retreat!  RENTAL_TIME revision=49 rental=32 ticks=640800 instance=
+2026-12-18   01:52:45  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=49 last=49 submitted
+2026-12-18   01:52:46  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=49
+2026-12-18   01:52:47  host  map=Fishing Retreat!  RENTAL_TIME revision=50 rental=33 ticks=640800 instance=
+2026-12-18   01:52:47  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=50 last=50 submitted
+2026-12-18   01:52:48  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=50
+2026-12-18   01:52:48  host  map=Fishing Retreat!  RENTAL_TIME revision=51 rental=34 ticks=640800 instance=
+2026-12-18   01:52:48  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=51 last=51 submitted
+2026-12-18   01:52:49  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=51
+2026-12-18   01:53:02  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   01:53:02  host  map=Fishing Retreat!  RENTAL_TIME revision=52 rental=32 ticks=639806 instance=
+2026-12-18   01:53:02  host  map=Fishing Retreat!  RENTAL_TIME revision=53 rental=33 ticks=639898 instance=
+2026-12-18   01:53:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=52 last=53 submitted
+2026-12-18   01:53:02  host  map=Fishing Retreat!  RENTAL_TIME revision=54 rental=34 ticks=639974 instance=
+2026-12-18   01:53:02  host  map=Fishing Retreat!  RENTAL_TIME revision=55 rental=42 ticks=643323 instance=
+2026-12-18   01:53:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=54 last=55 submitted
+2026-12-18   01:53:02  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=55
+2026-12-18   01:54:02  host  map=Fishing Retreat!  RENTAL_TIME revision=56 rental=32 ticks=636206 instance=
+2026-12-18   01:54:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=56 last=56 submitted
+2026-12-18   01:54:02  host  map=Fishing Retreat!  RENTAL_TIME revision=57 rental=33 ticks=636298 instance=
+2026-12-18   01:54:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=57 last=57 submitted
+2026-12-18   01:54:02  host  map=Fishing Retreat!  RENTAL_TIME revision=58 rental=34 ticks=636374 instance=
+2026-12-18   01:54:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=58 last=58 submitted
+2026-12-18   01:54:02  host  map=Fishing Retreat!  RENTAL_TIME revision=59 rental=42 ticks=639723 instance=
+2026-12-18   01:54:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=59 last=59 submitted
+2026-12-18   01:54:04  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=59
+2026-12-18   01:54:05  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9138070000039 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-18   01:54:29  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   01:55:02  host  map=Fishing Retreat!  RENTAL_TIME revision=60 rental=32 ticks=632606 instance=
+2026-12-18   01:55:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=60 last=60 submitted
+2026-12-18   01:55:02  host  map=Fishing Retreat!  RENTAL_TIME revision=61 rental=33 ticks=632698 instance=
+2026-12-18   01:55:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=61 last=61 submitted
+2026-12-18   01:55:02  host  map=Fishing Retreat!  RENTAL_TIME revision=62 rental=34 ticks=632774 instance=
+2026-12-18   01:55:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=62 last=62 submitted
+2026-12-18   01:55:02  host  map=Fishing Retreat!  RENTAL_TIME revision=63 rental=42 ticks=636123 instance=
+2026-12-18   01:55:02  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=63 last=63 submitted
+2026-12-18   01:55:04  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=63
+2026-12-18   01:55:38  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   01:55:38  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   01:55:49  host  map=Fishing Retreat!  SESSION_END revision=67
+2026-12-18   02:04:26  host  map=  MAP_OPEN version=0.2.47 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   02:04:26  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   02:04:26  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=67
+2026-12-18   02:04:26  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   02:04:26  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:05:26  host  map=Fishing Retreat!  RENTAL_TIME revision=68 rental=32 ticks=626847 instance=
+2026-12-18   02:05:26  host  map=Fishing Retreat!  RENTAL_TIME revision=69 rental=33 ticks=626939 instance=
+2026-12-18   02:05:26  host  map=Fishing Retreat!  RENTAL_TIME revision=70 rental=34 ticks=627015 instance=
+2026-12-18   02:05:26  host  map=Fishing Retreat!  RENTAL_TIME revision=71 rental=42 ticks=630364 instance=
+2026-12-18   02:06:26  host  map=Fishing Retreat!  RENTAL_TIME revision=72 rental=32 ticks=623247 instance=
+2026-12-18   02:06:26  host  map=Fishing Retreat!  RENTAL_TIME revision=73 rental=33 ticks=623339 instance=
+2026-12-18   02:06:26  host  map=Fishing Retreat!  RENTAL_TIME revision=74 rental=34 ticks=623415 instance=
+2026-12-18   02:06:26  host  map=Fishing Retreat!  RENTAL_TIME revision=75 rental=42 ticks=626764 instance=
+2026-12-18   02:07:26  host  map=Fishing Retreat!  RENTAL_TIME revision=76 rental=32 ticks=619647 instance=
+2026-12-18   02:07:26  host  map=Fishing Retreat!  RENTAL_TIME revision=77 rental=33 ticks=619739 instance=
+2026-12-18   02:07:26  host  map=Fishing Retreat!  RENTAL_TIME revision=78 rental=34 ticks=619815 instance=
+2026-12-18   02:07:26  host  map=Fishing Retreat!  RENTAL_TIME revision=79 rental=42 ticks=623164 instance=
+2026-12-18   02:08:26  host  map=Fishing Retreat!  RENTAL_TIME revision=80 rental=32 ticks=616047 instance=
+2026-12-18   02:08:26  host  map=Fishing Retreat!  RENTAL_TIME revision=81 rental=33 ticks=616139 instance=
+2026-12-18   02:08:26  host  map=Fishing Retreat!  RENTAL_TIME revision=82 rental=34 ticks=616215 instance=
+2026-12-18   02:08:26  host  map=Fishing Retreat!  RENTAL_TIME revision=83 rental=42 ticks=619564 instance=
+2026-12-18   02:08:43  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-18   02:08:43  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   02:08:43  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:08:59  host  map=Fishing Retreat!  POOL_DEPOSIT revision=84 steam=76561197961454165 name=Medi0cr3 item=pool amount=5000.00 balance=3000.00
+2026-12-18   02:09:02  host  map=Fishing Retreat!  RENT revision=85 steam=76561197961454165 name=Medi0cr3 item=hauler amount=5000.00 balance=3000.00
+2026-12-18   02:09:27  host  map=Fishing Retreat!  RENTAL_TIME revision=86 rental=32 ticks=612447 instance=
+2026-12-18   02:09:27  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   02:09:27  host  map=Fishing Retreat!  RENTAL_TIME revision=87 rental=33 ticks=612539 instance=
+2026-12-18   02:09:27  host  map=Fishing Retreat!  RENTAL_TIME revision=88 rental=34 ticks=612615 instance=
+2026-12-18   02:09:27  host  map=Fishing Retreat!  RENTAL_TIME revision=89 rental=42 ticks=615964 instance=
+2026-12-18   02:09:51  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   02:09:52  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.47 guest=0.2.47
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=1 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=3
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  F10 TX guest slot 1 revision 6 block (submitted)
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=34 last=36 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=37 last=39 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=40 last=42 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=43 last=45 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=46 last=48 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=49 last=51 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=52 last=54 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=55 last=57 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=58 last=60 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=61 last=63 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=64 last=66 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=67 last=69 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=70 last=72 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=73 last=75 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=76 last=78 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=79 last=81 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=82 last=84 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=85 last=87 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=66
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=67 last=69 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=70 last=72 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=73 last=75 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=76 last=78 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=79 last=81 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=82 last=84 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=85 last=87 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=88 last=89 submitted
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=1
+2026-12-18   02:09:52  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=89
+2026-12-18   02:09:52  host  map=Fishing Retreat!  F10 ACK guest slot 1 revision 6 blocked
+2026-12-18   02:10:27  host  map=Fishing Retreat!  RENTAL_TIME revision=90 rental=32 ticks=608847 instance=
+2026-12-18   02:10:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=90 last=90 submitted
+2026-12-18   02:10:27  host  map=Fishing Retreat!  RENTAL_TIME revision=91 rental=33 ticks=608939 instance=
+2026-12-18   02:10:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=91 last=91 submitted
+2026-12-18   02:10:27  host  map=Fishing Retreat!  RENTAL_TIME revision=92 rental=34 ticks=609015 instance=
+2026-12-18   02:10:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=92 last=92 submitted
+2026-12-18   02:10:27  host  map=Fishing Retreat!  RENTAL_TIME revision=93 rental=42 ticks=612364 instance=
+2026-12-18   02:10:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=93 last=93 submitted
+2026-12-18   02:10:27  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=93
+2026-12-18   02:11:20  host  map=Fishing Retreat!  TOOL_DESPAWN revision=94 rental=134420940233061810 ticks=0 instance=34/large_bucket/39
+2026-12-18   02:11:20  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=94 last=94 submitted
+2026-12-18   02:11:20  host  map=Fishing Retreat!  RETURNED revision=95 rental=1 ticks=0 instance=
+2026-12-18   02:11:20  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=95 last=95 submitted
+2026-12-18   02:11:21  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=95
+2026-12-18   02:11:27  host  map=Fishing Retreat!  RENTAL_TIME revision=96 rental=32 ticks=605247 instance=
+2026-12-18   02:11:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=96 last=96 submitted
+2026-12-18   02:11:27  host  map=Fishing Retreat!  RENTAL_TIME revision=97 rental=33 ticks=605339 instance=
+2026-12-18   02:11:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=97 last=97 submitted
+2026-12-18   02:11:27  host  map=Fishing Retreat!  RENTAL_TIME revision=98 rental=34 ticks=605415 instance=
+2026-12-18   02:11:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=98 last=98 submitted
+2026-12-18   02:11:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=96 last=98 submitted
+2026-12-18   02:11:27  host  map=Fishing Retreat!  RENTAL_TIME revision=99 rental=42 ticks=608764 instance=
+2026-12-18   02:11:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=99 last=99 submitted
+2026-12-18   02:11:28  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=99
+2026-12-18   02:11:40  host  map=Fishing Retreat!  TOOL_RESPAWN revision=100 rental=134420940233061811 ticks=0 instance=34/large_bucket/94
+2026-12-18   02:11:40  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=100 last=100 submitted
+2026-12-18   02:11:40  host  map=Fishing Retreat!  TOOL_PLACED revision=101 rental=34 ticks=0 instance=large_bucket
+2026-12-18   02:11:40  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=101 last=101 submitted
+2026-12-18   02:11:41  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=101
+2026-12-18   02:12:18  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   02:12:18  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   02:12:27  host  map=Fishing Retreat!  SESSION_END revision=105
+2026-12-18   02:22:09  host  map=  MAP_OPEN version=0.2.48 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   02:22:10  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   02:22:10  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=105
+2026-12-18   02:22:10  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   02:22:10  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:23:10  host  map=Fishing Retreat!  RENTAL_TIME revision=106 rental=32 ticks=598552 instance=
+2026-12-18   02:23:10  host  map=Fishing Retreat!  RENTAL_TIME revision=107 rental=33 ticks=598644 instance=
+2026-12-18   02:23:10  host  map=Fishing Retreat!  RENTAL_TIME revision=108 rental=34 ticks=598720 instance=
+2026-12-18   02:23:10  host  map=Fishing Retreat!  RENTAL_TIME revision=109 rental=42 ticks=602069 instance=
+2026-12-18   02:23:37  host  map=Fishing Retreat!  POOL_DEPOSIT revision=110 steam=76561197961454165 name=Medi0cr3 item=pool amount=5000.00 balance=-2000.00
+2026-12-18   02:24:10  host  map=Fishing Retreat!  RENTAL_TIME revision=111 rental=32 ticks=594952 instance=
+2026-12-18   02:24:10  host  map=Fishing Retreat!  RENTAL_TIME revision=112 rental=33 ticks=595044 instance=
+2026-12-18   02:24:10  host  map=Fishing Retreat!  RENTAL_TIME revision=113 rental=34 ticks=595120 instance=
+2026-12-18   02:24:10  host  map=Fishing Retreat!  RENTAL_TIME revision=114 rental=42 ticks=598469 instance=
+2026-12-18   02:24:28  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-18   02:24:28  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   02:24:28  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:25:10  host  map=Fishing Retreat!  RENTAL_TIME revision=115 rental=32 ticks=591352 instance=
+2026-12-18   02:25:10  host  map=Fishing Retreat!  RENTAL_TIME revision=116 rental=33 ticks=591444 instance=
+2026-12-18   02:25:10  host  map=Fishing Retreat!  RENTAL_TIME revision=117 rental=34 ticks=591520 instance=
+2026-12-18   02:25:10  host  map=Fishing Retreat!  RENTAL_TIME revision=118 rental=42 ticks=594869 instance=
+2026-12-18   02:25:35  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   02:25:35  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.48 guest=0.2.48
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=1 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  F10 TX guest slot 1 revision 6 block (submitted)
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=34 last=36 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=37 last=39 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=40 last=42 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=43 last=45 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=46 last=48 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=49 last=51 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=52 last=54 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=55 last=57 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=58 last=60 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=61 last=63 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=64 last=66 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=67 last=69 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=70 last=72 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=73 last=75 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=76 last=78 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=79 last=81 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=82 last=84 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=85 last=87 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=88 last=90 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=91 last=93 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=94 last=96 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=97 last=99 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=100 last=102 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=103 last=105 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=106 last=108 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=109 last=111 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=112 last=114 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=115 last=117 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=118 last=118 submitted
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=118
+2026-12-18   02:25:35  host  map=Fishing Retreat!  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=1
+2026-12-18   02:25:35  host  map=Fishing Retreat!  F10 ACK guest slot 1 revision 6 blocked
+2026-12-18   02:26:10  host  map=Fishing Retreat!  RENTAL_TIME revision=119 rental=32 ticks=587752 instance=
+2026-12-18   02:26:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=119 last=119 submitted
+2026-12-18   02:26:10  host  map=Fishing Retreat!  RENTAL_TIME revision=120 rental=33 ticks=587844 instance=
+2026-12-18   02:26:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=120 last=120 submitted
+2026-12-18   02:26:10  host  map=Fishing Retreat!  RENTAL_TIME revision=121 rental=34 ticks=587920 instance=
+2026-12-18   02:26:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=121 last=121 submitted
+2026-12-18   02:26:10  host  map=Fishing Retreat!  RENTAL_TIME revision=122 rental=42 ticks=591269 instance=
+2026-12-18   02:26:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=122 last=122 submitted
+2026-12-18   02:26:12  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=122
+2026-12-18   02:26:24  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=123 rental=134420935609705903 ticks=586916 instance=32/large_loader_9138070000035
+2026-12-18   02:26:24  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=123 last=123 submitted
+2026-12-18   02:26:24  host  map=Fishing Retreat!  RETURNED revision=124 rental=2 ticks=0 instance=
+2026-12-18   02:26:24  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=124 last=124 submitted
+2026-12-18   02:26:24  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=124
+2026-12-18   02:26:25  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=125 rental=134420935609705904 ticks=586917 instance=33/large_loader_9138070000037
+2026-12-18   02:26:25  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=125 last=125 submitted
+2026-12-18   02:26:25  host  map=Fishing Retreat!  RETURNED revision=126 rental=3 ticks=0 instance=
+2026-12-18   02:26:25  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=126 last=126 submitted
+2026-12-18   02:26:26  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=127 rental=134420935609705905 ticks=586957 instance=34/large_loader_9138070000039
+2026-12-18   02:26:26  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=127 last=127 submitted
+2026-12-18   02:26:26  host  map=Fishing Retreat!  RETURNED revision=128 rental=4 ticks=0 instance=
+2026-12-18   02:26:26  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=128 last=128 submitted
+2026-12-18   02:26:26  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=128
+2026-12-18   02:26:27  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=129 rental=134420935609705906 ticks=590267 instance=42/excavator_9138070000043
+2026-12-18   02:26:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=129 last=129 submitted
+2026-12-18   02:26:27  host  map=Fishing Retreat!  RETURNED revision=130 rental=5 ticks=0 instance=
+2026-12-18   02:26:27  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=130 last=130 submitted
+2026-12-18   02:26:28  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=130
+2026-12-18   02:27:10  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   02:27:10  host  map=Fishing Retreat!  RENTAL_TIME revision=131 rental=32 ticks=584152 instance=
+2026-12-18   02:27:10  host  map=Fishing Retreat!  RENTAL_TIME revision=132 rental=33 ticks=584244 instance=
+2026-12-18   02:27:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=131 last=132 submitted
+2026-12-18   02:27:10  host  map=Fishing Retreat!  RENTAL_TIME revision=133 rental=34 ticks=584320 instance=
+2026-12-18   02:27:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=133 last=133 submitted
+2026-12-18   02:27:10  host  map=Fishing Retreat!  RENTAL_TIME revision=134 rental=42 ticks=587669 instance=
+2026-12-18   02:27:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=134 last=134 submitted
+2026-12-18   02:27:12  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=134
+2026-12-18   02:28:10  host  map=Fishing Retreat!  RENTAL_TIME revision=135 rental=32 ticks=580552 instance=
+2026-12-18   02:28:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=135 last=135 submitted
+2026-12-18   02:28:10  host  map=Fishing Retreat!  RENTAL_TIME revision=136 rental=33 ticks=580644 instance=
+2026-12-18   02:28:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=136 last=136 submitted
+2026-12-18   02:28:10  host  map=Fishing Retreat!  RENTAL_TIME revision=137 rental=34 ticks=580720 instance=
+2026-12-18   02:28:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=137 last=137 submitted
+2026-12-18   02:28:10  host  map=Fishing Retreat!  RENTAL_TIME revision=138 rental=42 ticks=584069 instance=
+2026-12-18   02:28:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=138 last=138 submitted
+2026-12-18   02:28:11  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=138
+2026-12-18   02:29:10  host  map=Fishing Retreat!  RENTAL_TIME revision=139 rental=32 ticks=576952 instance=
+2026-12-18   02:29:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=139 last=139 submitted
+2026-12-18   02:29:10  host  map=Fishing Retreat!  RENTAL_TIME revision=140 rental=33 ticks=577044 instance=
+2026-12-18   02:29:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=140 last=140 submitted
+2026-12-18   02:29:10  host  map=Fishing Retreat!  RENTAL_TIME revision=141 rental=34 ticks=577120 instance=
+2026-12-18   02:29:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=141 last=141 submitted
+2026-12-18   02:29:10  host  map=Fishing Retreat!  RENTAL_TIME revision=142 rental=42 ticks=580469 instance=
+2026-12-18   02:29:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=142 last=142 submitted
+2026-12-18   02:29:11  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=142
+2026-12-18   02:30:10  host  map=Fishing Retreat!  RENTAL_TIME revision=143 rental=32 ticks=573352 instance=
+2026-12-18   02:30:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=143 last=143 submitted
+2026-12-18   02:30:10  host  map=Fishing Retreat!  RENTAL_TIME revision=144 rental=33 ticks=573444 instance=
+2026-12-18   02:30:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=144 last=144 submitted
+2026-12-18   02:30:10  host  map=Fishing Retreat!  RENTAL_TIME revision=145 rental=34 ticks=573520 instance=
+2026-12-18   02:30:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=145 last=145 submitted
+2026-12-18   02:30:10  host  map=Fishing Retreat!  RENTAL_TIME revision=146 rental=42 ticks=576869 instance=
+2026-12-18   02:30:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=146 last=146 submitted
+2026-12-18   02:30:11  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=146
+2026-12-18   02:31:10  host  map=Fishing Retreat!  RENTAL_TIME revision=147 rental=32 ticks=569752 instance=
+2026-12-18   02:31:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=147 last=147 submitted
+2026-12-18   02:31:10  host  map=Fishing Retreat!  RENTAL_TIME revision=148 rental=33 ticks=569844 instance=
+2026-12-18   02:31:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=148 last=148 submitted
+2026-12-18   02:31:10  host  map=Fishing Retreat!  RENTAL_TIME revision=149 rental=34 ticks=569920 instance=
+2026-12-18   02:31:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=149 last=149 submitted
+2026-12-18   02:31:10  host  map=Fishing Retreat!  RENTAL_TIME revision=150 rental=42 ticks=573269 instance=
+2026-12-18   02:31:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=150 last=150 submitted
+2026-12-18   02:31:11  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=150
+2026-12-18   02:32:10  host  map=Fishing Retreat!  RENTAL_TIME revision=151 rental=32 ticks=566152 instance=
+2026-12-18   02:32:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=151 last=151 submitted
+2026-12-18   02:32:10  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   02:32:10  host  map=Fishing Retreat!  RENTAL_TIME revision=152 rental=33 ticks=566244 instance=
+2026-12-18   02:32:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=152 last=152 submitted
+2026-12-18   02:32:10  host  map=Fishing Retreat!  RENTAL_TIME revision=153 rental=34 ticks=566320 instance=
+2026-12-18   02:32:10  host  map=Fishing Retreat!  RENTAL_TIME revision=154 rental=42 ticks=569669 instance=
+2026-12-18   02:32:10  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=153 last=154 submitted
+2026-12-18   02:32:11  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=154
+2026-12-18   02:33:01  host  map=Fishing Retreat!  DISCONNECTED slot=1 steam=76561198302340328
+2026-12-18   02:33:10  host  map=Fishing Retreat!  RENTAL_TIME revision=155 rental=32 ticks=562552 instance=
+2026-12-18   02:33:10  host  map=Fishing Retreat!  RENTAL_TIME revision=156 rental=33 ticks=562644 instance=
+2026-12-18   02:33:10  host  map=Fishing Retreat!  RENTAL_TIME revision=157 rental=34 ticks=562720 instance=
+2026-12-18   02:33:10  host  map=Fishing Retreat!  RENTAL_TIME revision=158 rental=42 ticks=566069 instance=
+2026-12-18   02:33:17  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   02:33:17  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   02:33:29  host  map=Fishing Retreat!  SESSION_END revision=162
+2026-12-18   02:41:30  host  map=  MAP_OPEN version=0.2.49 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   02:41:30  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   02:41:30  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=162
+2026-12-18   02:41:30  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   02:41:30  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:42:30  host  map=Fishing Retreat!  RENTAL_TIME revision=163 rental=32 ticks=558533 instance=
+2026-12-18   02:42:30  host  map=Fishing Retreat!  RENTAL_TIME revision=164 rental=33 ticks=558625 instance=
+2026-12-18   02:42:30  host  map=Fishing Retreat!  RENTAL_TIME revision=165 rental=34 ticks=558701 instance=
+2026-12-18   02:42:30  host  map=Fishing Retreat!  RENTAL_TIME revision=166 rental=42 ticks=562050 instance=
+2026-12-18   02:43:30  host  map=Fishing Retreat!  RENTAL_TIME revision=167 rental=32 ticks=554933 instance=
+2026-12-18   02:43:30  host  map=Fishing Retreat!  RENTAL_TIME revision=168 rental=33 ticks=555025 instance=
+2026-12-18   02:43:30  host  map=Fishing Retreat!  RENTAL_TIME revision=169 rental=34 ticks=555101 instance=
+2026-12-18   02:43:30  host  map=Fishing Retreat!  RENTAL_TIME revision=170 rental=42 ticks=558450 instance=
+2026-12-18   02:44:30  host  map=Fishing Retreat!  RENTAL_TIME revision=171 rental=32 ticks=551333 instance=
+2026-12-18   02:44:30  host  map=Fishing Retreat!  RENTAL_TIME revision=172 rental=33 ticks=551425 instance=
+2026-12-18   02:44:30  host  map=Fishing Retreat!  RENTAL_TIME revision=173 rental=34 ticks=551501 instance=
+2026-12-18   02:44:30  host  map=Fishing Retreat!  RENTAL_TIME revision=174 rental=42 ticks=554850 instance=
+2026-12-18   02:45:30  host  map=Fishing Retreat!  RENTAL_TIME revision=175 rental=32 ticks=547733 instance=
+2026-12-18   02:45:30  host  map=Fishing Retreat!  RENTAL_TIME revision=176 rental=33 ticks=547825 instance=
+2026-12-18   02:45:30  host  map=Fishing Retreat!  RENTAL_TIME revision=177 rental=34 ticks=547901 instance=
+2026-12-18   02:45:30  host  map=Fishing Retreat!  RENTAL_TIME revision=178 rental=42 ticks=551250 instance=
+2026-12-18   02:46:30  host  map=Fishing Retreat!  RENTAL_TIME revision=179 rental=32 ticks=544133 instance=
+2026-12-18   02:46:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   02:46:30  host  map=Fishing Retreat!  RENTAL_TIME revision=180 rental=33 ticks=544225 instance=
+2026-12-18   02:46:30  host  map=Fishing Retreat!  RENTAL_TIME revision=181 rental=34 ticks=544301 instance=
+2026-12-18   02:46:30  host  map=Fishing Retreat!  RENTAL_TIME revision=182 rental=42 ticks=547650 instance=
+2026-12-18   02:47:30  host  map=Fishing Retreat!  RENTAL_TIME revision=183 rental=32 ticks=540533 instance=
+2026-12-18   02:47:30  host  map=Fishing Retreat!  RENTAL_TIME revision=184 rental=33 ticks=540625 instance=
+2026-12-18   02:47:30  host  map=Fishing Retreat!  RENTAL_TIME revision=185 rental=34 ticks=540701 instance=
+2026-12-18   02:47:30  host  map=Fishing Retreat!  RENTAL_TIME revision=186 rental=42 ticks=544050 instance=
+2026-12-18   02:47:49  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   02:47:49  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   02:48:01  host  map=Fishing Retreat!  SESSION_END revision=190
+2026-12-18   02:56:40  host  map=  MAP_OPEN version=0.2.50 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   02:56:40  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   02:56:40  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=190
+2026-12-18   02:56:40  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   02:56:40  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:57:40  host  map=Fishing Retreat!  RENTAL_TIME revision=191 rental=32 ticks=535797 instance=
+2026-12-18   02:57:40  host  map=Fishing Retreat!  RENTAL_TIME revision=192 rental=33 ticks=535889 instance=
+2026-12-18   02:57:40  host  map=Fishing Retreat!  RENTAL_TIME revision=193 rental=34 ticks=535965 instance=
+2026-12-18   02:57:40  host  map=Fishing Retreat!  RENTAL_TIME revision=194 rental=42 ticks=539314 instance=
+2026-12-18   02:58:40  host  map=Fishing Retreat!  RENTAL_TIME revision=195 rental=32 ticks=532197 instance=
+2026-12-18   02:58:40  host  map=Fishing Retreat!  RENTAL_TIME revision=196 rental=33 ticks=532289 instance=
+2026-12-18   02:58:40  host  map=Fishing Retreat!  RENTAL_TIME revision=197 rental=34 ticks=532365 instance=
+2026-12-18   02:58:40  host  map=Fishing Retreat!  RENTAL_TIME revision=198 rental=42 ticks=535714 instance=
+2026-12-18   02:59:21  host  map=Fishing Retreat!  CONNECTED slot=1 steam=76561198302340328
+2026-12-18   02:59:21  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   02:59:21  host  map=Fishing Retreat!  RESCUE_WATCH slot=1 steam=76561198302340328 vehicle=walker_2 pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   02:59:24  host  map=Fishing Retreat!  RENT_ATTACHMENT revision=199 steam=76561197961454165 name=Medi0cr3 item=42/planing_bucket amount=1925.00 balance=-2000.00
+2026-12-18   02:59:35  host  map=Fishing Retreat!  DISPATCH revision=200 steam=76561197961454165 name=Medi0cr3 item=42/planing_bucket amount=0.00 balance=-2000.00
+2026-12-18   02:59:35  host  map=Fishing Retreat!  RENTAL_READY id=42 model=excavator tool=planing_bucket tilt=0 gate=-1
+2026-12-18   02:59:35  host  map=Fishing Retreat!  SPAWN_RENTAL revision=201 rental=42 ticks=532468 instance=excavator_9138070000200
+2026-12-18   02:59:41  host  map=Fishing Retreat!  RENTAL_TIME revision=202 rental=32 ticks=528597 instance=
+2026-12-18   02:59:41  host  map=Fishing Retreat!  RENTAL_TIME revision=203 rental=33 ticks=528689 instance=
+2026-12-18   02:59:41  host  map=Fishing Retreat!  RENTAL_TIME revision=204 rental=34 ticks=528765 instance=
+2026-12-18   02:59:44  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=excavator_9138070000200 pose=ok up=1.000 engine=ok position=ok kg=27500
+2026-12-18   03:00:28  host  map=Fishing Retreat!  WAIT_FOR_PLAYER slot=1 steam=76561198302340328
+2026-12-18   03:00:29  host  map=Fishing Retreat!  WAIT_FOR_MOD slot=1 steam=76561198302340328 movement_m=10
+2026-12-18   03:00:29  host  map=Fishing Retreat!  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.50 guest=0.2.50
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=1 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=1 last=3 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=4 last=6 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  F10 TX guest slot 1 revision 6 block (submitted)
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=6
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=7 last=9 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=10 last=12 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=13 last=15 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=16 last=18 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=19 last=21 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=22 last=24 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=25 last=27 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=28 last=30 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=31 last=33 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=34 last=36 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=37 last=39 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=40 last=42 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=43 last=45 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=46 last=48 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=49 last=51 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=52 last=54 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=55 last=57 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=58 last=60 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=61 last=63 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=64 last=66 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=67 last=69 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=70 last=72 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=73 last=75 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=76 last=78 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=79 last=81 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=82 last=84 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=75
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=76 last=78 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=79 last=81 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=82 last=84 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=85 last=87 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=88 last=90 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=91 last=93 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=94 last=96 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=97 last=99 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=100 last=102 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=103 last=105 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=106 last=108 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=109 last=111 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=112 last=114 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=115 last=117 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=118 last=120 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=121 last=123 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=124 last=126 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=127 last=129 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=130 last=132 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=133 last=135 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=136 last=138 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=139 last=141 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=142 last=144 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=145 last=147 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=148 last=150 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=151 last=153 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=154 last=156 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=157 last=159 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=160 last=162 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=163 last=165 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=166 last=168 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=169 last=171 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=172 last=174 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=175 last=177 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=178 last=180 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=181 last=183 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=184 last=186 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=187 last=189 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=190 last=192 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=193 last=195 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=196 last=198 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=199 last=201 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=202 last=204 submitted
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=1
+2026-12-18   03:00:29  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=204
+2026-12-18   03:00:29  host  map=Fishing Retreat!  F10 ACK guest slot 1 revision 6 blocked
+2026-12-18   03:00:35  host  map=Fishing Retreat!  RENTAL_TIME revision=205 rental=42 ticks=528868 instance=
+2026-12-18   03:00:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=205 last=205 submitted
+2026-12-18   03:00:36  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=205
+2026-12-18   03:00:41  host  map=Fishing Retreat!  RENTAL_TIME revision=206 rental=32 ticks=524997 instance=
+2026-12-18   03:00:41  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=206 last=206 submitted
+2026-12-18   03:00:41  host  map=Fishing Retreat!  RENTAL_TIME revision=207 rental=33 ticks=525089 instance=
+2026-12-18   03:00:41  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=207 last=207 submitted
+2026-12-18   03:00:41  host  map=Fishing Retreat!  RENTAL_TIME revision=208 rental=34 ticks=525165 instance=
+2026-12-18   03:00:41  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=208 last=208 submitted
+2026-12-18   03:00:42  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=208
+2026-12-18   03:01:35  host  map=Fishing Retreat!  RENTAL_TIME revision=209 rental=42 ticks=525268 instance=
+2026-12-18   03:01:35  host  map=Fishing Retreat!  SYNC_TX slot=1 steam=76561198302340328 first=209 last=209 submitted
+2026-12-18   03:01:35  host  map=Fishing Retreat!  SYNC_ACK slot=1 steam=76561198302340328 applied_through=209
+2026-12-18   03:01:38  host  map=Fishing Retreat!  DISCONNECTED slot=1 steam=76561198302340328
+2026-12-18   03:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=210 rental=32 ticks=521397 instance=
+2026-12-18   03:01:41  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   03:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=211 rental=33 ticks=521489 instance=
+2026-12-18   03:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=212 rental=34 ticks=521565 instance=
+2026-12-18   03:01:41  host  map=Fishing Retreat!  RENTAL_TIME revision=213 rental=42 ticks=524914 instance=
+2026-12-18   03:01:44  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   03:01:44  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   03:01:54  host  map=Fishing Retreat!  SESSION_END revision=217
+2026-12-18   03:13:40  host  map=  MAP_OPEN version=0.2.51 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   03:13:41  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   03:13:41  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=217
+2026-12-18   03:13:41  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   03:13:41  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   03:13:46  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=excavator_9138070000200 pose=ok up=1.000 engine=ok position=ok kg=27500
+2026-12-18   03:14:41  host  map=Fishing Retreat!  RENTAL_TIME revision=218 rental=32 ticks=517617 instance=
+2026-12-18   03:14:41  host  map=Fishing Retreat!  RENTAL_TIME revision=219 rental=33 ticks=517709 instance=
+2026-12-18   03:14:41  host  map=Fishing Retreat!  RENTAL_TIME revision=220 rental=34 ticks=517785 instance=
+2026-12-18   03:14:41  host  map=Fishing Retreat!  RENTAL_TIME revision=221 rental=42 ticks=521134 instance=
+2026-12-18   03:15:41  host  map=Fishing Retreat!  RENTAL_TIME revision=222 rental=32 ticks=514017 instance=
+2026-12-18   03:15:41  host  map=Fishing Retreat!  RENTAL_TIME revision=223 rental=33 ticks=514109 instance=
+2026-12-18   03:15:41  host  map=Fishing Retreat!  RENTAL_TIME revision=224 rental=34 ticks=514185 instance=
+2026-12-18   03:15:41  host  map=Fishing Retreat!  RENTAL_TIME revision=225 rental=42 ticks=517534 instance=
+2026-12-18   03:16:09  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   03:16:41  host  map=Fishing Retreat!  RENTAL_TIME revision=226 rental=32 ticks=510417 instance=
+2026-12-18   03:16:41  host  map=Fishing Retreat!  RENTAL_TIME revision=227 rental=33 ticks=510509 instance=
+2026-12-18   03:16:41  host  map=Fishing Retreat!  RENTAL_TIME revision=228 rental=34 ticks=510585 instance=
+2026-12-18   03:16:41  host  map=Fishing Retreat!  RENTAL_TIME revision=229 rental=42 ticks=513934 instance=
+2026-12-18   03:17:10  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=230 rental=134420948396855508 ticks=512194 instance=42/excavator_9138070000200
+2026-12-18   03:17:10  host  map=Fishing Retreat!  RETURNED revision=231 rental=6 ticks=0 instance=
+2026-12-18   03:17:23  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   03:17:23  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   03:17:35  host  map=Fishing Retreat!  SESSION_END revision=235
+2026-12-18   03:17:56  host  map=  MAP_OPEN version=0.2.51 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   03:17:56  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   03:17:56  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   03:18:00  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-18   03:19:55  host  map=  SESSION_END revision=2
+2026-12-18   03:21:30  host  map=  MAP_OPEN version=0.2.51 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   03:21:30  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   03:21:30  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   03:21:31  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-18   03:22:30  host  map=  SESSION_END revision=2
+2026-12-18   03:29:21  host  map=  MAP_OPEN version=0.2.53 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   03:29:21  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   03:29:21  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=235
+2026-12-18   03:29:21  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   03:29:21  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   03:29:51  host  map=Fishing Retreat!  DISPATCH revision=236 steam=76561197961454165 name=Medi0cr3 item=42/excavator_bucket amount=0.00 balance=-2000.00
+2026-12-18   03:29:51  host  map=Fishing Retreat!  RENTAL_READY id=42 model=excavator tool=excavator_bucket tilt=0 gate=-1
+2026-12-18   03:29:51  host  map=Fishing Retreat!  SPAWN_RENTAL revision=237 rental=42 ticks=509615 instance=excavator_9138070000236
+2026-12-18   03:30:01  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=excavator_9138070000236 pose=ok up=1.000 engine=ok position=ok kg=27500
+2026-12-18   03:30:21  host  map=Fishing Retreat!  RENTAL_TIME revision=238 rental=32 ticks=504279 instance=
+2026-12-18   03:30:21  host  map=Fishing Retreat!  RENTAL_TIME revision=239 rental=33 ticks=504371 instance=
+2026-12-18   03:30:21  host  map=Fishing Retreat!  RENTAL_TIME revision=240 rental=34 ticks=504447 instance=
+2026-12-18   03:30:51  host  map=Fishing Retreat!  RENTAL_TIME revision=241 rental=42 ticks=506015 instance=
+2026-12-18   03:31:21  host  map=Fishing Retreat!  RENTAL_TIME revision=242 rental=32 ticks=500679 instance=
+2026-12-18   03:31:21  host  map=Fishing Retreat!  RENTAL_TIME revision=243 rental=33 ticks=500771 instance=
+2026-12-18   03:31:21  host  map=Fishing Retreat!  RENTAL_TIME revision=244 rental=34 ticks=500847 instance=
+2026-12-18   03:31:45  host  map=Fishing Retreat!  RESCUE_START revision=245 steam=76561197961454165 vehicle=excavator_9138070000236 cause=tipped seconds=900 deadline=1797590805
+2026-12-18   03:31:50  host  map=Fishing Retreat!  RECOVERY_PROMPT incident=245 vehicle=excavator_9138070000236 action=respawn
+2026-12-18   03:31:50  host  map=Fishing Retreat!  RESPAWN_DIALOG vehicle=excavator_9138070000236 result=replaced mode=1
+2026-12-18   03:31:51  host  map=Fishing Retreat!  RENTAL_TIME revision=246 rental=42 ticks=502415 instance=
+2026-12-18   03:32:08  host  map=Fishing Retreat!  RENTAL_RESCUE revision=247 action=RESCUE_CHARGE vehicle=excavator_9138070000236 reason=pool respawn fee=10000.00 pool=-6925.00
+2026-12-18   03:32:08  host  map=Fishing Retreat!  RECOVERY_SETTLED incident=245 vehicle=excavator_9138070000236 action=respawn resume=1
+2026-12-18   03:32:08  host  map=Fishing Retreat!  RESPAWN_DIALOG vehicle=excavator_9138070000236 result=confirmed
+2026-12-18   03:32:08  host  map=Fishing Retreat!  RESCUE_CLEARED revision=248 steam=76561197961454165 name=Medi0cr3 item=excavator_9138070000236 amount=0.00 balance=-2000.00
+2026-12-18   03:32:10  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   03:32:21  host  map=Fishing Retreat!  RENTAL_TIME revision=249 rental=32 ticks=497079 instance=
+2026-12-18   03:32:21  host  map=Fishing Retreat!  RENTAL_TIME revision=250 rental=33 ticks=497171 instance=
+2026-12-18   03:32:21  host  map=Fishing Retreat!  RENTAL_TIME revision=251 rental=34 ticks=497247 instance=
+2026-12-18   03:32:51  host  map=Fishing Retreat!  RENTAL_TIME revision=252 rental=42 ticks=498815 instance=
+2026-12-18   03:33:21  host  map=Fishing Retreat!  RENTAL_TIME revision=253 rental=32 ticks=493479 instance=
+2026-12-18   03:33:21  host  map=Fishing Retreat!  RENTAL_TIME revision=254 rental=33 ticks=493571 instance=
+2026-12-18   03:33:21  host  map=Fishing Retreat!  RENTAL_TIME revision=255 rental=34 ticks=493647 instance=
+2026-12-18   03:33:51  host  map=Fishing Retreat!  RENTAL_TIME revision=256 rental=42 ticks=495215 instance=
+2026-12-18   03:34:21  host  map=Fishing Retreat!  RENTAL_TIME revision=257 rental=32 ticks=489879 instance=
+2026-12-18   03:34:21  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-18   03:34:21  host  map=Fishing Retreat!  RENTAL_TIME revision=258 rental=33 ticks=489971 instance=
+2026-12-18   03:34:21  host  map=Fishing Retreat!  RENTAL_TIME revision=259 rental=34 ticks=490047 instance=
+2026-12-18   03:34:21  host  map=Fishing Retreat!  RENTAL_TIME revision=260 rental=42 ticks=493396 instance=
+2026-12-18   03:35:21  host  map=Fishing Retreat!  RENTAL_TIME revision=261 rental=32 ticks=486279 instance=
+2026-12-18   03:35:21  host  map=Fishing Retreat!  RENTAL_TIME revision=262 rental=33 ticks=486371 instance=
+2026-12-18   03:35:21  host  map=Fishing Retreat!  RENTAL_TIME revision=263 rental=34 ticks=486447 instance=
+2026-12-18   03:35:21  host  map=Fishing Retreat!  RENTAL_TIME revision=264 rental=42 ticks=489796 instance=
+2026-12-18   03:36:21  host  map=Fishing Retreat!  RENTAL_TIME revision=265 rental=32 ticks=482679 instance=
+2026-12-18   03:36:21  host  map=Fishing Retreat!  RENTAL_TIME revision=266 rental=33 ticks=482771 instance=
+2026-12-18   03:36:21  host  map=Fishing Retreat!  RENTAL_TIME revision=267 rental=34 ticks=482847 instance=
+2026-12-18   03:36:21  host  map=Fishing Retreat!  RENTAL_TIME revision=268 rental=42 ticks=486196 instance=
+2026-12-18   03:36:32  host  map=Fishing Retreat!  DISPATCH revision=269 steam=76561197961454165 name=Medi0cr3 item=85/+tailgate amount=0.00 balance=-2000.00
+2026-12-18   03:36:32  host  map=Fishing Retreat!  RENTAL_READY id=85 model=hauler tool= tilt=0 gate=1
+2026-12-18   03:36:32  host  map=Fishing Retreat!  SPAWN_RENTAL revision=270 rental=85 ticks=648000 instance=hauler_9138070000269
+2026-12-18   03:36:40  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9138070000269 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-18   03:36:44  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   03:36:44  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   03:36:55  host  map=Fishing Retreat!  SESSION_END revision=275
+2026-12-18   03:37:00  host  map=  MAP_OPEN version=0.2.53 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   03:37:01  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   03:37:01  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   03:37:02  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-18   03:37:52  host  map=  SESSION_END revision=2
+2026-12-18   03:56:16  host  map=  MAP_OPEN version=0.2.55 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   03:56:16  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   03:56:16  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=275
+2026-12-18   03:56:16  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   03:56:16  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   03:56:48  host  map=Fishing Retreat!  TOOL_RESPAWN revision=276 rental=134420941446354570 ticks=0 instance=42/planing_bucket/236
+2026-12-18   03:56:48  host  map=Fishing Retreat!  TOOL_PLACED revision=277 rental=42 ticks=0 instance=planing_bucket
+2026-12-18   03:57:05  host  map=Fishing Retreat!  TOOL_DESPAWN revision=278 rental=134420941446354571 ticks=0 instance=42/planing_bucket/276
+2026-12-18   03:57:05  host  map=Fishing Retreat!  RETURNED revision=279 rental=7 ticks=0 instance=
+2026-12-18   03:57:06  host  map=Fishing Retreat!  TOOL_DESPAWN revision=280 rental=134420941446354572 ticks=0 instance=42/excavator_bucket/236
+2026-12-18   03:57:06  host  map=Fishing Retreat!  RETURNED revision=281 rental=8 ticks=0 instance=
+2026-12-18   03:57:07  host  map=Fishing Retreat!  TOOL_RESPAWN revision=282 rental=134420941446354573 ticks=0 instance=42/excavator_bucket/280
+2026-12-18   03:57:07  host  map=Fishing Retreat!  TOOL_PLACED revision=283 rental=42 ticks=0 instance=excavator_bucket
+2026-12-18   03:57:08  host  map=Fishing Retreat!  TOOL_RESPAWN revision=284 rental=134420941446354574 ticks=0 instance=42/planing_bucket/278
+2026-12-18   03:57:08  host  map=Fishing Retreat!  TOOL_PLACED revision=285 rental=42 ticks=0 instance=planing_bucket
+2026-12-18   03:57:16  host  map=Fishing Retreat!  RENTAL_TIME revision=286 rental=32 ticks=477702 instance=
+2026-12-18   03:57:16  host  map=Fishing Retreat!  RENTAL_TIME revision=287 rental=33 ticks=477794 instance=
+2026-12-18   03:57:16  host  map=Fishing Retreat!  RENTAL_TIME revision=288 rental=34 ticks=477870 instance=
+2026-12-18   03:57:16  host  map=Fishing Retreat!  RENTAL_TIME revision=289 rental=42 ticks=481219 instance=
+2026-12-18   03:57:16  host  map=Fishing Retreat!  RENTAL_TIME revision=290 rental=85 ticks=643647 instance=
+2026-12-18   03:57:53  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=291 rental=134420941446354575 ticks=479054 instance=42/excavator_9138070000236
+2026-12-18   03:57:53  host  map=Fishing Retreat!  RETURNED revision=292 rental=9 ticks=0 instance=
+2026-12-18   03:57:55  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=293 rental=134420941446354576 ticks=641321 instance=85/hauler_9138070000269
+2026-12-18   03:57:55  host  map=Fishing Retreat!  RETURNED revision=294 rental=10 ticks=0 instance=
+2026-12-18   03:58:15  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   03:58:15  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   03:58:26  host  map=Fishing Retreat!  SESSION_END revision=299
+2026-12-18   04:12:49  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   04:12:49  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-18   04:12:49  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=302
+2026-12-18   04:12:49  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=13807 stage=1 candidates=0
+2026-12-18   04:12:49  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-18   04:13:49  host  map=Fishing Retreat!  RENTAL_TIME revision=303 rental=32 ticks=470559 instance=
+2026-12-18   04:13:49  host  map=Fishing Retreat!  RENTAL_TIME revision=304 rental=33 ticks=470651 instance=
+2026-12-18   04:13:49  host  map=Fishing Retreat!  RENTAL_TIME revision=305 rental=34 ticks=470727 instance=
+2026-12-18   04:13:49  host  map=Fishing Retreat!  RENTAL_TIME revision=306 rental=42 ticks=474076 instance=
+2026-12-18   04:13:49  host  map=Fishing Retreat!  RENTAL_TIME revision=307 rental=85 ticks=636504 instance=
+2026-12-18   04:14:35  host  map=Fishing Retreat!  DISPATCH revision=308 steam=76561197961454165 name=Medi0cr3 item=42/excavator_bucket amount=0.00 balance=-2000.00
+2026-12-18   04:14:35  host  map=Fishing Retreat!  RENTAL_READY id=42 model=excavator tool=excavator_bucket tilt=0 gate=-1
+2026-12-18   04:14:35  host  map=Fishing Retreat!  SPAWN_RENTAL revision=309 rental=42 ticks=471310 instance=excavator_9138070000308
+2026-12-18   04:14:39  host  map=Fishing Retreat!  TOOL_RESPAWN revision=310 rental=134418472607417585 ticks=0 instance=42/planing_bucket/308
+2026-12-18   04:14:39  host  map=Fishing Retreat!  TOOL_PLACED revision=311 rental=42 ticks=0 instance=planing_bucket
+2026-12-18   04:14:49  host  map=Fishing Retreat!  RENTAL_TIME revision=312 rental=32 ticks=466959 instance=
+2026-12-18   04:14:49  host  map=Fishing Retreat!  RENTAL_TIME revision=313 rental=33 ticks=467051 instance=
+2026-12-18   04:14:49  host  map=Fishing Retreat!  RENTAL_TIME revision=314 rental=34 ticks=467127 instance=
+2026-12-18   04:14:49  host  map=Fishing Retreat!  RENTAL_TIME revision=315 rental=85 ticks=632904 instance=
+2026-12-18   04:14:57  host  map=Fishing Retreat!  TOOL_DESPAWN revision=316 rental=134418472607417586 ticks=0 instance=42/planing_bucket/310
+2026-12-18   04:14:57  host  map=Fishing Retreat!  RETURNED revision=317 rental=11 ticks=0 instance=
+2026-12-18   04:14:57  host  map=Fishing Retreat!  RENTAL_DESPAWN revision=318 rental=134418472607417587 ticks=469995 instance=42/excavator_9138070000308
+2026-12-18   04:14:57  host  map=Fishing Retreat!  RETURNED revision=319 rental=12 ticks=0 instance=
+2026-12-18   04:15:09  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-18   04:15:09  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-18   04:15:16  host  map=Fishing Retreat!  SESSION_END revision=324
+2026-12-18   04:15:23  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   04:15:23  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   04:15:23  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   04:23:48  host  map=  CONNECTED slot=1 steam=76561198302340328
+2026-12-18   04:23:51  host  map=  VERSION_HELLO slot=1 steam=76561198302340328 host=0.2.56 guest=0.2.56
+2026-12-18   04:23:51  host  map=  SYSTEM_TX slot=1 steam=76561198302340328 revision=1 armed=0 submitted
+2026-12-18   04:23:51  host  map=  SYNC_TX slot=1 steam=76561198302340328 first=1 last=2 submitted
+2026-12-18   04:23:51  host  map=  JOIN revision=3 steam=76561198302340328 name=Saurus item= amount=20400.00 balance=20400.00
+2026-12-18   04:23:51  host  map=  SYNC_TX slot=1 steam=76561198302340328 first=3 last=3 submitted
+2026-12-18   04:23:51  host  map=  SYNC_ACK slot=1 steam=76561198302340328 applied_through=2
+2026-12-18   04:23:51  host  map=  SYNC_TX slot=1 steam=76561198302340328 first=3 last=3 submitted
+2026-12-18   04:23:53  host  map=  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=0
+2026-12-18   04:23:53  host  map=  SYNC_ACK slot=1 steam=76561198302340328 applied_through=3
+2026-12-18   04:36:44  host  map=  SESSION_END revision=3

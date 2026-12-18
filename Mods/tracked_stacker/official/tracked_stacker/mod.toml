@@ -2,7 +2,7 @@ format = 2
 id = "tracked_stacker_mod"
 name = "Tracked Stackers"
 author = "volsa"
-version = 10
+version = 11
 
 [[item]]
 id = "tracked_stacker"
