@@ -1,6 +1,6 @@
 # CZ 580 Asphalt: what the CZ 580 Paver's scripts cannot do by themselves (lay asphalt, read the hopper). For the mod loader.
 name = "CZ 580 Asphalt"
-version = "1.2.0"
+version = "1.2.2"
 description = "Lets the CZ 580 Paver lay what trucks tip into its hopper, and the screener make asphalt. Deep black asphalt. Goes with CZ 580 Paver."
 loader = "2.4"
 enabled = true

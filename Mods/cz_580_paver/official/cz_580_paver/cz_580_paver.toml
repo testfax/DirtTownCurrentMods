@@ -256,6 +256,7 @@ body = "hull"
 edge = { body = "screed", width = 2.96, across = [1.0, 0.0, 0.0] }
 step = 0.02
 offset_max = 3.0
+tilt_lock = true                       # Tilt lock: the screed also takes the grade's cross fall
 
 [[filter]]
 name = "mix"

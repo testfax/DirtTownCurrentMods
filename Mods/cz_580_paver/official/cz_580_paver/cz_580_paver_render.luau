@@ -12,7 +12,7 @@ local HALF = 1.48
 local STEP = 0.1 -- metres between two strips
 -- the same in cz_580_paver_step.luau: shut, no paving; open by SHUT and the thickness, a layer that thick; open to EXACT, up to
 -- the screed's edge, which the grade hold or the terrain follow guides
-local SHUT, EXACT = 0.05, 0.45
+local SHUT, EXACT, GRADED = 0.05, 0.45, 0.5 -- GRADED: EXACT, the game's grade hold guiding the screed
 local LOW = 0.2
 
 local augerL, augerR = machine.part("auger_l"), machine.part("auger_r")
@@ -45,6 +45,16 @@ local lastA: vector?, lastB: vector? = nil, nil
 local turned, steer, push, paving = 0, 0, 0, 0
 local piece = 0 -- seconds until the next piece of the sound
 
+
+-- The game's grade hold keeps the lowest corner of the screed's box (cz_580_paver.toml, body "screed": bottom at y -0.89, from
+-- z -2.76 to -3.20) at the grade, not the back edge the layer is laid from. Metres to add to the edge's height so that the
+-- layer's top is where the game holds the screed: under 0 while the screed is raised, as much as -0.2 at the top of its travel.
+local function toGame(a: number): number
+	local u = -0.89 - HITCH_Y
+	local low = math.min(u * math.cos(a) - (-2.76 - HITCH_Z) * math.sin(a), u * math.cos(a) - (-3.20 - HITCH_Z) * math.sin(a))
+	return low - ((EDGE_Y - HITCH_Y) * math.cos(a) - (EDGE_Z - HITCH_Z) * math.sin(a))
+end
+
 local function edge()
 	local body = machine.body("hull")
 	local at, up, on = body:position(), body:up(), body:forward()
@@ -57,7 +67,7 @@ local function edge()
 		return at + side * X + up * (HITCH_Y + u * math.cos(a) - w * math.sin(a)) + on * (HITCH_Z + u * math.sin(a) + w * math.cos(a))
 	end
 	local hopper = at + up * 0.05 + on * 2.1
-	return place(-HALF - math.abs(machine.joint("ext_r"))), place(HALF + math.abs(machine.joint("ext_l"))), on, hopper
+	return place(-HALF - math.abs(machine.joint("ext_r"))), place(HALF + math.abs(machine.joint("ext_l"))), on, hopper, up * toGame(a)
 end
 
 -- the ground the layer goes on, as in cz_580_paver_step.luau: the middle's height, and half the rise from a to b
@@ -106,13 +116,14 @@ function render(dt)
 	local look, layer = 0, 0 -- the load's looks; metres of the layer laid
 
 	if cz ~= nil and cz.ready() then
-		local a, b, on, hopper = edge()
+		local a, b, on, hopper, shift = edge()
 		cz.watch(hopper.x, hopper.y, hopper.z, RESERVE)
 		local load, _, kind, looks = cz.read(hopper.x, hopper.y, hopper.z)
 		kind, look = kind or -1, looks or 0
 		stock = (load or 0) + (cz.stock and cz.stock(hopper.x, hopper.y, hopper.z) or 0)
 		local open = told(machine.joint("gate"), dt)
 		local exact = open > EXACT - 0.05
+		if open > GRADED - 0.025 then a, b = a + shift, b + shift end -- the game's grade hold: the layer's top at the grade
 		local thick = if exact then tune.thickness else math.clamp(math.round((open - SHUT) * 50) / 50, 0.04, 0.3)
 		local middle, half
 		if open > SHUT and load and load > 0.02 then middle, half = ground(a, b, on, thick, kind) end
@@ -131,7 +142,7 @@ function render(dt)
 				local ahead = d.x * on.x + d.z * on.z
 				if ahead >= STEP then
 					if ahead < 1.5 then
-						cz.lay(lastA.x, lastA.y, lastA.z, lastB.x, lastB.y, lastB.z, a.x, a.y, a.z, b.x, b.y, b.z, thick, kind)
+						cz.lay(lastA.x, lastA.y, lastA.z, lastB.x, lastB.y, lastB.z, a.x, a.y, a.z, b.x, b.y, b.z, thick, kind, if exact then 1 else 0)
 						if look == 0 then cz.steam(a.x, a.y, a.z, b.x, b.y, b.z) end -- only asphalt is hot
 					end
 					lastA, lastB = a, b

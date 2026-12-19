@@ -1,0 +1,8 @@
+format = 2
+id = "electric_rope_shovel"
+name = "Electric Rope Shovel"
+author = "orion"
+version = 31
+[[item]]
+id = "electric_rope_shovel"
+file = "rope_shovel.toml"

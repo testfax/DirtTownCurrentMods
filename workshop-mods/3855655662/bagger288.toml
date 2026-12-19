@@ -1,0 +1,991 @@
+# URETILDI: ayar.toml + olculer.py, toml_yaz.py ile. Elle degistirme.
+name = "TAKRAF SRs(H) 1050"
+# +x sol, +y yukari, +z ileri; metre, kg, N, W. Buyuk harfli yer tutuculari toml_yaz.py doldurur.
+
+[model]
+file = "bagger288.mesh"
+# pabuclar ve makaralar: oyun doner; yoksa oyun kendi duz paletini de cizer
+rig = "bagger288_rig.toml"
+inside = ["cab_inside"]
+# surum 42: yanan her parca cab_inside_lit ile baslar (saatler, monitor, kazi sayfasi, ikinci ekran, lambalar)
+lit = ["cab_inside_lit"]
+
+[scripts]
+step = "bagger288_cark.luau"
+render = "bagger288_gorunus.luau"
+cab = "bagger288_kabin.luau"
+
+# --- govdeler ---
+[[body]]
+name = "undercarriage"
+part = "undercarriage"
+mass = 52000
+center_of_mass = [0, 0.96, 0]
+inertia_box = [
+  { box = [0.42, 0.264, 2.94], at = [2.736, 0.816, 0] },
+  { box = [0.42, 0.264, 2.94], at = [-2.736, 0.816, 0] },
+  { box = [1.92, 0.42, 1.44], at = [0, 1.38, 0] },
+  { box = [1.08, 0.24, 1.08], at = [0, 2.04, 0] },
+]
+hull = true                          # alti yumusak topragi ezer; yokken kucuk tumsekte takilip kaliyordu
+nose = { run = 0.96, rise = 0.48 }     # karnin on alt kenari egik: yigina saplanmaz, ustune cikar
+shape = [
+  { box = [1.8, 0.42, 1.68], at = [0, 1.38, 0.24] },
+  { box = [0.42, 0.096, 1.944], at = [2.736, 1.08, -0.996] },
+  { box = [0.42, 0.096, 1.944], at = [-2.736, 1.08, -0.996] },
+  { box = [0.62, 0.65, 0.62], at = [0, 2.45, 0] },
+]
+
+# Kule uc halka menteseyle doner (her biri +-175 derece, toplam her yone ~1,4 tur), pompali pistonlar surer: surum 35'e kadar tek "set"
+# ekseni ve pompasiz tutma pistonuyla donuyordu, bir yere dayaninca istek birikiyor, kule takiliyor ve silkiniyordu
+[[body]]
+name = "kule_halka1"
+part = "kule_halka1"
+mass = 3000
+origin = [0, 3.2, 0]
+center_of_mass = [0, 3.2, 0]
+inertia = [100000, 250000, 100000]
+shape = [{ ground = false, box = [0.01, 0.01, 0.01], at = [0, 3.2, 0] }]
+
+[[body]]
+name = "kule_halka2"
+part = "kule_halka2"
+mass = 3000
+origin = [0, 3.2, 0]
+center_of_mass = [0, 3.2, 0]
+inertia = [100000, 250000, 100000]
+shape = [{ ground = false, box = [0.01, 0.01, 0.01], at = [0, 3.2, 0] }]
+
+[[body]]
+name = "tower"
+part = "tower"
+mass = 21000
+origin = [0, 3.2, 0]
+center_of_mass = [0.34, 4.44, -2.68]
+shape = [
+  { box = [1.07, 0.2, 2], at = [0.23, 3.45, -0.4] },
+  { box = [0.85, 0.9, 1], at = [0, 4.55, -0.2] },
+  { box = [0.9, 1.8, 0.5], at = [0, 7.25, -0.5] },
+  { box = [1.06, 0.15, 3], at = [0.17, 3.55, -5.2] },
+  { box = [0.98, 0.6, 2.2], at = [0.1, 4.3, -5] },
+  { box = [1.05, 0.45, 0.55], at = [0.18, 4.15, -7.65] },
+  { box = [0.68, 0.05, 0.85], at = [1.75, 4.775, 1.9] },
+  { box = [0.68, 0.05, 0.85], at = [1.75, 6.525, 1.9] },
+]
+
+# Arka bant: once dikey pimde saga-sola doner (tail_post), sonra yatay pimde alcalir (tail)
+[[body]]
+name = "tail_post"
+part = "tail_post"
+mass = 1000
+origin = [-1.55, 2.97, 1.68]
+center_of_mass = [-1.55, 2.97, 1.68]
+inertia = [3000, 3000, 3000]
+shape = [
+  { box = [0.1, 0.1, 0.1], at = [-1.55, 2.97, 1.68], ground = false },
+]
+
+[[body]]
+name = "tail"
+part = "tail"
+mass = 5000
+origin = [-1.55, 2.85, 2.4]
+center_of_mass = [-1.55, 4.3, -5]
+shape = [
+  { box = [0.56, 0.03, 6.9051], at = [-1.55, 4.4914, -4.3073], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.605, 6.4801], at = [-0.96, 5.1521, -4.5805], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.605, 6.3801], at = [-2.14, 5.1763, -4.6776], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.56, 0.36, 0.03], at = [-1.55, 3.1993, 2.4871], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.56, 0.03, 0.2121], at = [-1.55, 3.0064, 2.306], rot_deg = [-31, 0, 0], grains = true },
+  { box = [0.03, 0.42, 0.15], at = [-0.96, 3.3687, 1.8079], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.58, 0.275], at = [-0.96, 3.4211, 2.259], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.335, 1.775], at = [-0.96, 4.9549, 0.0133], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.4, 0.25], at = [-2.14, 3.3734, 1.706], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.385, 0.275], at = [-2.14, 3.2319, 2.2118], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.03, 0.335, 1.675], at = [-2.14, 4.9791, -0.0837], rot_deg = [14, 0, 0], grains = true },
+]
+
+# kol: govde, carkin icindeki sabit yay sac ve ic oluk, kovalarin yan koruma saclari, kol hattinin oluga
+[[body]]
+name = "boom"
+part = "boom"
+mass = 9500
+origin = [0, 5.25, 1.4]
+center_of_mass = [0.1, 5.25, 6.2]
+shape = [
+  { box = [0.52, 0.2495, 0.03], at = [0, 3.9926, 10.6302], rot_deg = [79.625, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 4.1558, 11.0607], rot_deg = [58.875, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 4.4608, 11.4056], rot_deg = [38.125, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 4.8683, 11.6199], rot_deg = [17.375, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 5.3253, 11.676], rot_deg = [-3.375, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 5.7725, 11.5666], rot_deg = [-24.125, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 6.1519, 11.3058], rot_deg = [-44.875, 0, 0], grains = true },
+  { box = [0.52, 0.2495, 0.03], at = [0, 6.4143, 10.9275], rot_deg = [-65.625, 0, 0], grains = true },
+  { box = [1.096, 0.03, 0.6], at = [-0.304, 5.404, 10.16], rot_deg = [0, 0, 45], grains = true },
+  { box = [1.0112, 0.07, 0.03], at = [-0.3145, 5.5345, 10.79], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.7354, 0.2, 0.03], at = [-0.4214, 5.6114, 10.79], rot_deg = [0, 0, 45], grains = true },
+  { box = [1.0112, 0.07, 0.03], at = [-0.3145, 5.5345, 9.58], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.7354, 0.2, 0.03], at = [-0.4214, 5.6114, 9.58], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.02, 0.25, 0.59], at = [0.5, 6.05, 10.16], grains = true },
+  { box = [0.02, 0.09, 0.42], at = [0.5, 6.38, 10.27], grains = true },
+  { box = [0.02, 0.4412, 0.34], at = [0.62, 6.5448, 11.5322], rot_deg = [-48.8333, 0, 0], grains = true },
+  { box = [0.02, 0.4412, 0.34], at = [0.62, 6.9225, 10.8015], rot_deg = [-76.5, 0, 0], grains = true },
+  { box = [0.02, 0.4412, 0.34], at = [0.62, 6.9177, 9.979], rot_deg = [-104.167, 0, 0], grains = true },
+  { box = [0.02, 0.4412, 0.34], at = [-0.62, 6.5448, 11.5322], rot_deg = [-48.8333, 0, 0], grains = true },
+  { box = [0.02, 0.4412, 0.34], at = [-0.62, 6.9225, 10.8015], rot_deg = [-76.5, 0, 0], grains = true },
+  { box = [0.02, 0.4412, 0.34], at = [-0.62, 6.9177, 9.979], rot_deg = [-104.167, 0, 0], grains = true },
+  { box = [0.12, 0.25, 1.75], at = [1.25, 5.25, 9] },
+  { box = [0.05, 0.2, 1.07], at = [-0.74, 5.25, 8.47] },
+  { box = [1.05, 0.3, 0.3], at = [0.28, 5.25, 7.4] },
+  { box = [0.5, 0.5, 2.9], at = [0, 5.25, 4.3] },
+  { box = [0.29, 0.03, 4.565], at = [-1.5, 4.44, 6.515], grains = true },
+  { box = [0.1331, 0.03, 4.565], at = [-1.119, 4.529, 6.515], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.1331, 0.03, 4.565], at = [-1.881, 4.529, 6.515], rot_deg = [0, 0, -45], grains = true },
+  { box = [0.03, 0.345, 3.79], at = [-1.03, 4.975, 5.74], grains = true },
+  { box = [0.03, 0.445, 4.565], at = [-1.97, 5.075, 6.515], grains = true },
+  { box = [0.44, 0.525, 0.03], at = [-1.5, 4.995, 11.08], grains = true },
+]
+
+# cark: sekiz kova tek kesici govde; iki yani da kesen yanakli, saga da sola da kazar
+[[body]]
+name = "wheel"
+part = "wheel"
+mass = 3500
+origin = [0, 5.25, 10.4]
+center_of_mass = [0, 5.25, 10.4]
+inertia = [12000, 6500, 6500]
+cut = { sharpness = 0.02 }
+grains = true
+shape = [
+  { box = [0.545, 0.03, 0.3275], at = [0, 5.25, 12.1125] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 5.7881, 12.3908], rot_deg = [-95.2209, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 5.5729, 12.0614], rot_deg = [-11, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 5.5729, 12.0614], rot_deg = [-11, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 6.4609, 11.6109], rot_deg = [-45, 0, 0] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 7.0382, 11.4272], rot_deg = [-140.221, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 6.6531, 11.3464], rot_deg = [-56, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 6.6531, 11.3464], rot_deg = [-56, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 6.9625, 10.4], rot_deg = [-90, 0, 0] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 7.2408, 9.8619], rot_deg = [174.779, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 6.9114, 10.0771], rot_deg = [-101, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 6.9114, 10.0771], rot_deg = [-101, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 6.4609, 9.1891], rot_deg = [-135, 0, 0] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 6.2772, 8.6118], rot_deg = [129.779, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 6.1964, 8.9969], rot_deg = [-146, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 6.1964, 8.9969], rot_deg = [-146, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 5.25, 8.6875] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 4.7119, 8.4092], rot_deg = [84.7791, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 4.9271, 8.7386], rot_deg = [169, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 4.9271, 8.7386], rot_deg = [169, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 4.0391, 9.1891], rot_deg = [135, 0, 0] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 3.4618, 9.3728], rot_deg = [39.7791, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 3.8469, 9.4536], rot_deg = [124, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 3.8469, 9.4536], rot_deg = [124, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 3.5375, 10.4], rot_deg = [90, 0, 0] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 3.2592, 10.9381], rot_deg = [-5.2209, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 3.5886, 10.7229], rot_deg = [79, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 3.5886, 10.7229], rot_deg = [79, 0, 0] },
+  { box = [0.545, 0.03, 0.3275], at = [0, 4.0391, 11.6109], rot_deg = [45, 0, 0] },
+  { box = [0.545, 0.03, 0.5404], at = [0, 4.2228, 12.1882], rot_deg = [-50.2209, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [-0.545, 4.3036, 11.8031], rot_deg = [34, 0, 0] },
+  { box = [0.025, 0.38, 0.3075], at = [0.545, 4.3036, 11.8031], rot_deg = [34, 0, 0] },
+]
+
+[[body]]
+name = "boom_rake_a_z"
+part = "boom_rake_a_z"
+mass = 200
+origin = [-1.5, 4.65, 6.405]
+center_of_mass = [-1.5, 4.65, 6.405]
+inertia = [100, 100, 100]
+shape = [
+  { box = [0.05, 0.05, 0.2], at = [-1.5, 4.65, 6.405], ground = false },
+]
+
+[[body]]
+name = "boom_rake_a"
+part = "boom_rake_a"
+mass = 120
+origin = [-1.5, 4.65, 6.405]
+center_of_mass = [-1.5, 4.65, 6.405]
+inertia = [731.025, 731.025, 60]
+grains = true
+shape = [
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 10.68], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 10.0223], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 9.3646], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 8.7069], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 8.0492], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 7.3915], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 6.7338], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 6.0762], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 5.4185], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 4.7608], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 4.1031], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 3.4454], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 2.7877], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 4.65, 2.13], ground = false },
+]
+
+[[body]]
+name = "boom_rake_b_z"
+part = "boom_rake_b_z"
+mass = 200
+origin = [-1.5, 5.25, 6.405]
+center_of_mass = [-1.5, 5.25, 6.405]
+inertia = [100, 100, 100]
+shape = [
+  { box = [0.05, 0.05, 0.2], at = [-1.5, 5.25, 6.405], ground = false },
+]
+
+[[body]]
+name = "boom_rake_b"
+part = "boom_rake_b"
+mass = 120
+origin = [-1.5, 5.25, 6.405]
+center_of_mass = [-1.5, 5.25, 6.405]
+inertia = [731.025, 731.025, 60]
+grains = true
+shape = [
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 10.3512], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 9.6935], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 9.0358], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 8.3781], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 7.7204], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 7.0627], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 6.405], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 5.7473], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 5.0896], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 4.4319], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 3.7742], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 3.1165], ground = false },
+  { box = [0.275, 0.14, 0.025], at = [-1.5, 5.25, 2.4588], ground = false },
+]
+
+[[body]]
+name = "tail_rake_a_z"
+part = "tail_rake_a_z"
+mass = 200
+origin = [-1.55, 4.7399, -4.436]
+center_of_mass = [-1.55, 4.7399, -4.436]
+inertia = [100, 100, 100]
+shape = [
+  { box = [0.05, 0.05, 0.2], at = [-1.55, 4.7399, -4.436], ground = false },
+]
+
+[[body]]
+name = "tail_rake_a"
+part = "tail_rake_a"
+mass = 120
+origin = [-1.55, 4.7399, -4.436]
+center_of_mass = [-1.55, 4.7399, -4.436]
+inertia = [1610.79, 1610.79, 60]
+grains = true
+shape = [
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.1577, 1.9099], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.3159, 1.2753], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.4741, 0.6407], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.6324, 0.0061], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.7906, -0.6285], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.9488, -1.263], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.107, -1.8976], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.2652, -2.5322], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.4235, -3.1668], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.5817, -3.8014], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.7399, -4.436], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.8981, -5.0705], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.0563, -5.7051], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.2146, -6.3397], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.3728, -6.9743], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.531, -7.6089], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.6892, -8.2435], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.8474, -8.878], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.0057, -9.5126], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.1639, -10.1472], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.3221, -10.7818], rot_deg = [14, 0, 0], ground = false },
+]
+
+[[body]]
+name = "tail_rake_b_z"
+part = "tail_rake_b_z"
+mass = 200
+origin = [-1.55, 5.3399, -4.436]
+center_of_mass = [-1.55, 5.3399, -4.436]
+inertia = [100, 100, 100]
+shape = [
+  { box = [0.05, 0.05, 0.2], at = [-1.55, 5.3399, -4.436], ground = false },
+]
+
+[[body]]
+name = "tail_rake_b"
+part = "tail_rake_b"
+mass = 120
+origin = [-1.55, 5.3399, -4.436]
+center_of_mass = [-1.55, 5.3399, -4.436]
+inertia = [1610.79, 1610.79, 60]
+grains = true
+shape = [
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.8368, 1.5926], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 3.995, 0.958], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.1533, 0.3234], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.3115, -0.3112], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.4697, -0.9457], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.6279, -1.5803], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.7861, -2.2149], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 4.9444, -2.8495], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.1026, -3.4841], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.2608, -4.1187], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.419, -4.7533], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.5772, -5.3878], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.7355, -6.0224], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 5.8937, -6.657], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.0519, -7.2916], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.2101, -7.9262], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.3683, -8.5608], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.5266, -9.1953], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.6848, -9.8299], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.52, 0.14, 0.025], at = [-1.55, 6.843, -10.4645], rot_deg = [14, 0, 0], ground = false },
+]
+
+
+# Hic hareket etmeyen mentese. "set" eksenleri aciyi okuduklari menteseye gore tutar: kule donusunu okurken (surum 3-7) kule
+# dondukce arka tirmiklar da yatiyor, 13 m'lik ucu bandin altindan yere sarkiyordu. Hepsi artik bunu okur, acisi hep 0
+[[body]]
+name = "sabit"
+part = "sabit"
+mass = 50
+origin = [0, 1.15, 0]
+center_of_mass = [0, 1.15, 0]
+inertia = [5, 5, 5]
+shape = [
+  { box = [0.1, 0.1, 0.1], at = [0, 1.15, 0], ground = false },
+]
+
+[[body]]
+name = "ses"
+part = "ses"
+mass = 50
+origin = [0.3, 1.15, 0]
+center_of_mass = [0.3, 1.15, 0]
+inertia = [5, 5, 5]
+shape = [
+  { box = [0.1, 0.1, 0.1], at = [0.3, 1.15, 0], ground = false },
+]
+
+# --- eklemler ---
+[[joint]]
+name = "sabit"
+kind = "hinge"
+parent = "undercarriage"
+child = "sabit"
+at = [0, 1.15, 0]
+axis = [-1, 0, 0]
+min_deg = -1
+max_deg = 1
+
+# kule donerken pompadan yag istensin diye bos donen eklem: hidrolik sesi bundan gelir
+[[joint]]
+name = "ses"
+kind = "hinge"
+parent = "undercarriage"
+child = "ses"
+at = [0.3, 1.15, 0]
+axis = [-1, 0, 0]
+min_deg = -175
+max_deg = 175
+
+# kule: uc halka menteseyi betik sirayla surer, biri sinirina gelince oteki devralir. Arti = sola
+[[joint]]
+name = "kule1"
+kind = "hinge"
+parent = "undercarriage"
+child = "kule_halka1"
+at = [0, 3.2, 0]
+axis = [0, 1, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "kule2"
+kind = "hinge"
+parent = "kule_halka1"
+child = "kule_halka2"
+at = [0, 3.2, 0]
+axis = [0, 1, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "kule3"
+kind = "hinge"
+parent = "kule_halka2"
+child = "tower"
+at = [0, 3.2, 0]
+axis = [0, 1, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "boom_lift"
+kind = "hinge"
+parent = "tower"
+child = "boom"
+at = [0, 5.25, 1.4]
+axis = [-1, 0, 0]
+min_deg = -28
+max_deg = 25
+
+[[joint]]
+name = "tail_swing"
+kind = "hinge"
+parent = "tower"
+child = "tail_post"
+at = [-1.55, 2.97, 1.68]
+axis = [0, 1, 0]
+min_deg = 0
+max_deg = 30
+
+[[joint]]
+name = "tail_lift"
+kind = "hinge"
+parent = "tail_post"
+child = "tail"
+at = [-1.55, 2.85, 2.4]
+axis = [1, 0, 0]
+min_deg = -14
+max_deg = 0
+
+# Surekli donus: menteseler 175 derecede durur. "set" ekseni betikten istenen aciyi alir ve siniri yoktur;
+# ayni yondeki "trim" yalniz ram'in gucunu verir, ona hic komut verilmez.
+[[joint]]
+name = "wheel"
+kind = "gimbal"
+parent = "boom"
+child = "wheel"
+at = [0, 5.25, 10.4]
+axes = [
+  { name = "spin", axis = [-1, 0, 0], set = true, reads = "sabit" },
+  { name = "trim", axis = [-1, 0, 0], min_deg = -170, max_deg = 170 },
+]
+
+[[joint]]
+name = "boom_rake_a_z"
+kind = "slider"
+parent = "boom"
+child = "boom_rake_a_z"
+at = [-1.5, 4.65, 6.405]
+axis = [0, 0, 1]
+min = -0.35
+max = 0.35
+
+[[joint]]
+name = "boom_rake_a"
+kind = "slider"
+parent = "boom_rake_a_z"
+child = "boom_rake_a"
+at = [-1.5, 4.65, 6.405]
+axis = [0, 1, 0]
+min = -0.05
+max = 0.65
+
+[[joint]]
+name = "boom_rake_b_z"
+kind = "slider"
+parent = "boom"
+child = "boom_rake_b_z"
+at = [-1.5, 5.25, 6.405]
+axis = [0, 0, 1]
+min = -0.35
+max = 0.35
+
+[[joint]]
+name = "boom_rake_b"
+kind = "slider"
+parent = "boom_rake_b_z"
+child = "boom_rake_b"
+at = [-1.5, 5.25, 6.405]
+axis = [0, 1, 0]
+min = -0.65
+max = 0.05
+
+[[joint]]
+name = "tail_rake_a_z"
+kind = "slider"
+parent = "tail"
+child = "tail_rake_a_z"
+at = [-1.55, 4.7399, -4.436]
+axis = [0, 0, 1]
+min = -0.35
+max = 0.35
+
+[[joint]]
+name = "tail_rake_a"
+kind = "slider"
+parent = "tail_rake_a_z"
+child = "tail_rake_a"
+at = [-1.55, 4.7399, -4.436]
+axis = [0, 1, 0]
+min = -0.05
+max = 0.65
+
+[[joint]]
+name = "tail_rake_b_z"
+kind = "slider"
+parent = "tail"
+child = "tail_rake_b_z"
+at = [-1.55, 5.3399, -4.436]
+axis = [0, 0, 1]
+min = -0.35
+max = 0.35
+
+[[joint]]
+name = "tail_rake_b"
+kind = "slider"
+parent = "tail_rake_b_z"
+child = "tail_rake_b"
+at = [-1.55, 5.3399, -4.436]
+axis = [0, 1, 0]
+min = -0.65
+max = 0.05
+
+
+# --- palet ---
+[[track_pair]]
+name = "tracks"
+x = 2.28
+axle_y = 0.6
+stations = 7
+spacing = 1.02
+radius = 0.6
+width = 1.08
+# ileri cekis guclu, yana kayma kolay: oldugu yerde donerken paletler yana surtunup makineyi tutmasin
+# keyed: pabuclarda celik tirnak (0 duz lastik, 1 tam tirnak); ikisi de oyunun dozerindeki deger
+keyed = 1.0
+longitudinal_friction = 2.25
+# 0.45'te paletlerin donmeye direnci (~500-600 kNm) kule motorundan azdi: cark takilinca kule yerine alt govde donuyordu
+lateral_friction = 0.8
+
+# --- surucu ve kumandalar ---
+[[seat]]
+name = "seat"
+body = "tower"
+eye = [1.75, 6, 1.95]
+fov_deg = 75
+# dis kamera: oyunun varsayilani yukleyici boyunda, Takraf'a cok yakin kaliyordu (surum 39). Kule ortasina bakar
+chase_distance_scale = 1.6
+chase_focus = { body = "tower", at = [0, 5.5, 1.0] }
+part = "cab_inside_seat"
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+
+# surucu koltuk parcasinin orijinine oturur, eller iki oyun kolunu tutar
+[[driver]]
+seat = "seat"
+clip = "Sit"
+on = "cab_inside_seat"
+hands = [{ part = "cab_inside_el_l", mark = "grip" }, { part = "cab_inside_el_r", mark = "grip" }]
+feet = [{ part = "cab_inside_pedal_l", mark = "pad" }, { part = "cab_inside_pedal_r", mark = "pad" }]
+
+[[control]]
+name = "throttle"
+kind = "axis"
+label = "Drive tracks"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "-LS y"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+kind = "axis"
+label = "Steer tracks"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+kind = "hold"
+label = "Brake"
+key = "Space"
+pad = "A"
+stick = "right button 2"
+
+[[control]]
+name = "slew"
+kind = "axis"
+label = "Slew tower"
+ends = ["right", "left"]
+key = "Left / Right"
+pad = "LB + -RS x"
+stick = "-right x"
+
+[[control]]
+name = "boom"
+kind = "axis"
+label = "Wheel boom"
+ends = ["lower", "raise"]
+key = "Up / Down"
+pad = "LB + RS y"
+stick = "right y"
+
+[[control]]
+name = "tail_swing"
+kind = "axis"
+label = "Discharge belt swing"
+ends = ["left", "right"]
+key = "L / J"
+pad = "d-pad right / d-pad left"
+stick = "right hat right / right hat left"
+
+[[control]]
+name = "tail_lift"
+kind = "axis"
+label = "Discharge belt height"
+ends = ["lower", "raise"]
+key = "O / K"
+pad = "d-pad up / d-pad down"
+stick = "right hat up / right hat down"
+
+[[control]]
+name = "dig"
+kind = "toggle"
+label = "Bucket wheel on/off"
+key = "R"
+pad = "B"
+stick = "right button 4"
+
+[[control]]
+name = "horn"
+kind = "hold"
+label = "Horn"
+key = "H"
+
+[[filter]]
+name = "mix"
+throttle = "throttle.value"
+steer = "steer.value"
+
+# --- guc ---
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 2.0
+idle_rpm = 700
+rated_rpm = 1750
+power = 1900000
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "mix.left"
+right = "mix.right"
+brake = "brake.value"
+rimpull = 1300000
+top_speed = 1.5
+# donuste bantlarin en cok hizi, top_speed'in payi. pivot: tek palet dururken (~17 derece/sn), turn: paletler ters donerken (~16 derece/sn)
+pivot_speed = 0.9
+turn_speed = 0.42
+# 1: yuk altinda hizini korur (oyunun dozerindeki deger); yazilmazsa 0'dir ve donerken surunme araci neredeyse durdurur
+load_sense = 1.0
+stroke_s = 1.0
+brake_rise_s = 0.6
+
+# kuleyi dondurme ve tutma gucu, 400 kN x 2 m = 800 kNm: paletlerin direncinden (~870-1000 kNm) az kalmali.
+# rate_deg = betikteki KULE_HIZ. Betik durursa ilk halka kumandayla doner
+[[ram]]
+name = "kule1_ram"
+joint = "kule1"
+pump = "pump"
+ask = "slew.value"
+rate_deg = 8
+force = 400000
+lever = 2.0
+
+[[ram]]
+name = "kule2_ram"
+joint = "kule2"
+pump = "pump"
+rate_deg = 8
+force = 400000
+lever = 2.0
+
+[[ram]]
+name = "kule3_ram"
+joint = "kule3"
+pump = "pump"
+rate_deg = 8
+force = 400000
+lever = 2.0
+
+[[ram]]
+name = "slew_ses"
+joint = "ses"
+pump = "pump"
+ask = "slew.value"
+rate_deg = 0.2
+force = 20000
+lever = 2.0
+
+[[ram]]
+name = "boom_ram"
+joint = "boom_lift"
+pump = "pump"
+ask = "boom.value"
+rate_deg = 3
+force = 1200000
+lever = 2.0
+
+[[ram]]
+name = "tail_swing_ram"
+joint = "tail_swing"
+pump = "pump"
+ask = "tail_swing.value"
+rate_deg = 4
+force = 300000
+lever = 2.0
+
+[[ram]]
+name = "tail_lift_ram"
+joint = "tail_lift"
+pump = "pump"
+ask = "tail_lift.value"
+rate_deg = 2
+force = 800000
+lever = 2.0
+
+# pompasiz: carki yalniz gucuyle tutar. 150 kN x 2 m = 300 kNm
+[[ram]]
+name = "wheel_hold"
+joint = "wheel.trim"
+rate_deg = 45
+force = 150000
+lever = 2.0
+
+[[ram]]
+name = "sabit_hold"
+joint = "sabit"
+rate_deg = 1
+force = 20000
+lever = 2.0
+
+[[ram]]
+name = "boom_rake_a_z_ram"
+joint = "boom_rake_a_z"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "boom_rake_a_ram"
+joint = "boom_rake_a"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "boom_rake_b_z_ram"
+joint = "boom_rake_b_z"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "boom_rake_b_ram"
+joint = "boom_rake_b"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "tail_rake_a_z_ram"
+joint = "tail_rake_a_z"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "tail_rake_a_ram"
+joint = "tail_rake_a"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "tail_rake_b_z_ram"
+joint = "tail_rake_b_z"
+pump = "pump"
+rate = 4
+relief = 400000
+
+[[ram]]
+name = "tail_rake_b_ram"
+joint = "tail_rake_b"
+pump = "pump"
+rate = 4
+relief = 400000
+
+
+[[engine_voice]]
+name = "diesel"
+engine = "engine"
+cylinders = 8
+strokes = 4
+ignition = "compression"
+firing_order = [1, 8, 4, 3, 6, 5, 7, 2]
+runners_m = [0.5, 0.55, 0.6, 0.65, 0.65, 0.6, 0.55, 0.5]
+block_modes_hz = [95, 180, 340, 720, 1500]
+gain = 0.6
+sample_gain = 1.0
+samples = [
+  { file = "bagger288_motor_700.wav", rpm = 700 },
+  { file = "bagger288_motor_1000.wav", rpm = 1000 },
+  { file = "bagger288_motor_1350.wav", rpm = 1350 },
+  { file = "bagger288_motor_1750.wav", rpm = 1750 },
+]
+start = { file = "bagger288_mars.wav", gain = 0.8, fade_s = 0.4, rpm = 700, settle_s = 0.8 }
+
+[[horn]]
+control = "horn"
+file = "bagger288_korna.wav"
+release_s = 1.0
+
+# palet: pabuc tikirtisi ve bandin surekli homurtusu, iki bandin gercek hiziyla
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["bagger288_pabuc1.wav", "bagger288_pabuc2.wav", "bagger288_pabuc3.wav", "bagger288_pabuc4.wav"]
+beds = [{ file = "bagger288_palet_yavas.wav", speed = 0.5 }, { file = "bagger288_palet_hizli.wav", speed = 1.2 }]
+hit_gain = 0.7
+bed_gain = 0.7
+full_speed = 1.2
+
+# kova sesi: cark 45 derece dondukce gorunus betigi calar
+[[klonk]]
+name = "kova"
+files = ["bagger288_kova1.wav", "bagger288_kova2.wav", "bagger288_kova3.wav"]
+gain = 0.45
+pitch = 0.08
+spread = 0.2
+
+# kol silindirlerinin sesi: oyunun kendi hidrolik inlemesi; pompadan yag istenince (kol ve kule) duyulur. Ikinci bir [[klonk]] olamaz
+[[pump_voice]]
+pump = "pump"
+whine = true
+
+# --- surum 27: kabin eklemeleri
+# kazi derinligi: cark disinin en alt kosesi (cark donerken hep en alttaki kova). Tutunca adim betigi kol pistonuyla derinligi korur
+[[grade_hold]]
+name = "hold"
+body = "undercarriage"
+edge = { body = "wheel", across = [1.0, 0.0, 0.0], width = 1.09 }
+engine = "engine"
+step = 0.05
+offset_max = 3.0
+
+[[screen]]
+name = "grade_screen"
+anchor = "cab_inside_lit_grade"
+needle = "cab_inside_lit_grade_n"
+from_needle = [0.0, 0.0, 0.003]
+half = [0.046, 0.033]
+hold = "hold"
+rev = "engine.rpm"
+rev_full = 2400
+gauge_s = 0.15
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "hold"
+end = "left"
+at = [-0.032, -0.072, 0.0]
+turn_deg = 0
+height = 0.06
+width = 0.012
+step = 0.05
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "hold"
+end = "right"
+at = [0.032, -0.072, 0.0]
+turn_deg = 0
+height = 0.06
+width = 0.012
+step = 0.05
+
+# farlar: geceleyin biri koltuktayken yanar
+[[lamp]]
+part = "tower"
+at = [1.3000, 3.2650, 2.9200]
+aim = [0.0000, -0.3500, 1.0000]
+
+[[lamp]]
+part = "tower"
+at = [1.7500, 3.2650, 2.9200]
+aim = [0.0000, -0.3500, 1.0000]
+
+[[lamp]]
+part = "tower"
+at = [2.2000, 3.2650, 2.9200]
+aim = [0.0000, -0.3500, 1.0000]
+
+[[lamp]]
+part = "undercarriage"
+at = [-0.8000, 1.2000, 1.6300]
+aim = [0.0000, -0.2000, 1.0000]
+
+[[lamp]]
+kind = "tail"
+part = "undercarriage"
+at = [-0.8000, 1.2000, -1.6300]
+aim = [0.0000, 0.0000, -1.0000]
+
+[[lamp]]
+part = "undercarriage"
+at = [0.8000, 1.2000, 1.6300]
+aim = [0.0000, -0.2000, 1.0000]
+
+[[lamp]]
+kind = "tail"
+part = "undercarriage"
+at = [0.8000, 1.2000, -1.6300]
+aim = [0.0000, 0.0000, -1.0000]
+
+[[lamp]]
+part = "boom"
+at = [-0.7200, 0.4200, 6.2900]
+aim = [0.2160, -0.2500, 1.0000]
+
+[[lamp]]
+part = "boom"
+at = [0.9500, 0.4200, 6.2900]
+aim = [-0.2850, -0.2500, 1.0000]
+
+
+[wipers]
+sweep_deg = 70
+period_s = 1.4
+
+# donen uyari lambasi kule tepesinde: koltuga oyunun "Warning light" dugmesini ekler
+[warning_light]
+part = "tower"
+at = [-0.8000, 5.5950, -1.2000]
+
+[[tell_tale]]
+part = "cab_inside_tt_park"
+when = "park_brake"
+
+[[tell_tale]]
+part = "cab_inside_tt_uyari"
+when = "warning_light"
+
+[[key_fob]]
+part = "cab_inside_fob"
+length = 0.12
+damping = 0.12
+max_deg = 60

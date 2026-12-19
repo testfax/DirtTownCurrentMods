@@ -1,9 +1,7 @@
-format = 2
-id = "cz_580_paver"
+# CZ 580 Paver: the machine, in the game's own format (official\cz_580_paver). This file is for the mod loader.
+# The loader takes no DLL from a package that holds a machine: the asphalt is in the package beside it, cz_580_asphalt.
 name = "CZ 580 Paver"
-author = "CZ"
-version = 18
-
-[[item]]
-id = "cz_580_paver"
-file = "cz_580_paver.toml"
+version = "1.2.2"
+description = "A tracked road paver: trucks tip into its hopper, the screed follows the ground. Needs CZ 580 Asphalt, in the same zip."
+loader = "2.4"
+enabled = true

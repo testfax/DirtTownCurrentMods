@@ -1,0 +1,565 @@
+# Electric rope shovel. x = left, y = up, z = forward, ground y = 0. Rest pose: handle straight down, dipper mouth forward.
+name = "Electric Rope Shovel"
+
+[scripts]
+step = "rope_shovel.luau"
+render = "rope_shovel_render.luau"
+cab = "rope_shovel_cab.luau"
+
+[tune]
+ramp_s = { value = 0.7, min = 0.05, max = 3.0 }
+release_s = { value = 0.35, min = 0.05, max = 2.0 }
+hold_gain = { value = 4.0, min = 0.0, max = 20.0 }       # how hard the crowd pulls the dipper back to grade, m/s a metre off
+hold_speed = { value = 0.6, min = 0.05, max = 2.0 }      # fastest it comes down or up to grade, m/s
+hold_release = { value = 0.25, min = 0.0, max = 0.9 }    # crowd lever past this takes over from the grade hold
+
+[model]
+file = "rope_shovel.mesh"
+rig = "rope_shovel_rig.toml"
+inside = ["cab_"]
+lit = ["cab_gps", "cab_lit"]
+color = [0.91, 0.91, 0.88]
+trim = [0.13, 0.33, 0.30]
+station_color = [0.90, 0.64, 0.08]
+
+[[body]]
+name = "chassis"
+part = "base"
+mass = 76000
+center_of_mass = [0.0, 0.5, 0.0]
+inertia_box = [4.0, 0.9, 4.6]
+friction = 0.05
+damping = { linear = 0.2, angular = 0.8 }
+# A last stop if the tracks ever sink far too deep: high up and small, so no lump of dirt between the tracks can lift it, and slick.
+shape = [{ box = [1.2, 0.15, 1.8], at = [0.0, 1.55, 0.0], ground = true }]
+
+[[body]]
+name = "slew_ring1"
+origin = [0.0, 2.36, 0.0]
+mass = 6000
+center_of_mass = [0.0, 2.36, 0.0]
+inertia = [200000, 500000, 200000]
+shape = [{ ground = false, box = [0.01, 0.01, 0.01], at = [0.10, 2.34, 0.0] }]
+
+[[body]]
+name = "slew_ring2"
+origin = [0.0, 2.36, 0.0]
+mass = 6000
+center_of_mass = [0.0, 2.36, 0.0]
+inertia = [200000, 500000, 200000]
+shape = [{ ground = false, box = [0.01, 0.01, 0.01], at = [0.20, 2.34, 0.0] }]
+
+[[body]]
+name = "house"
+origin = [0.0, 2.36, 0.0]
+part = "house"
+mass = 52000
+center_of_mass = [0.0, 2.7, -1.9]
+inertia_box = [3.6, 2.2, 5.0]
+shape = [
+  { box = [3.6, 0.28, 5.3], at = [0.0, 2.72, -2.1], ground = false },
+  { box = [2.9, 1.38, 3.55], at = [0.0, 4.38, -3.75], ground = false },
+  { box = [0.95, 2.5, 1.55], at = [-2.4, 5.5, 1.45], ground = false },
+  { box = [0.85, 0.8, 1.3], at = [-2.35, 3.8, 1.4], ground = false },
+]
+
+[[body]]
+name = "counterweight"
+origin = [0.0, 3.5, -8.0]
+mass = 26000
+center_of_mass = [0.0, 2.7, -8.0]
+inertia = [28000, 108000, 117000]
+shape = [{ box = [3.2, 0.95, 0.6], at = [0.0, 3.5, -8.07], ground = false }]
+
+[[body]]
+name = "saddle"
+part = "saddle"
+origin = [0.0, 7.81, 6.95]
+mass = 4000
+center_of_mass = [0.0, 7.81, 6.95]
+inertia = [30000, 30000, 30000]
+shape = [{ ground = false, box = [0.01, 0.01, 0.01], at = [0.0, 7.81, 6.95] }]
+
+# the handle and the dipper are one welded piece
+[[body]]
+name = "handle"
+part = "handle"
+origin = [0.0, 7.81, 6.95]
+mass = 18000
+center_of_mass = [0.0, 4.6, 7.0]
+inertia = [160000, 42000, 160000]
+cut = { sharpness = 0.02, face = { width = 3.0, height = 2.5, thickness = 0.06, at = [0.0, 3.05, 8.15] } }
+shape = [
+  { box = [1.58, 0.04, 1.14], at = [0.0, 4.45, 6.80], ground = false, grains = true },
+  { box = [1.58, 0.04, 1.48], at = [0.0, 2.34, 7.05], rot_deg = [18.3, 0, 0], grains = true },
+  { box = [0.04, 0.80, 1.18], at = [1.55, 3.62, 6.85], grains = true },
+  { box = [0.04, 0.80, 1.18], at = [-1.55, 3.62, 6.85], grains = true },
+  { box = [0.04, 0.42, 0.62], at = [1.55, 2.44, 7.62], grains = true },
+  { box = [0.04, 0.42, 0.62], at = [-1.55, 2.44, 7.62], grains = true },
+  { box = [1.50, 0.02, 0.42], at = [0.0, 1.70, 8.78], rot_deg = [25.0, 0, 0], grains = true },
+]
+
+[[body]]
+name = "door"
+part = "door"
+origin = [0.0, 4.46, 5.52]
+mass = 4500
+damping = { linear = 0.2, angular = 0.18 }
+center_of_mass = [0.0, 3.55, 5.327]
+inertia = [4500, 21000, 18000]
+solver = { velocity_steps = 120, position_steps = 30 }
+shape = [{ box = [1.54, 0.84, 0.05], at = [0.0, 3.54, 5.56], ground = false, grains = true }]
+
+# Access flight: its body is driven by a normal hinge and hydraulic ram.
+[[body]]
+name = "access_flight"
+part = "access_ladder"
+drawn = "body"
+origin = [-3.865, 2.98, -5.0]
+mass = 180
+center_of_mass = [-3.865, 1.55, -6.05]
+inertia = [240, 150, 210]
+damping = { linear = 0.2, angular = 2.0 }
+shape = [{ box = [0.02, 0.02, 0.02], at = [-3.865, 2.98, -5.0], ground = false }]
+
+[[joint]]
+name = "slew"
+kind = "hinge"
+parent = "chassis"
+child = "slew_ring1"
+at = [0.0, 2.36, 0.0]
+axis = [0.0, -1.0, 0.0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "slew2"
+kind = "hinge"
+parent = "slew_ring1"
+child = "slew_ring2"
+at = [0.0, 2.36, 0.0]
+axis = [0.0, -1.0, 0.0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "slew3"
+kind = "hinge"
+parent = "slew_ring2"
+child = "house"
+at = [0.0, 2.36, 0.0]
+axis = [0.0, -1.0, 0.0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "counterweight_lock"
+kind = "hinge"
+parent = "house"
+child = "counterweight"
+at = [0.0, 3.5, -8.0]
+axis = [1.0, 0.0, 0.0]
+min_deg = -0.02
+max_deg = 0
+
+# Powered access flight, using the same native hinge/ram mechanism as the door.
+[[joint]]
+name = "access_hinge"
+kind = "hinge"
+parent = "house"
+child = "access_flight"
+at = [-3.865, 2.98, -5.0]
+axis = [1.0, 0.0, 0.0]
+min_deg = 0
+max_deg = 95
+
+[[ram]]
+name = "access_ram"
+joint = "access_hinge"
+pump = "pump"
+rate_deg = 40.0
+relief = 30000
+float_relief = 350 # N m: return valve permits damped gravity lowering without pump power
+
+# 0 = handle straight down, 90 = level
+[[joint]]
+name = "hoist"
+kind = "hinge"
+parent = "house"
+child = "saddle"
+at = [0.0, 7.81, 6.95]
+axis = [-1.0, 0.0, 0.0]
+min_deg = -1
+max_deg = 118
+start_deg = 35
+
+# handle run out through the saddle, metres
+[[joint]]
+name = "crowd"
+kind = "slider"
+parent = "saddle"
+child = "handle"
+at = [0.0, 7.81, 6.95]
+axis = [0.0, -1.0, 0.0]
+min = 0.0
+max = 4.5
+
+[[joint]]
+name = "door"
+kind = "hinge"
+parent = "handle"
+child = "door"
+at = [0.0, 4.46, 5.52]
+axis = [1.0, 0.0, 0.0]
+min_deg = 0
+max_deg = 85
+
+[[ram]]
+name = "slew_ram"
+joint = "slew"
+pump = "pump"
+ask = "swing.value" # works the ram if the game stops the script; the script overrides it
+rate_deg = 18.0
+relief = 5000000
+
+[[ram]]
+name = "slew2_ram"
+joint = "slew2"
+pump = "pump"
+rate_deg = 18.0
+relief = 5000000
+
+[[ram]]
+name = "slew3_ram"
+joint = "slew3"
+pump = "pump"
+rate_deg = 18.0
+relief = 5000000
+
+[[ram]]
+name = "hoist_ram"
+joint = "hoist"
+pump = "pump"
+ask = "hoist.value" # works the ram if the game stops the script; the script overrides it
+rate_deg = 14.0
+force = 1050000
+lever = 8.0
+
+[[ram]]
+name = "crowd_ram"
+joint = "crowd"
+pump = "pump"
+ask = "crowd.value" # works the ram if the game stops the script; the script overrides it
+rate = 1.2
+relief = 1200000
+
+[[ram]]
+name = "door_ram"
+joint = "door"
+pump = "pump"
+ask = "door_work.right"
+rate_deg = 110.0
+relief = 10000000
+float_relief = 25 # N m of hinge friction with the latch released
+
+# Only for when the game has stopped the step script, whose latch and free door otherwise rule: the dump button opens the
+# door and lowering the dipper shuts it. door_shut.right = how far the hoist lever lowers; door_work.right = trip - that.
+[[filter]]
+name = "door_lower"
+throttle = 1.0
+steer = "hoist.value"
+
+[[filter]]
+name = "door_shut"
+throttle = 1.0
+steer = "door_lower.left"
+
+[[filter]]
+name = "door_work"
+throttle = "trip.value"
+steer = "door_shut.right"
+
+[[grade_hold]]
+name = "hold"
+body = "chassis"
+edge = { body = "handle", across = [1.0, 0.0, 0.0], width = 3.0 }
+engine = "engine"
+step = 0.02
+offset_max = 3.0
+
+[[screen]]
+name = "gps"
+anchor = "cab_gps"
+needle = "cab_gps_needle"
+from_needle = [-0.07272720, 0.04946760, 0.00229320]
+half = [0.09828, 0.06552]
+hold = "hold"
+rev = "engine.rpm"
+rev_full = 2200
+gauge_s = 0.15
+
+[[track_pair]]
+name = "tracks"
+x = 3.1
+axle_y = 0.95
+radius = 0.95
+width = 1.8
+stations = 7
+spacing = 1.19
+friction = 1.5
+keyed = 1.0
+shear_gain = 0.25
+wear = 1
+flat_length = 1.19
+longitudinal_friction = 3.0
+lateral_friction = 0.35
+rolling_resistance = 0.03
+compact_depth = 0.1
+
+[[seat]]
+name = "cab"
+body = "house"
+part = "cab_seat"
+eye = [-2.4, 7.35, 1.9]
+spring = { hz = 1.6, damping = 1.0, travel = 0.012 }
+fov_deg = 80
+chase_distance_scale = 2.0
+chase_focus = { body = "house", at = [0.0, 5.0, 6.0], up = 0.0 }
+
+[[engine]]
+name = "engine"
+seat = "cab"
+start_s = 0.95
+idle_rpm = 1000
+rated_rpm = 1800
+power = 2000000
+governor = { range = "range.position", range_rpm = [1500, 1650, 1800], load_rpm = 300, demand = "pump.ask", demand_free = 0.05, demand_full = 0.6 }
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "track_left.value"
+right = "track_right.value"
+brake = "brake.value"
+range = { share = "range.value" }
+rimpull = 2000000
+top_speed = 1.4
+stroke_s = 0.5
+brake_rise_s = 0.1
+pivot_speed = 0.6
+turn_speed = 0.6
+load_sense = 0.0
+
+[[control]]
+name = "track_left"
+label = "Left track"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = ["Up / Down", "Right / Left"]
+pad = "LT / LB"
+stick = "left button 1 / left button 2"
+
+[[control]]
+name = "track_right"
+label = "Right track"
+kind = "axis"
+ends = ["reverse", "forward"]
+key = ["Up / Down", "Left / Right"]
+pad = "RT / RB"
+stick = "right button 1 / right button 2"
+
+[[control]]
+name = "brake"
+label = "Brake"
+kind = "hold"
+key = "Space"
+pad = "d-pad left"
+
+[[control]]
+name = "range"
+kind = "select"
+positions = [0.5, 0.75, 1.0]
+start = 1
+
+[[control]]
+name = "swing"
+label = "Swing"
+kind = "axis"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "crowd"
+label = "Crowd"
+kind = "axis"
+ends = ["retract", "crowd out"]
+key = "W / S"
+pad = "-LS y"
+stick = "-left y"
+
+[[control]]
+name = "hoist"
+label = "Hoist"
+kind = "axis"
+ends = ["lower", "raise"]
+key = "K / I"
+pad = "RS y"
+stick = "right y"
+
+[[control]]
+name = "trip"
+label = "Release dipper latch (dump)"
+kind = "hold"
+key = "L"
+pad = "B"
+stick = "right button 4"
+
+[[control]]
+name = "horn"
+label = "Horn"
+kind = "hold"
+key = "M"
+pad = "LS click"
+
+[[lamp]]
+part = "house"
+at = [-3.1, 5.95, 3.64]
+aim = [0.22, -0.64, 0.736]
+
+[[lamp]]
+part = "house"
+at = [-1.7, 5.95, 3.64]
+aim = [0.22, -0.64, 0.736]
+
+[[lamp]]
+part = "house"
+at = [1.75, 3.06, 2.96]
+aim = [0.0, -0.45, 0.893]
+
+[[lamp]]
+part = "house"
+at = [2.5, 3.06, 2.96]
+aim = [0.0, -0.45, 0.893]
+
+[[lamp]]
+part = "house"
+at = [-2.5, 3.06, 3.14]
+aim = [0.0, -0.45, 0.893]
+
+[[lamp]]
+part = "house"
+at = [-1.75, 3.06, 3.14]
+aim = [0.0, -0.45, 0.893]
+
+[[lamp]]
+kind = "tail"
+part = "house"
+at = [-2.6, 1.61, -8.77]
+aim = [0.0, -0.148, -0.989]
+
+[[lamp]]
+kind = "tail"
+part = "house"
+at = [2.6, 1.61, -8.77]
+aim = [0.0, -0.148, -0.989]
+
+[[lamp]]
+part = "house"
+at = [-2.4, 5.52, 2.4]
+aim = [0.0, -1.0, 0.0]
+
+[wipers]
+sweep_deg = 78
+period_s = 1.6
+
+[warning_light]
+part = "house"
+at = [-2.4, 5.95, 0.35]
+
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [1.2, 1.1, 2.75]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "front"
+at = [-1.2, 1.1, 2.75]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [1.2, 1.1, -2.75]
+through = [1.0, 0.0, 0.0]
+
+[[recovery]]
+body = "chassis"
+side = "rear"
+at = [-1.2, 1.1, -2.75]
+through = [1.0, 0.0, 0.0]
+
+[[driver]]
+seat = "cab"
+clip = "Drive_Excavator"
+on = "cab_seat"
+hands = [{ part = "cab_stick_l", mark = "grip" }, { part = "cab_stick_r", mark = "grip" }]
+feet = [{ part = "cab_foot_l", mark = "pad" }, { part = "cab_foot_r", mark = "pad" }]
+
+# ---- sound: the game's own recordings and our horn, with our own settings
+[[engine_voice]]
+name = "engine_voice"
+engine = "engine"
+gain = 0.24
+load_lift = 0.5
+samples = [{ file = "engine_excavator_1.wav", rpm = 1000 }, { file = "engine_excavator_2.wav", rpm = 1450 }, { file = "engine_excavator_3.wav", rpm = 1800 }]
+sample_gain = 1.5
+sample_load_db = 5.0
+start = { file = "excavator_start.wav", gain = 1.4, fade_s = 0.6 }
+
+[[pump_voice]]
+pump = "pump"
+relief = { file = "relief_valve_hiss.wav", gain = 1.2, pitch = 0.9 }
+whine = true
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["excavator_track_hit_1.wav", "excavator_track_hit_2.wav", "excavator_track_hit_3.wav", "excavator_track_hit_4.wav", "excavator_track_hit_5.wav", "excavator_track_hit_6.wav", "excavator_track_hit_7.wav", "excavator_track_hit_8.wav", "excavator_track_hit_9.wav", "excavator_track_hit_10.wav", "excavator_track_hit_11.wav", "excavator_track_hit_12.wav", "excavator_track_hit_13.wav", "excavator_track_hit_14.wav", "excavator_track_hit_15.wav", "excavator_track_hit_16.wav", "excavator_track_hit_17.wav", "excavator_track_hit_18.wav", "excavator_track_hit_19.wav", "excavator_track_hit_20.wav", "excavator_track_hit_21.wav", "excavator_track_hit_22.wav", "excavator_track_hit_23.wav", "excavator_track_hit_24.wav"]
+beds = [{ file = "excavator_track_bed_1.wav", speed = 1.2 }]
+hit_gain = 1.1
+bed_gain = 1.8
+bed_stretch = 1.2
+full_speed = 1.3
+pick_spread = 0.3
+pitch_spread = 0.06
+level_spread_db = 2.0
+asphalt_hz = 18000
+dirt_hz = 5000
+grass_hz = 4500
+gravel_hz = 8000
+mud_hz = 2500
+snow_hz = 3000
+asphalt_gain = 1.8
+gravel_gain = 1.3
+
+[[klonk]]
+name = "klonk"
+files = ["excavator_klonk_1.wav", "excavator_klonk_2.wav", "excavator_klonk_3.wav", "excavator_klonk_4.wav", "excavator_klonk_5.wav", "excavator_klonk_6.wav", "excavator_klonk_7.wav", "excavator_klonk_8.wav", "excavator_klonk_on_hard.wav"]
+spread = 0.3
+rattle_s = 0.12
+gain = 1.5
+pitch = 0.15
+
+[[horn]]
+control = "horn"
+file = "shovel_horn.wav"
+release_s = 6.0
+pitch = 1.0

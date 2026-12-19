@@ -1,4 +1,4 @@
-CZ 580 PAVER 1.2.0
+CZ 580 PAVER 1.2.2
 For Dirt Town 0.2.0 (build 25c710534b58) with Dirt Town Mod Loader 2.4 or newer
 
 A tracked road paver, the CZ 580. Trucks tip asphalt, gravel, roadmix, sand or dirt into its hopper (topsoil goes in too and becomes dirt), and it lays it.
@@ -28,7 +28,7 @@ F1 lists the keys in the game. Change them in the controls menu.
 RECOMMENDED
 - Motorway Construction Site: my map, on the Steam Workshop (item 3855731561).
 - Its silo and buildings mod, on Nexus Mods: the silo loads your trucks with asphalt.
-- CZ Spray Shapes, on Nexus Mods: road markings, once the asphalt is laid.
+- CZ Road Marking, on Nexus Mods: road markings, once the asphalt is laid.
 
 IF IT DOES NOT WORK
 Open mods\modloader.log and look for "cz_580_asphalt".

@@ -15,7 +15,7 @@ local LIFT_RATE, TILT_RATE, GATE_RATE = 9, 12, 0.6 -- degrees and metres a secon
 
 -- The flow gate tells the render scripts what to lay, the same in cz_580_paver_render.luau: shut, no paving; open by SHUT and
 -- the thickness, a layer that thick; open to EXACT, up to the screed's edge, which the grade hold or the terrain follow guides.
-local SHUT, EXACT = 0.05, 0.45
+local SHUT, EXACT, GRADED = 0.05, 0.45, 0.5 -- GRADED: EXACT, the game's grade hold guiding the screed
 local LOW = 0.2 -- metres the screed may stand over the layer's top: higher, it does not pave
 
 local lift, tilt = machine.ram("lift_ram"), machine.ram("tilt_ram")
@@ -35,6 +35,7 @@ local was: vector? = nil
 local said, quiet = "", 0
 local emptying = 0
 local holding, free, held, sum = false, false, 0, 0
+local crossSign, crossFrom, crossFor = 1, -1, 0 -- the screed's tilt on the grade's cross fall: which way, and how it went lately
 
 local function french() return cz ~= nil and cz.french() == 1 end
 local function say(en: string, fr: string)
@@ -52,6 +53,14 @@ local function pose()
 	local b = machine.body("hull")
 	local up, on = b:up(), b:forward()
 	return b:position(), vector.cross(up, on), up, on
+end
+-- The game's grade hold keeps the lowest corner of the screed's box (cz_580_paver.toml, body "screed": bottom at y -0.89, from
+-- z -2.76 to -3.20) at the grade, not the back edge the layer is laid from. Metres to add to the edge's height so that the
+-- layer's top is where the game holds the screed: under 0 while the screed is raised, as much as -0.2 at the top of its travel.
+local function toGame(a: number): number
+	local u = -0.89 - HITCH_Y
+	local low = math.min(u * math.cos(a) - (-2.76 - HITCH_Z) * math.sin(a), u * math.cos(a) - (-3.20 - HITCH_Z) * math.sin(a))
+	return low - ((EDGE_Y - HITCH_Y) * math.cos(a) - (EDGE_Z - HITCH_Z) * math.sin(a))
 end
 local function onScreed(at, side, up, on, x: number, y: number, z: number)
 	local a, r = math.rad(machine.joint("lift")), math.rad(machine.joint("tilt"))
@@ -115,29 +124,42 @@ local function buy(p)
 end
 
 -- The game's grade hold: while it is on, the screed's edge goes to the grade. The lever gives the screed back to the driver.
-local function graded(dt: number, hand: number): number?
+local function graded(dt: number, hand: number, lean: number): (number?, number?)
 	if grade == nil then
 		local ok, g = pcall(machine.grade, "grade")
 		grade = if ok then g else false
 	end
 	if not grade or not grade:engaged() then
 		holding = false
-		return nil
+		return nil, nil
 	end
 	if not holding then
 		holding, free, held, sum = true, false, 0, 0
+		crossFrom, crossFor = -1, 0
 		follow = false
 	end
 	held += dt
 	if math.abs(hand) < 0.1 or held > 0.6 then free = true end -- a lever still pushed when the hold comes on
-	if free and math.abs(hand) > 0.25 then
+	if free and (math.abs(hand) > 0.25 or (grade:locked() and math.abs(lean) > 0.25)) then -- the hand takes the screed back, or the tilt the hold has locked
 		grade:let_go()
 		holding = false
-		return nil
+		return nil, nil
 	end
 	local e = grade:error() -- over 0: the edge must go up
-	if math.abs(e) < 0.1 then sum = math.clamp(sum + e * dt, -0.03, 0.03) else sum = 0 end
-	return math.clamp((e * 5 + sum * 3) / (ARM * math.rad(LIFT_RATE)), -1, 1)
+	if math.abs(e) < 0.1 then sum = math.clamp(sum + e * dt, -0.08, 0.08) else sum = 0 end -- what is left over, a centimetre or two, is caught up
+	local up = math.clamp((e * 8 + sum * 6) / (ARM * math.rad(LIFT_RATE)), -1, 1)
+	-- The screed also takes the grade's cross fall, unless the hand is on the slope lever (Tilt lock on: that lets the hold go, above).
+	-- Which way the game counts the cross error is not written down: the tilt is turned the other way when it makes it worse.
+	if math.abs(lean) > 0.25 then return up, nil end
+	local okc, ce = pcall(function() return grade:cross_error() end)
+	if not okc or type(ce) ~= "number" or ce ~= ce then return up, nil end
+	if crossFrom < 0 then crossFrom, crossFor = math.abs(ce), 0 end
+	crossFor += dt
+	if crossFor > 0.6 then
+		if math.abs(ce) > crossFrom + 0.01 and math.abs(ce) > 0.02 then crossSign = -crossSign end
+		crossFrom, crossFor = math.abs(ce), 0
+	end
+	return up, math.clamp(crossSign * ce * 8 / (HALF * math.rad(TILT_RATE)), -1, 1)
 end
 
 function step(dt)
@@ -236,7 +258,8 @@ function step(dt)
 	local b = onScreed(at, side, up, on, wl, EDGE_Y, EDGE_Z)
 	local middle, half, bare
 	if ok and (work or driven) then middle, half, bare = ground(a, b, on) end
-	local toGrade = graded(dt, hand)
+	local toGrade, toTilt = graded(dt, hand, lean)
+	if toTilt then askTilt = toTilt end
 	if toGrade then
 		askLift = toGrade
 	elseif follow and middle then
@@ -247,15 +270,16 @@ function step(dt)
 			askTilt = math.clamp(math.deg(want) * 5 / TILT_RATE, -1, 1)
 		end
 	end
-	lift:ask(askLift)
-	tilt:ask(askTilt)
+	if toGrade then lift:ask(askLift, 1) else lift:ask(askLift) end -- the hold drives the valves at their full rate, as the game's dozer does
+	if toTilt then tilt:ask(askTilt, 1) else tilt:ask(askTilt) end
 
 	local guided = toGrade ~= nil or (follow and math.abs(hand) < 0.05)
-	local open = if not work then 0 elseif guided then EXACT else SHUT + thick
+	local open = if not work then 0 elseif toGrade then GRADED elseif guided then EXACT else SHUT + thick
 	gate:ask(math.clamp((open - machine.joint("gate")) * 8 / GATE_RATE, -1, 1))
 
 	-- what the road takes out of the load: the same rule as in cz_580_paver_render.luau
 	local now = (a + b) / 2
+	if toGrade then now += up * toGame(math.rad(machine.joint("lift"))) end -- where the game holds the screed: see toGame
 	local low = false
 	if middle then
 		local over = now.y - middle
@@ -264,7 +288,7 @@ function step(dt)
 			local d = now - was
 			local ahead = d.x * on.x + d.z * on.z
 			if ahead > 0 and ahead < 1 then
-				owed += ahead * (wl + wr) * (if guided then math.clamp(over, 0.4 * thick, 0.35) else thick) * bare
+				owed += ahead * (wl + wr) * (if guided then math.clamp(over, 0, 0.35) else thick) * bare
 			end
 		end
 	end

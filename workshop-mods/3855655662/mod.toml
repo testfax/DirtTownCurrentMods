@@ -1,0 +1,13 @@
+format = 2
+id = "bagger288"
+name = "TAKRAF SRs(H) 1050"
+author = "GoogleNudle"
+version = 54
+
+[[item]]
+id = "bagger288"
+file = "bagger288.toml"
+
+[[item]]
+id = "bagger288_xl"
+file = "bagger288_xl.toml"

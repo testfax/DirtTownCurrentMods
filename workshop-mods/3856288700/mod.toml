@@ -1,0 +1,9 @@
+format = 2
+id = "liebherr_r9800_hd"
+name = "Liebherr R 9800 HD"
+author = "Jonio"
+version = 29
+
+[[item]]
+id = "r9800_hd_standard"
+file = "r9800_hd_standard.toml"

@@ -1,0 +1,964 @@
+# buyut.py standart bagger288.toml'dan 1.30 kat buyutup yazar; elle degistirme
+name = "TAKRAF SRs(H) 1050 XL"
+
+[model]
+file = "bagger288_xl.mesh"
+rig = "bagger288_xl_rig.toml"
+inside = ["cab_inside"]
+lit = ["cab_inside_lit"]
+
+[scripts]
+step = "bagger288_xl_cark.luau"
+render = "bagger288_xl_gorunus.luau"
+cab = "bagger288_xl_kabin.luau"
+
+[[body]]
+name = "undercarriage"
+part = "undercarriage"
+mass = 98800
+center_of_mass = [0.0, 1.248, 0.0]
+inertia_box = [
+  { box = [0.546, 0.3432, 3.822], at = [3.5568, 1.0608, 0.0] },
+  { box = [0.546, 0.3432, 3.822], at = [-3.5568, 1.0608, 0.0] },
+  { box = [2.496, 0.546, 1.872], at = [0.0, 1.794, 0.0] },
+  { box = [1.404, 0.312, 1.404], at = [0.0, 2.652, 0.0] },
+]
+hull = true
+nose = { run = 1.248, rise = 0.624 }
+shape = [
+  { box = [2.34, 0.546, 2.184], at = [0.0, 1.794, 0.312] },
+  { box = [0.546, 0.1248, 2.5272], at = [3.5568, 1.404, -1.2948] },
+  { box = [0.546, 0.1248, 2.5272], at = [-3.5568, 1.404, -1.2948] },
+  { box = [0.806, 0.845, 0.806], at = [0.0, 3.185, 0.0] },
+]
+
+[[body]]
+name = "kule_halka1"
+part = "kule_halka1"
+mass = 5700
+origin = [0.0, 4.16, 0.0]
+center_of_mass = [0.0, 4.16, 0.0]
+inertia = [321100.0, 802750.0, 321100.0]
+shape = [
+  { ground = false, box = [0.013, 0.013, 0.013], at = [0.0, 4.16, 0.0] },
+]
+
+[[body]]
+name = "kule_halka2"
+part = "kule_halka2"
+mass = 5700
+origin = [0.0, 4.16, 0.0]
+center_of_mass = [0.0, 4.16, 0.0]
+inertia = [321100.0, 802750.0, 321100.0]
+shape = [
+  { ground = false, box = [0.013, 0.013, 0.013], at = [0.0, 4.16, 0.0] },
+]
+
+[[body]]
+name = "tower"
+part = "tower"
+mass = 39900
+origin = [0.0, 4.16, 0.0]
+center_of_mass = [0.442, 5.772, -3.484]
+shape = [
+  { box = [1.391, 0.26, 2.6], at = [0.299, 4.485, -0.52] },
+  { box = [1.105, 1.17, 1.3], at = [0.0, 5.915, -0.26] },
+  { box = [1.17, 2.34, 0.65], at = [0.0, 9.425, -0.65] },
+  { box = [1.378, 0.195, 3.9], at = [0.221, 4.615, -6.76] },
+  { box = [1.274, 0.78, 2.86], at = [0.13, 5.59, -6.5] },
+  { box = [1.365, 0.585, 0.715], at = [0.234, 5.395, -9.945] },
+  { box = [0.884, 0.065, 1.105], at = [2.275, 6.2075, 2.47] },
+  { box = [0.884, 0.065, 1.105], at = [2.275, 8.4825, 2.47] },
+]
+
+[[body]]
+name = "tail_post"
+part = "tail_post"
+mass = 1900
+origin = [-2.015, 3.861, 2.184]
+center_of_mass = [-2.015, 3.861, 2.184]
+inertia = [9633.0, 9633.0, 9633.0]
+shape = [
+  { box = [0.13, 0.13, 0.13], at = [-2.015, 3.861, 2.184], ground = false },
+]
+
+[[body]]
+name = "tail"
+part = "tail"
+mass = 9500
+origin = [-2.015, 3.705, 3.12]
+center_of_mass = [-2.015, 5.59, -6.5]
+shape = [
+  { box = [0.728, 0.039, 8.97663], at = [-2.015, 5.83882, -5.59949], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.7865, 8.42413], at = [-1.248, 6.69773, -5.95465], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.7865, 8.29413], at = [-2.782, 6.72919, -6.08088], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.728, 0.468, 0.039], at = [-2.015, 4.15909, 3.23323], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.728, 0.039, 0.27573], at = [-2.015, 3.90832, 2.9978], rot_deg = [-31, 0, 0], grains = true },
+  { box = [0.039, 0.546, 0.195], at = [-1.248, 4.37931, 2.35027], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.754, 0.3575], at = [-1.248, 4.44743, 2.9367], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.4355, 2.3075], at = [-1.248, 6.44137, 0.01729], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.52, 0.325], at = [-2.782, 4.38542, 2.2178], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.5005, 0.3575], at = [-2.782, 4.20147, 2.87534], rot_deg = [14, 0, 0], grains = true },
+  { box = [0.039, 0.4355, 2.1775], at = [-2.782, 6.47283, -0.10881], rot_deg = [14, 0, 0], grains = true },
+]
+
+[[body]]
+name = "boom"
+part = "boom"
+mass = 18050
+origin = [0.0, 6.825, 1.82]
+center_of_mass = [0.13, 6.825, 8.06]
+shape = [
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 5.19038, 13.81926], rot_deg = [79.625, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 5.40254, 14.37891], rot_deg = [58.875, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 5.79904, 14.82728], rot_deg = [38.125, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 6.32879, 15.10587], rot_deg = [17.375, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 6.92289, 15.1788], rot_deg = [-3.375, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 7.50425, 15.03658], rot_deg = [-24.125, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 7.99747, 14.69754], rot_deg = [-44.875, 0, 0], grains = true },
+  { box = [0.676, 0.32435, 0.039], at = [0.0, 8.33859, 14.20575], rot_deg = [-65.625, 0, 0], grains = true },
+  { box = [1.4248, 0.039, 0.78], at = [-0.3952, 7.0252, 13.208], rot_deg = [0, 0, 45], grains = true },
+  { box = [1.31456, 0.091, 0.039], at = [-0.40885, 7.19485, 14.027], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.95602, 0.26, 0.039], at = [-0.54782, 7.29482, 14.027], rot_deg = [0, 0, 45], grains = true },
+  { box = [1.31456, 0.091, 0.039], at = [-0.40885, 7.19485, 12.454], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.95602, 0.26, 0.039], at = [-0.54782, 7.29482, 12.454], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.026, 0.325, 0.767], at = [0.65, 7.865, 13.208], grains = true },
+  { box = [0.026, 0.117, 0.546], at = [0.65, 8.294, 13.351], grains = true },
+  { box = [0.026, 0.57356, 0.442], at = [0.806, 8.50824, 14.99186], rot_deg = [-48.8333, 0, 0], grains = true },
+  { box = [0.026, 0.57356, 0.442], at = [0.806, 8.99925, 14.04195], rot_deg = [-76.5, 0, 0], grains = true },
+  { box = [0.026, 0.57356, 0.442], at = [0.806, 8.99301, 12.9727], rot_deg = [-104.167, 0, 0], grains = true },
+  { box = [0.026, 0.57356, 0.442], at = [-0.806, 8.50824, 14.99186], rot_deg = [-48.8333, 0, 0], grains = true },
+  { box = [0.026, 0.57356, 0.442], at = [-0.806, 8.99925, 14.04195], rot_deg = [-76.5, 0, 0], grains = true },
+  { box = [0.026, 0.57356, 0.442], at = [-0.806, 8.99301, 12.9727], rot_deg = [-104.167, 0, 0], grains = true },
+  { box = [0.156, 0.325, 2.275], at = [1.625, 6.825, 11.7] },
+  { box = [0.065, 0.26, 1.391], at = [-0.962, 6.825, 11.011] },
+  { box = [1.365, 0.39, 0.39], at = [0.364, 6.825, 9.62] },
+  { box = [0.65, 0.65, 3.77], at = [0.0, 6.825, 5.59] },
+  { box = [0.377, 0.039, 5.9345], at = [-1.95, 5.772, 8.4695], grains = true },
+  { box = [0.17303, 0.039, 5.9345], at = [-1.4547, 5.8877, 8.4695], rot_deg = [0, 0, 45], grains = true },
+  { box = [0.17303, 0.039, 5.9345], at = [-2.4453, 5.8877, 8.4695], rot_deg = [0, 0, -45], grains = true },
+  { box = [0.039, 0.4485, 4.927], at = [-1.339, 6.4675, 7.462], grains = true },
+  { box = [0.039, 0.5785, 5.9345], at = [-2.561, 6.5975, 8.4695], grains = true },
+  { box = [0.572, 0.6825, 0.039], at = [-1.95, 6.4935, 14.404], grains = true },
+]
+
+[[body]]
+name = "wheel"
+part = "wheel"
+mass = 6650
+origin = [0.0, 6.825, 13.52]
+center_of_mass = [0.0, 6.825, 13.52]
+inertia = [38532.0, 20871.5, 20871.5]
+cut = { sharpness = 0.026 }
+grains = true
+shape = [
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 6.825, 15.74625] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 7.52453, 16.10804], rot_deg = [-95.2209, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 7.24477, 15.67982], rot_deg = [-11, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 7.24477, 15.67982], rot_deg = [-11, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 8.39917, 15.09417], rot_deg = [-45, 0, 0] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 9.14966, 14.85536], rot_deg = [-140.221, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 8.64903, 14.75032], rot_deg = [-56, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 8.64903, 14.75032], rot_deg = [-56, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 9.05125, 13.52], rot_deg = [-90, 0, 0] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 9.41304, 12.82047], rot_deg = [174.779, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 8.98482, 13.10023], rot_deg = [-101, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 8.98482, 13.10023], rot_deg = [-101, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 8.39917, 11.94583], rot_deg = [-135, 0, 0] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 8.16036, 11.19534], rot_deg = [129.779, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 8.05532, 11.69597], rot_deg = [-146, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 8.05532, 11.69597], rot_deg = [-146, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 6.825, 11.29375] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 6.12547, 10.93196], rot_deg = [84.7791, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 6.40523, 11.36018], rot_deg = [169, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 6.40523, 11.36018], rot_deg = [169, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 5.25083, 11.94583], rot_deg = [135, 0, 0] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 4.50034, 12.18464], rot_deg = [39.7791, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 5.00097, 12.28968], rot_deg = [124, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 5.00097, 12.28968], rot_deg = [124, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 4.59875, 13.52], rot_deg = [90, 0, 0] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 4.23696, 14.21953], rot_deg = [-5.2209, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 4.66518, 13.93977], rot_deg = [79, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 4.66518, 13.93977], rot_deg = [79, 0, 0] },
+  { box = [0.7085, 0.039, 0.42575], at = [0.0, 5.25083, 15.09417], rot_deg = [45, 0, 0] },
+  { box = [0.7085, 0.039, 0.70252], at = [0.0, 5.48964, 15.84466], rot_deg = [-50.2209, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [-0.7085, 5.59468, 15.34403], rot_deg = [34, 0, 0] },
+  { box = [0.0325, 0.494, 0.39975], at = [0.7085, 5.59468, 15.34403], rot_deg = [34, 0, 0] },
+]
+
+[[body]]
+name = "boom_rake_a_z"
+part = "boom_rake_a_z"
+mass = 380
+origin = [-1.95, 6.045, 8.3265]
+center_of_mass = [-1.95, 6.045, 8.3265]
+inertia = [321.1, 321.1, 321.1]
+shape = [
+  { box = [0.065, 0.065, 0.26], at = [-1.95, 6.045, 8.3265], ground = false },
+]
+
+[[body]]
+name = "boom_rake_a"
+part = "boom_rake_a"
+mass = 228
+origin = [-1.95, 6.045, 8.3265]
+center_of_mass = [-1.95, 6.045, 8.3265]
+inertia = [2347.321275, 2347.321275, 192.66]
+grains = true
+shape = [
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 13.884], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 13.02899], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 12.17398], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 11.31897], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 10.46396], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 9.60895], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 8.75394], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 7.89906], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 7.04405], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 6.18904], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 5.33403], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 4.47902], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 3.62401], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.045, 2.769], ground = false },
+]
+
+[[body]]
+name = "boom_rake_b_z"
+part = "boom_rake_b_z"
+mass = 380
+origin = [-1.95, 6.825, 8.3265]
+center_of_mass = [-1.95, 6.825, 8.3265]
+inertia = [321.1, 321.1, 321.1]
+shape = [
+  { box = [0.065, 0.065, 0.26], at = [-1.95, 6.825, 8.3265], ground = false },
+]
+
+[[body]]
+name = "boom_rake_b"
+part = "boom_rake_b"
+mass = 228
+origin = [-1.95, 6.825, 8.3265]
+center_of_mass = [-1.95, 6.825, 8.3265]
+inertia = [2347.321275, 2347.321275, 192.66]
+grains = true
+shape = [
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 13.45656], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 12.60155], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 11.74654], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 10.89153], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 10.03652], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 9.18151], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 8.3265], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 7.47149], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 6.61648], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 5.76147], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 4.90646], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 4.05145], ground = false },
+  { box = [0.3575, 0.182, 0.0325], at = [-1.95, 6.825, 3.19644], ground = false },
+]
+
+[[body]]
+name = "tail_rake_a_z"
+part = "tail_rake_a_z"
+mass = 380
+origin = [-2.015, 6.16187, -5.7668]
+center_of_mass = [-2.015, 6.16187, -5.7668]
+inertia = [321.1, 321.1, 321.1]
+shape = [
+  { box = [0.065, 0.065, 0.26], at = [-2.015, 6.16187, -5.7668], ground = false },
+]
+
+[[body]]
+name = "tail_rake_a"
+part = "tail_rake_a"
+mass = 228
+origin = [-2.015, 6.16187, -5.7668]
+center_of_mass = [-2.015, 6.16187, -5.7668]
+inertia = [5172.24669, 5172.24669, 192.66]
+grains = true
+shape = [
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 4.10501, 2.48287], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 4.31067, 1.65789], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 4.51633, 0.83291], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 4.72212, 0.00793], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 4.92778, -0.81705], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.13344, -1.6419], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.3391, -2.46688], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.54476, -3.29186], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.75055, -4.11684], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.95621, -4.94182], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.16187, -5.7668], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.36753, -6.59165], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.57319, -7.41663], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.77898, -8.24161], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.98464, -9.06659], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.1903, -9.89157], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.39596, -10.71655], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.60162, -11.5414], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.80741, -12.36638], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.01307, -13.19136], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.21873, -14.01634], rot_deg = [14, 0, 0], ground = false },
+]
+
+[[body]]
+name = "tail_rake_b_z"
+part = "tail_rake_b_z"
+mass = 380
+origin = [-2.015, 6.94187, -5.7668]
+center_of_mass = [-2.015, 6.94187, -5.7668]
+inertia = [321.1, 321.1, 321.1]
+shape = [
+  { box = [0.065, 0.065, 0.26], at = [-2.015, 6.94187, -5.7668], ground = false },
+]
+
+[[body]]
+name = "tail_rake_b"
+part = "tail_rake_b"
+mass = 228
+origin = [-2.015, 6.94187, -5.7668]
+center_of_mass = [-2.015, 6.94187, -5.7668]
+inertia = [5172.24669, 5172.24669, 192.66]
+grains = true
+shape = [
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 4.98784, 2.07038], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.1935, 1.2454], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.39929, 0.42042], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.60495, -0.40456], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 5.81061, -1.22941], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.01627, -2.05439], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.22193, -2.87937], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.42772, -3.70435], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.63338, -4.52933], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 6.83904, -5.35431], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.0447, -6.17929], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.25036, -7.00414], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.45615, -7.82912], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.66181, -8.6541], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 7.86747, -9.47908], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.07313, -10.30406], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.27879, -11.12904], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.48458, -11.95389], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.69024, -12.77887], rot_deg = [14, 0, 0], ground = false },
+  { box = [0.676, 0.182, 0.0325], at = [-2.015, 8.8959, -13.60385], rot_deg = [14, 0, 0], ground = false },
+]
+
+[[body]]
+name = "sabit"
+part = "sabit"
+mass = 95
+origin = [0.0, 1.495, 0.0]
+center_of_mass = [0.0, 1.495, 0.0]
+inertia = [16.055, 16.055, 16.055]
+shape = [
+  { box = [0.13, 0.13, 0.13], at = [0.0, 1.495, 0.0], ground = false },
+]
+
+[[body]]
+name = "ses"
+part = "ses"
+mass = 95
+origin = [0.39, 1.495, 0.0]
+center_of_mass = [0.39, 1.495, 0.0]
+inertia = [16.055, 16.055, 16.055]
+shape = [
+  { box = [0.13, 0.13, 0.13], at = [0.39, 1.495, 0.0], ground = false },
+]
+
+[[joint]]
+name = "sabit"
+kind = "hinge"
+parent = "undercarriage"
+child = "sabit"
+at = [0.0, 1.495, 0.0]
+axis = [-1, 0, 0]
+min_deg = -1
+max_deg = 1
+
+[[joint]]
+name = "ses"
+kind = "hinge"
+parent = "undercarriage"
+child = "ses"
+at = [0.39, 1.495, 0.0]
+axis = [-1, 0, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "kule1"
+kind = "hinge"
+parent = "undercarriage"
+child = "kule_halka1"
+at = [0.0, 4.16, 0.0]
+axis = [0, 1, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "kule2"
+kind = "hinge"
+parent = "kule_halka1"
+child = "kule_halka2"
+at = [0.0, 4.16, 0.0]
+axis = [0, 1, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "kule3"
+kind = "hinge"
+parent = "kule_halka2"
+child = "tower"
+at = [0.0, 4.16, 0.0]
+axis = [0, 1, 0]
+min_deg = -175
+max_deg = 175
+
+[[joint]]
+name = "boom_lift"
+kind = "hinge"
+parent = "tower"
+child = "boom"
+at = [0.0, 6.825, 1.82]
+axis = [-1, 0, 0]
+min_deg = -28
+max_deg = 25
+
+[[joint]]
+name = "tail_swing"
+kind = "hinge"
+parent = "tower"
+child = "tail_post"
+at = [-2.015, 3.861, 2.184]
+axis = [0, 1, 0]
+min_deg = 0
+max_deg = 30
+
+[[joint]]
+name = "tail_lift"
+kind = "hinge"
+parent = "tail_post"
+child = "tail"
+at = [-2.015, 3.705, 3.12]
+axis = [1, 0, 0]
+min_deg = -14
+max_deg = 0
+
+[[joint]]
+name = "wheel"
+kind = "gimbal"
+parent = "boom"
+child = "wheel"
+at = [0.0, 6.825, 13.52]
+axes = [
+  { name = "spin", axis = [-1, 0, 0], set = true, reads = "sabit" },
+  { name = "trim", axis = [-1, 0, 0], min_deg = -170, max_deg = 170 },
+]
+
+[[joint]]
+name = "boom_rake_a_z"
+kind = "slider"
+parent = "boom"
+child = "boom_rake_a_z"
+at = [-1.95, 6.045, 8.3265]
+axis = [0, 0, 1]
+min = -0.455
+max = 0.455
+
+[[joint]]
+name = "boom_rake_a"
+kind = "slider"
+parent = "boom_rake_a_z"
+child = "boom_rake_a"
+at = [-1.95, 6.045, 8.3265]
+axis = [0, 1, 0]
+min = -0.065
+max = 0.845
+
+[[joint]]
+name = "boom_rake_b_z"
+kind = "slider"
+parent = "boom"
+child = "boom_rake_b_z"
+at = [-1.95, 6.825, 8.3265]
+axis = [0, 0, 1]
+min = -0.455
+max = 0.455
+
+[[joint]]
+name = "boom_rake_b"
+kind = "slider"
+parent = "boom_rake_b_z"
+child = "boom_rake_b"
+at = [-1.95, 6.825, 8.3265]
+axis = [0, 1, 0]
+min = -0.845
+max = 0.065
+
+[[joint]]
+name = "tail_rake_a_z"
+kind = "slider"
+parent = "tail"
+child = "tail_rake_a_z"
+at = [-2.015, 6.16187, -5.7668]
+axis = [0, 0, 1]
+min = -0.455
+max = 0.455
+
+[[joint]]
+name = "tail_rake_a"
+kind = "slider"
+parent = "tail_rake_a_z"
+child = "tail_rake_a"
+at = [-2.015, 6.16187, -5.7668]
+axis = [0, 1, 0]
+min = -0.065
+max = 0.845
+
+[[joint]]
+name = "tail_rake_b_z"
+kind = "slider"
+parent = "tail"
+child = "tail_rake_b_z"
+at = [-2.015, 6.94187, -5.7668]
+axis = [0, 0, 1]
+min = -0.455
+max = 0.455
+
+[[joint]]
+name = "tail_rake_b"
+kind = "slider"
+parent = "tail_rake_b_z"
+child = "tail_rake_b"
+at = [-2.015, 6.94187, -5.7668]
+axis = [0, 1, 0]
+min = -0.845
+max = 0.065
+
+[[track_pair]]
+name = "tracks"
+x = 2.964
+axle_y = 0.78
+stations = 7
+spacing = 1.326
+radius = 0.78
+width = 1.404
+keyed = 1.0
+longitudinal_friction = 2.25
+lateral_friction = 0.8
+
+[[seat]]
+name = "seat"
+body = "tower"
+eye = [2.275, 7.4475, 2.535]
+fov_deg = 75
+chase_distance_scale = 2.0
+chase_focus = { body = "tower", at = [0.0, 7.15, 1.3] }
+part = "cab_inside_seat"
+spring = { hz = 1.6, damping = 0.35, travel = 0.03 }
+
+[[driver]]
+seat = "seat"
+clip = "Sit"
+on = "cab_inside_seat"
+hands = [
+  { part = "cab_inside_el_l", mark = "grip" },
+  { part = "cab_inside_el_r", mark = "grip" },
+]
+feet = [
+  { part = "cab_inside_pedal_l", mark = "pad" },
+  { part = "cab_inside_pedal_r", mark = "pad" },
+]
+
+[[control]]
+name = "throttle"
+kind = "axis"
+label = "Drive tracks"
+ends = ["reverse", "forward"]
+key = "W / S"
+pad = "-LS y"
+stick = "-left y"
+
+[[control]]
+name = "steer"
+kind = "axis"
+label = "Steer tracks"
+ends = ["left", "right"]
+key = "D / A"
+pad = "LS x"
+stick = "left x"
+
+[[control]]
+name = "brake"
+kind = "hold"
+label = "Brake"
+key = "Space"
+pad = "A"
+stick = "right button 2"
+
+[[control]]
+name = "slew"
+kind = "axis"
+label = "Slew tower"
+ends = ["right", "left"]
+key = "Left / Right"
+pad = "LB + -RS x"
+stick = "-right x"
+
+[[control]]
+name = "boom"
+kind = "axis"
+label = "Wheel boom"
+ends = ["lower", "raise"]
+key = "Up / Down"
+pad = "LB + RS y"
+stick = "right y"
+
+[[control]]
+name = "tail_swing"
+kind = "axis"
+label = "Discharge belt swing"
+ends = ["left", "right"]
+key = "L / J"
+pad = "d-pad right / d-pad left"
+stick = "right hat right / right hat left"
+
+[[control]]
+name = "tail_lift"
+kind = "axis"
+label = "Discharge belt height"
+ends = ["lower", "raise"]
+key = "O / K"
+pad = "d-pad up / d-pad down"
+stick = "right hat up / right hat down"
+
+[[control]]
+name = "dig"
+kind = "toggle"
+label = "Bucket wheel on/off"
+key = "R"
+pad = "B"
+stick = "right button 4"
+
+[[control]]
+name = "horn"
+kind = "hold"
+label = "Horn"
+key = "H"
+
+[[filter]]
+name = "mix"
+throttle = "throttle.value"
+steer = "steer.value"
+
+[[engine]]
+name = "engine"
+seat = "seat"
+start_s = 2.0
+idle_rpm = 700
+rated_rpm = 1750
+power = 1990000
+
+[[pump]]
+name = "pump"
+engine = "engine"
+
+[[hydrostatic_drive]]
+name = "drive"
+engine = "engine"
+tracks = "tracks"
+left = "mix.left"
+right = "mix.right"
+brake = "brake.value"
+rimpull = 1990000
+top_speed = 1.95
+pivot_speed = 0.9
+turn_speed = 0.42
+load_sense = 1.0
+stroke_s = 1.0
+brake_rise_s = 0.6
+
+[[ram]]
+name = "kule1_ram"
+joint = "kule1"
+pump = "pump"
+ask = "slew.value"
+rate_deg = 8
+force = 760000
+lever = 2.6
+
+[[ram]]
+name = "kule2_ram"
+joint = "kule2"
+pump = "pump"
+rate_deg = 8
+force = 760000
+lever = 2.6
+
+[[ram]]
+name = "kule3_ram"
+joint = "kule3"
+pump = "pump"
+rate_deg = 8
+force = 760000
+lever = 2.6
+
+[[ram]]
+name = "slew_ses"
+joint = "ses"
+pump = "pump"
+ask = "slew.value"
+rate_deg = 0.2
+force = 38000
+lever = 2.6
+
+[[ram]]
+name = "boom_ram"
+joint = "boom_lift"
+pump = "pump"
+ask = "boom.value"
+rate_deg = 3
+force = 2280000
+lever = 2.6
+
+[[ram]]
+name = "tail_swing_ram"
+joint = "tail_swing"
+pump = "pump"
+ask = "tail_swing.value"
+rate_deg = 4
+force = 570000
+lever = 2.6
+
+[[ram]]
+name = "tail_lift_ram"
+joint = "tail_lift"
+pump = "pump"
+ask = "tail_lift.value"
+rate_deg = 2
+force = 1520000
+lever = 2.6
+
+[[ram]]
+name = "wheel_hold"
+joint = "wheel.trim"
+rate_deg = 45
+force = 285000
+lever = 2.6
+
+[[ram]]
+name = "sabit_hold"
+joint = "sabit"
+rate_deg = 1
+force = 38000
+lever = 2.6
+
+[[ram]]
+name = "boom_rake_a_z_ram"
+joint = "boom_rake_a_z"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "boom_rake_a_ram"
+joint = "boom_rake_a"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "boom_rake_b_z_ram"
+joint = "boom_rake_b_z"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "boom_rake_b_ram"
+joint = "boom_rake_b"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "tail_rake_a_z_ram"
+joint = "tail_rake_a_z"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "tail_rake_a_ram"
+joint = "tail_rake_a"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "tail_rake_b_z_ram"
+joint = "tail_rake_b_z"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[ram]]
+name = "tail_rake_b_ram"
+joint = "tail_rake_b"
+pump = "pump"
+rate = 5.2
+relief = 760000
+
+[[engine_voice]]
+name = "diesel"
+engine = "engine"
+cylinders = 8
+strokes = 4
+ignition = "compression"
+firing_order = [1, 8, 4, 3, 6, 5, 7, 2]
+runners_m = [0.5, 0.55, 0.6, 0.65, 0.65, 0.6, 0.55, 0.5]
+block_modes_hz = [95, 180, 340, 720, 1500]
+gain = 0.6
+sample_gain = 1.0
+samples = [
+  { file = "bagger288_motor_700.wav", rpm = 700 },
+  { file = "bagger288_motor_1000.wav", rpm = 1000 },
+  { file = "bagger288_motor_1350.wav", rpm = 1350 },
+  { file = "bagger288_motor_1750.wav", rpm = 1750 },
+]
+start = { file = "bagger288_mars.wav", gain = 0.8, fade_s = 0.4, rpm = 700, settle_s = 0.8 }
+
+[[horn]]
+control = "horn"
+file = "bagger288_korna.wav"
+release_s = 1.0
+
+[[track_voice]]
+speeds = { left = "drive.left_speed", right = "drive.right_speed" }
+hits = ["bagger288_pabuc1.wav", "bagger288_pabuc2.wav", "bagger288_pabuc3.wav", "bagger288_pabuc4.wav"]
+beds = [
+  { file = "bagger288_palet_yavas.wav", speed = 0.65 },
+  { file = "bagger288_palet_hizli.wav", speed = 1.56 },
+]
+hit_gain = 0.7
+bed_gain = 0.7
+full_speed = 1.56
+
+[[klonk]]
+name = "kova"
+files = ["bagger288_kova1.wav", "bagger288_kova2.wav", "bagger288_kova3.wav"]
+gain = 0.45
+pitch = 0.08
+spread = 0.2
+
+[[pump_voice]]
+pump = "pump"
+whine = true
+
+[[grade_hold]]
+name = "hold"
+body = "undercarriage"
+edge = { body = "wheel", across = [1.0, 0.0, 0.0], width = 1.417 }
+engine = "engine"
+step = 0.05
+offset_max = 3.9
+
+[[screen]]
+name = "grade_screen"
+anchor = "cab_inside_lit_grade"
+needle = "cab_inside_lit_grade_n"
+from_needle = [0.0, 0.0, 0.003]
+half = [0.046, 0.033]
+hold = "hold"
+rev = "engine.rpm"
+rev_full = 2400
+gauge_s = 0.15
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "hold"
+end = "left"
+at = [-0.032, -0.072, 0.0]
+turn_deg = 0
+height = 0.06
+width = 0.012
+step = 0.05
+
+[[light_bar]]
+screen = "grade_screen"
+hold = "hold"
+end = "right"
+at = [0.032, -0.072, 0.0]
+turn_deg = 0
+height = 0.06
+width = 0.012
+step = 0.05
+
+[[lamp]]
+part = "tower"
+at = [1.69, 4.2445, 3.796]
+aim = [0.0, -0.35, 1.0]
+
+[[lamp]]
+part = "tower"
+at = [2.275, 4.2445, 3.796]
+aim = [0.0, -0.35, 1.0]
+
+[[lamp]]
+part = "tower"
+at = [2.86, 4.2445, 3.796]
+aim = [0.0, -0.35, 1.0]
+
+[[lamp]]
+part = "undercarriage"
+at = [-1.04, 1.56, 2.119]
+aim = [0.0, -0.2, 1.0]
+
+[[lamp]]
+kind = "tail"
+part = "undercarriage"
+at = [-1.04, 1.56, -2.119]
+aim = [0.0, 0.0, -1.0]
+
+[[lamp]]
+part = "undercarriage"
+at = [1.04, 1.56, 2.119]
+aim = [0.0, -0.2, 1.0]
+
+[[lamp]]
+kind = "tail"
+part = "undercarriage"
+at = [1.04, 1.56, -2.119]
+aim = [0.0, 0.0, -1.0]
+
+[[lamp]]
+part = "boom"
+at = [-0.936, 0.546, 8.177]
+aim = [0.216, -0.25, 1.0]
+
+[[lamp]]
+part = "boom"
+at = [1.235, 0.546, 8.177]
+aim = [-0.285, -0.25, 1.0]
+
+[wipers]
+sweep_deg = 70
+period_s = 1.4
+
+[warning_light]
+part = "tower"
+at = [-1.04, 7.2735, -1.56]
+
+[[tell_tale]]
+part = "cab_inside_tt_park"
+when = "park_brake"
+
+[[tell_tale]]
+part = "cab_inside_tt_uyari"
+when = "warning_light"
+
+[[key_fob]]
+part = "cab_inside_fob"
+length = 0.156
+damping = 0.12
+max_deg = 60
