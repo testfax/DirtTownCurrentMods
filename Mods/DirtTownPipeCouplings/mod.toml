@@ -1,5 +1,5 @@
 name = "DirtTownPipeCouplings"
-version = "0.6.5"
+version = "0.6.6"
 loader = "4.0"
 events = ["tick","frame"]
 game = ["any"]

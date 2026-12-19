@@ -1,4 +1,5 @@
-DirtTownPipeCouplings 0.6.5-Beta MP42 for Dirt Town
+DirtTownPipeCouplings 0.6.6-Beta MP42 for Dirt Town
+Chain lifting and automatic joint realignment
 Beta for Dirt Town Mod Loader 4.0 or newer.
 
 One-folder installation
@@ -19,15 +20,30 @@ reference for restoring values. It is not loaded by the mod.
 
 The host supplies the coupling limits for everyone in a multiplayer game.
 Guests use the host's limits in memory. Everyone keeps their own shortcuts.
-Install this same 0.6.5-Beta on every machine. Older packages with the
+Install this same 0.6.6-Beta on every machine. Older packages with the
 same version number cannot read this build's multiplayer updates.
 All values in the instructions below are defaults.
+
+Chain lifting
+The host keeps free, connected pipes mobile while a machine chain holds
+the assembly. After movement settles, the host can realign small amounts
+of drift across the whole run, including fittings. The correction stays
+within the configured movement and rotation limits and checks clearance.
+If a piece is locked, an end breaks, or the correction would move a piece
+too far, the mod leaves that joint for manual inspection. Alt+K remains
+available for manual alignment when the joint can be moved safely.
 
 Connecting and disconnecting
 Only the side that moves needs to be Free. The other side can stay locked
 in dirt. A grounded or locked pipe can hold a completely airborne piece.
 Press Alt+J to snap the ends together. Press it again to disconnect.
 Alt+K aligns and couples. Alt+P previews a fitting without moving it.
+Snapping covers both straight pipe sizes, both elbows, tees, crosses
+and connected assemblies. Match a male end to a socket of the same size.
+Green marks the moving side. White marks the side that stays in place.
+The host checks the selected ends and verifies the fit before confirming
+Connected. If the move fails, the mod attempts to restore the original
+positions. In multiplayer, replace the mod on the host and all clients.
 Two locked pieces cannot move. Free one of them before trying again.
 
 The starting angle for straight pipes defaults to 15 degrees. The mod
@@ -159,11 +175,20 @@ branch is fine if its links stay clear. For support, secure the center
 eye to a different body. The four body eyes on a fitting qualify.
 End eyes, loose tails and hand-held chains do not supply support.
 
-Attaching a chain to a coupled pipe
-Hooking the first eye keeps the joint connected. The mod checks the
-joint again when the pipe becomes movable. The other hook can stay
-in your hand while you rig the lift. A free assembly can still settle
-under gravity. Use Alt+J to separate the joint before lifting one piece.
+Lifting connected pipes
+Secure both ends of the chain. You can hook a center eye, an end eye
+or a fitting. The host checks every piece connected through intact
+joints. A pipe resting on the surface can move with the assembly even
+if only its neighbor is hooked. A pipe locked in dirt still anchors it.
+
+Each piece keeps its normal mass. Dirt Town handles machine force,
+reach, leverage, balance, ground contact and chain tension. For a long
+load, try a lift closer to the center of mass. Disconnect with Alt+J
+before lifting just one piece.
+
+If a pipe breaks at a coupled end, the host removes that joint.
+The other end can remain attached if it is intact. Detached pieces
+can still bump each other or move if another chain pulls them.
 
 Rock claw
 Grip the barrel and keep both jaws clear of the joint. The person
@@ -253,8 +278,7 @@ Alt+I   Rotate the visible fitting preview by +1 degree.
 A locked pipe can stay fixed when joining or disconnecting.
 Free the piece you want to move. Two straight pipes must start within 15 degrees of one another in 3D, including on
 slopes. The initial angle limit does not apply to fittings. To reposition a single
-piece independently, uncouple it first. A laid stock pipe can hold a linked fitting in
-place because lifting the fitting does not trigger the stock release.
+piece independently, uncouple it first.
 
 For a final fit the bend must be at most 0.5 degrees, the axial gap at
 most 10 mm and the sideways offset at most 10 mm. Alt+J and Alt+K both snap new
