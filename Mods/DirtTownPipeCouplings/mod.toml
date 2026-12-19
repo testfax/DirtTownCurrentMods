@@ -1,0 +1,35 @@
+name = "DirtTownPipeCouplings"
+version = "0.6.0"
+loader = "4.0"
+events = ["tick","frame"]
+game = ["any"]
+
+[[setting]]
+name = "couple"
+default = "Alt+J"
+help = "Couple a supported pair or uncouple an existing joint. Rebind in Controls."
+
+[[setting]]
+name = "straighten"
+default = "Alt+K"
+help = "On Foot shortcut for aligning and coupling pipes or fittings. Rebind in Controls."
+
+[[setting]]
+name = "swap"
+default = "Alt+L"
+help = "On Foot shortcut for choosing the moving pipe. Rebind in Controls."
+
+[[setting]]
+name = "roll_minus"
+default = "Alt+U"
+help = "Rotate fitting preview by -1 degree. Hold to keep turning."
+
+[[setting]]
+name = "roll_plus"
+default = "Alt+I"
+help = "Rotate fitting preview by +1 degree. Hold to keep turning."
+
+[[setting]]
+name = "preview"
+default = "Alt+P"
+help = "Show or hide the proposed fitting position without moving either pipe."

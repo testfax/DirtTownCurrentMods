@@ -1,5 +1,5 @@
 name = "DirtTownGauges"
-version = "1.1.0"
+version = "1.1.1"
 loader = "4.0.0"
 game = ["any"]
 needs = ["DirtTownGauges.dll"]
@@ -54,3 +54,8 @@ help = "Fallback for Reset Tilt & Turn in Excavator Switches. Returns the fitted
 name = "lock tilt turn"
 default = "Alt+T"
 help = "Fallback for Lock Tilt & Turn in Excavator Switches. Press again to release the lock."
+
+[[setting]]
+name = "excavator ids"
+default = ""
+help = "Optional comma-separated exact format 2 item IDs for excavators with nonstandard arm names. Requires track_left and track_right axes. The Liebherr R 9350 is detected automatically."

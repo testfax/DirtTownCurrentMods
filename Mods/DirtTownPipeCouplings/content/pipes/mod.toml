@@ -1,0 +1,21 @@
+format = 2
+id = "pipes"
+name = "Dirt Town Pipe Couplings - Creek Pipe Fittings"
+author = "DirtTownPipeCouplings"
+version = 9
+
+[[item]]
+id = "pipe_elbow"
+file = "elbow.toml"
+
+[[item]]
+id = "pipe_sweep"
+file = "sweep.toml"
+
+[[item]]
+id = "pipe_tee"
+file = "tee.toml"
+
+[[item]]
+id = "pipe_cross"
+file = "cross.toml"

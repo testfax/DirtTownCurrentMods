@@ -1,0 +1,293 @@
+DirtTownPipeCouplings 0.6.0 MP36 for Dirt Town
+Unofficial test build based on the supplied Pipe Couplings 0.3.1.
+
+One-folder installation
+Close Dirt Town. In Steam, browse Dirt Town's local files. Open Mods
+beside dirttown.exe. Replace the old DirtTownPipeCouplings folder
+with the folder from the ZIP. You should see this file directly inside the mod folder.
+
+Mods\DirtTownPipeCouplings\DirtTownPipeCouplings.dll
+
+Keep content\pipes inside this folder. There is no AppData installation step.
+Replace the previous folder completely so the old content pack is gone.
+Use 0.6.0 on the host and every guest.
+The in-game content pack is version 9. Keep it enabled on maps that
+use these parts. Test on a copy of your save.
+
+Large Creek Pipe fittings
+Forward Station > Shop > Materials sells each fitting for $500.
+Find the same pieces in the map editor under Spawn > Loose. Use yaw
+to rotate a marker. Use Roll Z at 180 degrees to flip the standard bend.
+
+                       Female             Male           Chain targets
+90 degree elbow        1                  1                    6
+45 degree elbow        1                  1                    6
+Tee                    2 side sockets     1 stem               7
+Cross                  2 opposite         2 opposite           8
+
+All have a 1.60 m bore. Aim a chain above any opening or at one of four
+body targets. These work like the stock hidden lifting points. Branches
+have the two lateral points just beyond the center intersection so the
+adjoining tube does not cover them. The shop raises the centerline to
+at least 0.978 m above the ground at the drop point.
+
+Map editor
+Select a loose pipe or fitting. Height Y is a vertical offset in meters.
+Zero rests on the ground. Drag to raise or lower the pipe, or Ctrl-click
+and type a value between -10 and +10. Match height appears when a
+vertical mismatch blocks a compatible pair. It adjusts the selected
+part to the other end at the proposed snap position. Check [ready]
+to complete the snap. The host still checks actual fit and terrain
+support after spawning. Raised pieces may fall and buried pieces may shift.
+
+When two wide sockets or two plain ends face each other, select a loose
+straight pipe and click Reverse pipe. It swaps ends in place.
+Yaw turns the marker on the map. Roll Z tips a fitting about its own Z
+axis. Use 180 to flip a bend. Moving or rotating a part releases all its joints.
+Both sides of each joint update together. Other branches stay coupled.
+This also applies to Height Y, Roll Z, Reverse pipe and group moves.
+Returning the part to its old position leaves it loose until you check
+the appropriate Coupled box again. Stock pipes use the game's original
+preview height plus your Height Y offset.
+
+Select the loose part and bring its male end within 2 m of a socket,
+or bring its socket to a male end. Both openings turn white when the
+editor can snap them together. Check the Coupled box labeled [ready].
+The selected part snaps in X, Z and yaw. Roll Z stays as you set it.
+For two straight pipes, line them up to within 5 degrees first.
+Red marks a blocked pair. Check the selection panel for the reason.
+If a part has other joints, select its loose neighbor to do the moving.
+When you select a Cross, numbers 1 to 4 float above the matching ends.
+The numbers follow the Cross when it turns. Check the matching number
+once to lock both ends of that joint. Select either piece to see the
+checked end labeled [locked]. The unused ends stay available.
+Clear either checkbox to release both ends without moving anything.
+An aligned joint with a missing check can be completed from either side.
+
+Save a copy of the map with this mod enabled. The placement names in the
+map include height, roll and coupling data and require this mod to load. Use the
+editor's Save command. Changes to these fields have no separate undo.
+The host checks marked ends during the first 360 simulation ticks. Both
+ends must settle within 1 cm axially and laterally and within 0.5 degrees.
+Each piece needs some support when it spawns. A failed fit stays loose.
+An existing coupling save takes priority over the map's starting layout.
+Changing a map does not rewrite a game already in progress.
+
+On-foot coupling card
+One card names the two ends at the joint and shows the current roll,
+available actions and support issues. Alt+L updates the same card in place.
+F1 is optional. Alt+P shows a blocked piece in red. Check the name
+on the card to see which piece needs support.
+
+Trenches and suspended pipes
+One patch of ground under each piece is enough. Open ends can overhang
+a trench. The underside must come within 10 cm of the surface somewhere
+along that piece. Trench walls alone do not count.
+
+You can leave multiple chains on one pipe. Keep both mating ends
+clear. A chain on the far end or an unused branch is fine unless its
+links cross the opening. If the card asks you to move a chain, raise
+it or move its hook to another eye. The host checks again at coupling.
+
+To couple in the air, attach a chain to a center lifting eye and secure
+the other end to a separate body such as an excavator bucket. Each piece
+that has no ground contact needs its own center lift. The four body eyes
+on a fitting count as center eyes. End eyes, loose tails and chains
+held in a player's hand do not substitute for ground contact. Keep the
+center lift attached through alignment. Soil locks still apply.
+
+How to seat a fitting
+1. Bring a matching male end within 2 m of the female socket. Walk to
+   the socket. A loose fitting can approach from any direction.
+2. Press Alt+P to see the proposed position in cyan. Gold marks the other
+   openings. Press Alt+P again to hide the preview. Neither pipe moves.
+   Tap Alt+U or Alt+I to rotate one degree about the selected connection.
+   Hold to keep turning. F1 lists the current rotation shortcuts.
+3. Support the red piece with ground or a center lift. You can walk
+   away and return to the same angle during this session. The preview
+   closes when you leave the pair. Alt+P shows it again.
+4. Press Alt+K to align and couple the green end to the white end.
+   Alt+J also couples a supported pair and can release an existing joint.
+   Both actions respect the selected roll even when the preview is hidden.
+   The host checks support again before moving the selected piece.
+   With one loose piece, only that piece moves.
+
+The preview and rings draw behind game menus and dialogs.
+The mod checks 25 sections per straight or bend and nine sections per
+arm on a tee or cross. Samples can miss narrow bumps and
+other objects. Keep the travel path clear. If the fitting rolls away
+by more than 1 cm at the checked free port during initial settling,
+the mod tries to release the new joint while both pieces are free.
+
+Water paths
+Each stock pipe end can have one reciprocal partner in the water graph.
+A fitting between two laid stock pipes uses the lower opening reported
+by the game's matcher. The tee connects two arms. With all three in use,
+its two side arms pair and the stem has no water path. A fully connected
+cross carries two independent straight-through paths. These fittings
+do not simulate branching or mixing. Adding or removing pipes can
+change the paired path. A chain of fittings needs a stock straight
+between them for water checks. Joint opening does not measure leakage.
+
+New coupling files go in %APPDATA%\Dirt Town\<number>\DirtTownPipeCouplings.
+The mod reads the previous profile's pipe_couplings file when the matching
+new file is absent. Leave those old profile files in place.
+If you customized fallback keys, copy the values from pipe_couplings.ini
+or DirtTownPipeCoupling.ini to DirtTownPipeCouplings.ini in mod_configs.
+Use Dirt Town Mod Loader 4.0 or newer with support for your game build.
+This package does not replace version.dll or change the game's files.
+
+Controls > On Foot
+Alt+J   Couple or uncouple the selected pair.
+Alt+P   Show or hide a fitting preview without moving the pair.
+Alt+K   Align and couple pipes or fittings.
+Alt+L   Switch which pipe moves during alignment.
+Alt+U   Rotate the visible fitting preview by -1 degree.
+Alt+I   Rotate the visible fitting preview by +1 degree.
+
+Dirt locking a stock pipe blocks coupling and uncoupling. Both rings
+turn red and controls disappear until the pipe is Free. Two straight
+pipes must start within 5 degrees of one another in 3D, including on
+slopes. The initial angle limit does not apply to elbows. To reposition a single
+piece independently, uncouple it first. A laid stock pipe can hold a linked fitting in
+place because lifting the fitting does not trigger the stock release.
+
+For a final fit the bend must be at most 0.5 degrees, the axial gap at
+most 10 mm and the sideways offset at most 10 mm. For straight pipes, Alt+J keeps a joint
+already within these limits in place. Otherwise it uses the same
+alignment as Alt+K. Give the selected pipe room to move.
+
+Joining two connected sections on foot
+When both ends already have other joints, Alt+K moves the green side
+as a single assembly. The white side stays put. Alt+L switches sides.
+Alt+P previews the selected section. Check the entire path for obstacles.
+When both moves are possible, the smaller assembly is selected first.
+The host checks every moving piece for support, dirt and lifting chains.
+If a full tilt would put a distant pipe into the ground, a smaller pitch
+correction can be used within the same 0.5 degree final limit.
+The bottom right of the notice shows the moving assembly's weight.
+Once joined, it shows the total weight of all connected pipes and
+fittings in kg. Branches count once. Coupling adds no extra weight.
+
+After coupling
+Green Connected and a green bar mean the highlighted ends are joined
+and aligned. Alt+J disconnects this joint. A red warning means the
+ends have separated or a connection check failed.
+
+The host checks both directions when the game has a water path to
+measure. It waits for three matching readings after settling. A new
+joint that shifts out of alignment, reports a partial opening or fails
+the two-way check is released if both pieces are free. This does not
+move the pipes or undo older joints. A lift resets the reading.
+
+For fittings without a measurable path, Connected confirms the physical
+joint only. A full opening in the game log cannot guarantee zero leakage.
+
+Uncoupling aims for 10 cm between the end centers. A larger gap stays
+unchanged. The host backs one pipe away along its axis without rotating
+it. The free side can move if the other side is attached elsewhere.
+If neither side can be moved safely, the link comes off in place.
+Allow space at the far end. Terrain and nearby objects can affect
+where a pipe settles.
+
+Walk up to the wide female socket. Place a plain male end within 2 m
+of that socket. Stand within 4 m of the socket
+horizontally and within 4 m vertically. When you approach a loose pair
+that includes a fitting, the mod checks both possible moves if both
+pieces are free. If only one works, it selects that move automatically.
+If both fitting moves work, the male side is preferred. The selected
+roll is remembered for that pair and side during the session.
+The green ring marks the moving end. The white ring marks the fixed end.
+Alt+L switches sides. The card names the selected piece and end.
+A manual choice stays selected while you remain at that joint.
+If that move lacks support, both rings turn red and Alt+J and Alt+K
+are unavailable. Swap back or adjust the terrain using the preview.
+The rings can overlap when a joint is closed.
+For a very small, clipped or edge-on opening, a circular marker replaces
+the rim. Press F1 to expand the bottom-right help panel. The available
+actions use your current bindings. An aligned, coupled pair only shows
+Uncouple Pipes.
+Only a socket and a plain end can join, including with Straighten.
+A broken end or an end already joined elsewhere cannot accept a new
+coupling. The card shows what will happen.
+
+Swap changes the highlighted side immediately and names it on the card.
+Pressing Swap twice restores the previous choice. Straighten moves the
+chosen pipe. If the joint is already aligned and coupled, Straighten
+and Swap explain why there is nothing left to move. Use a center eye for lifting.
+Straightening moves the pipe
+in one step. It does not check the full travel path. Use clear ground.
+
+Rebind or clear each action in the game's controls. The loader also reads the
+default shortcuts while those keys remain assigned. If the native controls
+are unavailable, the mod uses mod_configs\DirtTownPipeCouplings.ini. If you previously customized the INI, set those shortcuts
+again under On Foot. Some unusual bindings have generic HUD labels.
+
+Multiplayer
+The host runs coupling physics and saves the links. Guests send requests.
+The host reports each joint by both pipe IDs and end numbers. A guest
+uses that result for the joint status even when its local copy of a pipe
+is still moving into place. For an idle, connected pipe or fitting, the
+guest checks successive positions from the host and corrects small gaps
+in its local copy. Disconnecting ends that correction. Chains, motion
+and stale updates suspend it. Reconnecting clears an old release warning.
+The host checks the sender's on-foot position, pipe ends and current
+couplings. If someone changes a joint first, check the card and retry.
+Joining guests receive a fresh list of links. The moving-pipe choice is
+personal. Preview and rotation stay local. Both coupling commands send
+the proposed pose to the host for a fresh terrain check. For fittings and
+assemblies the host allows up to 50 mm of preview drift and 1 degree per
+axis. The host aligns the actual joint to its own socket and checks the
+final fit with the same limits used in single player. Install MP36 on
+every machine to keep the shop and placement rules consistent.
+
+First live check
+Try a backed-up save and two loose pipes on clear ground. With the host
+away from the pipes, check both rings on the guest and compare F1 with
+Controls > On Foot. Have the guest join them, remove the joint, swap the
+moving pipe and straighten. Lift the pair and check both views. Rejoin
+and check the joint card. While both pipes are laid, compare the
+"Settled joint" entry in modloader.log with the matching pair in
+dirttown.log. An opening_ppm value of 1000000 is a full opening.
+The game may omit repeated messages for unchanged connections.
+Verify the guest can remove the joint. Save and reload on the host
+to check persistence. Test a changed shortcut after restarting.
+On an aligned joint, verify the gap after detaching. Cover one pipe, check
+for red rings without pipe controls on each machine, then clear both ends
+and check that the controls return.
+
+Compatibility
+The plugin discovers the game layout at startup. Offline checks passed
+on 25c710534b58 and 3c3449b46d64. Live Steam play is unverified.
+Game updates can change signatures, data layouts or loader support.
+If water discovery fails, opening verification is unavailable.
+If the pipe profile cannot be verified, the mod stays inactive. A missing
+network match leaves guest requests off. Missing input hooks leave the
+loader shortcuts available. Check mods\modloader.log for DirtTownPipeCouplings,
+the Adaptive scan result and the On Foot registration line. A 1 denotes
+success. For a working installation expect the following log entries
+with the DirtTownPipeCouplings prefix and your own row numbers.
+
+Elbow discovery=1 shop=1 editor=1
+Editor roll and joints=1 scan=1
+Editor coupling rings=1 scan=1
+Elbow editor model=1 spawn height=1 discovery=1/1
+Elbow water matcher=1
+MP36 chain path=1
+MP36 center lift=1 host pose follow=1
+MP36 network=1 On Foot controls=1 F1=1 ring=1 water=1
+Registered On Foot / Pipe Couplings, rows ...
+Controls menu On Foot ready=1, rows ...   (after opening Controls)
+
+Look for "On foot confirmed" when walking, "Socket selected" near an
+eligible pair, "Drew" for the outlines and "F1 added" for the panel.
+"Walking input" shows the first sampled assignments. "Pipe keys" reports
+each action press, input source, moving side and alignment state. The values 1, 2 and 4 correspond
+to couple, straighten and swap.
+If you see only pipe_couplings v0.3.1, check your install path.
+Keep the log entries and the game build ID for troubleshooting.
+
+Removal
+Close the game and remove mods\DirtTownPipeCouplings. The mod stores its
+links separately from the game saves. Keep the per-save text files if
+you intend to use the mod again.
