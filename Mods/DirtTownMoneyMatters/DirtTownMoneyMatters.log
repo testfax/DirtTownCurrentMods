@@ -17962,3 +17962,515 @@
 2026-12-18   20:52:55  host  map=  SYNC_ACK slot=1 steam=76561198302340328 applied_through=3
 2026-12-18   20:52:57  host  map=  SYSTEM_ACK slot=1 steam=76561198302340328 revision=1 armed=0
 2026-12-18   20:54:39  host  map=  SESSION_END revision=3
+2026-12-18   21:35:43  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   21:35:43  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   21:35:43  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   21:36:16  host  map=  SESSION_END revision=2
+2026-12-18   21:36:34  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   21:36:34  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   21:36:34  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   21:37:01  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-18   21:38:50  host  map=  SESSION_END revision=2
+2026-12-18   21:44:48  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   21:44:48  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   21:44:48  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   21:44:58  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-18   21:45:58  host  map=  SESSION_END revision=2
+2026-12-18   21:46:43  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   21:46:43  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   21:46:43  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-18   21:46:53  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-18   21:53:53  host  map=  SESSION_END revision=2
+2026-12-18   22:02:04  guest  map=  MAP_OPEN version=0.2.56 slot=2 player=76561197961454165 slots=8 profile_supported=1
+2026-12-18   22:02:05  guest  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-18   22:02:05  guest  map=  SESSION slot=2 player=76561197961454165 records=3
+2026-12-18   22:02:05  guest  map=  JOIN revision=4 steam=76561197961454165 name=Medi0cr3 item= amount=20400.00 balance=20400.00 replicated
+2026-12-18   22:02:10  guest  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-19   00:45:20  guest  map=  SESSION_END revision=4
+2026-12-19   00:48:29  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-19   00:48:30  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-19   00:48:30  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=32
+2026-12-19   00:48:30  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=50296 stage=1 candidates=2
+2026-12-19   00:48:30  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-19   00:48:30  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-19   00:48:30  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:48:30  host  map=Fishing Retreat!  OBJECTIVES revision=33 done=0 total=7 eligible=0
+2026-12-19   00:49:22  host  map=Fishing Retreat!  UNLOCK_INFO revision=34 steam=0 name=Large wheel loader item=large_loader amount=0.00 balance=0.00
+2026-12-19   00:49:22  host  map=Fishing Retreat!  PURCHASE revision=35 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=8000.00 balance=12400.00
+2026-12-19   00:53:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   00:53:49  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   00:54:14  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:54:43  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=0.997 engine=ok position=ok kg=32000
+2026-12-19   00:54:53  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:54:59  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=0.998 engine=ok position=ok kg=32000
+2026-12-19   00:55:04  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:55:06  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=0.997 engine=ok position=ok kg=32000
+2026-12-19   00:55:10  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:55:14  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=0.997 engine=ok position=ok kg=32000
+2026-12-19   00:55:20  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:55:25  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=0.997 engine=ok position=ok kg=32000
+2026-12-19   00:55:27  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:55:32  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=0.998 engine=ok position=ok kg=32000
+2026-12-19   00:57:19  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   00:58:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   00:59:50  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:00:14  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:00:33  host  map=Fishing Retreat!  RESERVE revision=36 steam=76561197961454165 name=Medi0cr3 item=pipe amount=2000.00 balance=10400.00
+2026-12-19   01:00:33  host  map=Fishing Retreat!  PURCHASE_DELIVERED revision=37 steam=76561197961454165 name=Medi0cr3 item=pipe amount=2000.00 balance=10400.00
+2026-12-19   01:00:59  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-19   01:01:05  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:01:12  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-19   01:01:44  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:02:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.995 engine=ok position=ok kg=14500
+2026-12-19   01:02:19  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:02:49  host  map=Fishing Retreat!  UNLOCK_INFO revision=38 steam=0 name=Articulated hauler item=hauler amount=0.00 balance=0.00
+2026-12-19   01:02:49  host  map=Fishing Retreat!  PURCHASE revision=39 steam=76561197961454165 name=Medi0cr3 item=hauler amount=10000.00 balance=400.00
+2026-12-19   01:03:24  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler pose=ok up=0.999 engine=ok position=ok kg=35000
+2026-12-19   01:03:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:03:42  host  map=Fishing Retreat!  RESCUE_START revision=40 steam=76561197961454165 vehicle=hauler cause=tipped seconds=900 deadline=1797668322
+2026-12-19   01:03:50  host  map=Fishing Retreat!  RESCUE_CLEARED revision=41 steam=76561197961454165 name=Medi0cr3 item=hauler amount=0.00 balance=400.00
+2026-12-19   01:06:39  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:07:45  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:08:24  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:08:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:08:43  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:11:12  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:11:20  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:13:02  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:13:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:14:24  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:15:02  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:15:04  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:15:09  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:15:20  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_2 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:15:25  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:18:30  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:18:33  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-19   01:18:33  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-19   01:18:43  host  map=Fishing Retreat!  SESSION_END revision=41
+2026-12-19   01:19:41  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-19   01:19:41  host  map=Fishing Retreat!  SYSTEM_APPLIED revision=1 armed=1
+2026-12-19   01:19:41  host  map=Fishing Retreat!  SESSION slot=0 player=76561197961454165 records=32
+2026-12-19   01:19:41  host  map=Fishing Retreat!  SITE_EQUIPMENT contract=73536 stage=1 candidates=2
+2026-12-19   01:19:41  host  map=Fishing Retreat!  SITE_EQUIPMENT returned dozer (dozer)
+2026-12-19   01:19:41  host  map=Fishing Retreat!  SITE_EQUIPMENT returned large_loader (large_loader)
+2026-12-19   01:19:41  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:19:41  host  map=Fishing Retreat!  OBJECTIVES revision=33 done=0 total=7 eligible=0
+2026-12-19   01:19:49  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-19   01:20:09  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:20:25  host  map=Fishing Retreat!  POOL_DEPOSIT revision=34 steam=76561197961454165 name=Medi0cr3 item=pool amount=9000.00 balance=11400.00
+2026-12-19   01:20:27  host  map=Fishing Retreat!  RENT revision=35 steam=76561197961454165 name=Medi0cr3 item=large_loader amount=4000.00 balance=11400.00
+2026-12-19   01:20:29  host  map=Fishing Retreat!  RENT revision=36 steam=76561197961454165 name=Medi0cr3 item=hauler amount=5000.00 balance=11400.00
+2026-12-19   01:20:43  host  map=Fishing Retreat!  DISPATCH revision=37 steam=76561197961454165 name=Medi0cr3 item=36/+tailgate amount=0.00 balance=11400.00
+2026-12-19   01:20:43  host  map=Fishing Retreat!  RENTAL_READY id=36 model=hauler tool= tilt=0 gate=1
+2026-12-19   01:20:43  host  map=Fishing Retreat!  SPAWN_RENTAL revision=38 rental=36 ticks=648000 instance=hauler_9735360000037
+2026-12-19   01:20:48  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=0.998 engine=ok position=ok kg=35000
+2026-12-19   01:21:43  host  map=Fishing Retreat!  RENTAL_TIME revision=39 rental=36 ticks=644400 instance=
+2026-12-19   01:22:43  host  map=Fishing Retreat!  RENTAL_TIME revision=40 rental=36 ticks=640800 instance=
+2026-12-19   01:23:21  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:23:43  host  map=Fishing Retreat!  RENTAL_TIME revision=41 rental=36 ticks=637200 instance=
+2026-12-19   01:24:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:24:42  host  map=Fishing Retreat!  RENTAL_TIME revision=42 rental=36 ticks=633713 instance=
+2026-12-19   01:25:22  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:25:42  host  map=Fishing Retreat!  RENTAL_TIME revision=43 rental=36 ticks=630113 instance=
+2026-12-19   01:26:01  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:26:24  host  map=Fishing Retreat!  DISPATCH revision=44 steam=76561197961454165 name=Medi0cr3 item=35/large_bucket amount=0.00 balance=11400.00
+2026-12-19   01:26:25  host  map=Fishing Retreat!  RENTAL_READY id=35 model=large_loader tool=large_bucket tilt=0 gate=-1
+2026-12-19   01:26:25  host  map=Fishing Retreat!  SPAWN_RENTAL revision=45 rental=35 ticks=648000 instance=large_loader_9735360000044
+2026-12-19   01:26:29  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=0.999 engine=ok position=ok kg=32000
+2026-12-19   01:26:42  host  map=Fishing Retreat!  RENTAL_TIME revision=46 rental=36 ticks=626513 instance=
+2026-12-19   01:26:50  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:26:54  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:26:59  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:27:25  host  map=Fishing Retreat!  RENTAL_TIME revision=47 rental=35 ticks=644400 instance=
+2026-12-19   01:27:42  host  map=Fishing Retreat!  RENTAL_TIME revision=48 rental=36 ticks=622913 instance=
+2026-12-19   01:27:48  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:27:52  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:28:04  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:28:25  host  map=Fishing Retreat!  RENTAL_TIME revision=49 rental=35 ticks=640800 instance=
+2026-12-19   01:28:42  host  map=Fishing Retreat!  RENTAL_TIME revision=50 rental=36 ticks=619313 instance=
+2026-12-19   01:29:25  host  map=Fishing Retreat!  RENTAL_TIME revision=51 rental=35 ticks=637200 instance=
+2026-12-19   01:29:36  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:29:42  host  map=Fishing Retreat!  RENTAL_TIME revision=52 rental=36 ticks=615713 instance=
+2026-12-19   01:29:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:29:42  host  map=Fishing Retreat!  RENTAL_TIME revision=53 rental=35 ticks=636162 instance=
+2026-12-19   01:30:42  host  map=Fishing Retreat!  RENTAL_TIME revision=54 rental=35 ticks=632562 instance=
+2026-12-19   01:30:42  host  map=Fishing Retreat!  RENTAL_TIME revision=55 rental=36 ticks=612113 instance=
+2026-12-19   01:31:36  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:31:42  host  map=Fishing Retreat!  RENTAL_TIME revision=56 rental=35 ticks=628962 instance=
+2026-12-19   01:31:42  host  map=Fishing Retreat!  RENTAL_TIME revision=57 rental=36 ticks=608513 instance=
+2026-12-19   01:32:42  host  map=Fishing Retreat!  RENTAL_TIME revision=58 rental=35 ticks=625362 instance=
+2026-12-19   01:32:42  host  map=Fishing Retreat!  RENTAL_TIME revision=59 rental=36 ticks=604913 instance=
+2026-12-19   01:33:12  host  map=Fishing Retreat!  RENTAL_TAGS enabled=0 range_m=12
+2026-12-19   01:33:42  host  map=Fishing Retreat!  RENTAL_TIME revision=60 rental=35 ticks=621762 instance=
+2026-12-19   01:33:42  host  map=Fishing Retreat!  RENTAL_TIME revision=61 rental=36 ticks=601313 instance=
+2026-12-19   01:34:42  host  map=Fishing Retreat!  RENTAL_TIME revision=62 rental=35 ticks=618162 instance=
+2026-12-19   01:34:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:34:42  host  map=Fishing Retreat!  RENTAL_TIME revision=63 rental=36 ticks=597713 instance=
+2026-12-19   01:35:42  host  map=Fishing Retreat!  RENTAL_TIME revision=64 rental=35 ticks=614562 instance=
+2026-12-19   01:35:42  host  map=Fishing Retreat!  RENTAL_TIME revision=65 rental=36 ticks=594113 instance=
+2026-12-19   01:36:42  host  map=Fishing Retreat!  RENTAL_TIME revision=66 rental=35 ticks=610962 instance=
+2026-12-19   01:36:42  host  map=Fishing Retreat!  RENTAL_TIME revision=67 rental=36 ticks=590513 instance=
+2026-12-19   01:37:42  host  map=Fishing Retreat!  RENTAL_TIME revision=68 rental=35 ticks=607362 instance=
+2026-12-19   01:37:42  host  map=Fishing Retreat!  RENTAL_TIME revision=69 rental=36 ticks=586913 instance=
+2026-12-19   01:38:02  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:38:05  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:38:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:38:20  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:38:42  host  map=Fishing Retreat!  RENTAL_TIME revision=70 rental=35 ticks=603762 instance=
+2026-12-19   01:38:42  host  map=Fishing Retreat!  RENTAL_TIME revision=71 rental=36 ticks=583313 instance=
+2026-12-19   01:39:37  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:39:40  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:39:42  host  map=Fishing Retreat!  RENTAL_TIME revision=72 rental=35 ticks=600162 instance=
+2026-12-19   01:39:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:39:42  host  map=Fishing Retreat!  RENTAL_TIME revision=73 rental=36 ticks=579713 instance=
+2026-12-19   01:40:19  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:40:25  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:40:42  host  map=Fishing Retreat!  RENTAL_TIME revision=74 rental=35 ticks=596562 instance=
+2026-12-19   01:40:42  host  map=Fishing Retreat!  RENTAL_TIME revision=75 rental=36 ticks=576113 instance=
+2026-12-19   01:41:26  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:41:29  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   01:41:41  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:41:42  host  map=Fishing Retreat!  RENTAL_TIME revision=76 rental=35 ticks=592962 instance=
+2026-12-19   01:41:42  host  map=Fishing Retreat!  RENTAL_TIME revision=77 rental=36 ticks=572513 instance=
+2026-12-19   01:42:42  host  map=Fishing Retreat!  RENTAL_TIME revision=78 rental=35 ticks=589362 instance=
+2026-12-19   01:42:42  host  map=Fishing Retreat!  RENTAL_TIME revision=79 rental=36 ticks=568913 instance=
+2026-12-19   01:43:39  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=0.999 engine=ok position=ok kg=32000
+2026-12-19   01:43:42  host  map=Fishing Retreat!  RENTAL_TIME revision=80 rental=35 ticks=585762 instance=
+2026-12-19   01:43:42  host  map=Fishing Retreat!  RENTAL_TIME revision=81 rental=36 ticks=565313 instance=
+2026-12-19   01:44:42  host  map=Fishing Retreat!  RENTAL_TIME revision=82 rental=35 ticks=582162 instance=
+2026-12-19   01:44:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:44:42  host  map=Fishing Retreat!  RENTAL_TIME revision=83 rental=36 ticks=561713 instance=
+2026-12-19   01:45:42  host  map=Fishing Retreat!  RENTAL_TIME revision=84 rental=35 ticks=578562 instance=
+2026-12-19   01:45:42  host  map=Fishing Retreat!  RENTAL_TIME revision=85 rental=36 ticks=558113 instance=
+2026-12-19   01:46:42  host  map=Fishing Retreat!  RENTAL_TIME revision=86 rental=35 ticks=574962 instance=
+2026-12-19   01:46:42  host  map=Fishing Retreat!  RENTAL_TIME revision=87 rental=36 ticks=554513 instance=
+2026-12-19   01:47:42  host  map=Fishing Retreat!  RENTAL_TIME revision=88 rental=35 ticks=571362 instance=
+2026-12-19   01:47:42  host  map=Fishing Retreat!  RENTAL_TIME revision=89 rental=36 ticks=550913 instance=
+2026-12-19   01:48:42  host  map=Fishing Retreat!  RENTAL_TIME revision=90 rental=35 ticks=567762 instance=
+2026-12-19   01:48:42  host  map=Fishing Retreat!  RENTAL_TIME revision=91 rental=36 ticks=547313 instance=
+2026-12-19   01:48:45  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:49:21  host  map=Fishing Retreat!  POOL_DEPOSIT revision=92 steam=76561197961454165 name=Medi0cr3 item=pool amount=3750.00 balance=7650.00
+2026-12-19   01:49:42  host  map=Fishing Retreat!  RENTAL_TIME revision=93 rental=35 ticks=564162 instance=
+2026-12-19   01:49:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:49:42  host  map=Fishing Retreat!  RENTAL_TIME revision=94 rental=36 ticks=543713 instance=
+2026-12-19   01:49:42  host  map=Fishing Retreat!  RENT revision=95 steam=76561197961454165 name=Medi0cr3 item=hauler amount=3750.00 balance=7650.00
+2026-12-19   01:49:44  host  map=Fishing Retreat!  DISPATCH revision=96 steam=76561197961454165 name=Medi0cr3 item=95/+tailgate amount=0.00 balance=7650.00
+2026-12-19   01:49:44  host  map=Fishing Retreat!  RENTAL_READY id=95 model=hauler tool= tilt=0 gate=1
+2026-12-19   01:49:44  host  map=Fishing Retreat!  SPAWN_RENTAL revision=97 rental=95 ticks=648000 instance=hauler_9735360000096
+2026-12-19   01:49:48  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000096 pose=ok up=0.998 engine=ok position=ok kg=35000
+2026-12-19   01:50:24  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:50:28  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=hauler_9735360000037 pose=ok up=1.000 engine=ok position=ok kg=35000
+2026-12-19   01:50:30  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:50:34  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   01:50:42  host  map=Fishing Retreat!  RENTAL_TIME revision=98 rental=35 ticks=560562 instance=
+2026-12-19   01:50:42  host  map=Fishing Retreat!  RENTAL_TIME revision=99 rental=36 ticks=540113 instance=
+2026-12-19   01:50:44  host  map=Fishing Retreat!  RENTAL_TIME revision=100 rental=95 ticks=644400 instance=
+2026-12-19   01:51:42  host  map=Fishing Retreat!  RENTAL_TIME revision=101 rental=35 ticks=556962 instance=
+2026-12-19   01:51:42  host  map=Fishing Retreat!  RENTAL_TIME revision=102 rental=36 ticks=536513 instance=
+2026-12-19   01:51:44  host  map=Fishing Retreat!  RENTAL_TIME revision=103 rental=95 ticks=640800 instance=
+2026-12-19   01:52:42  host  map=Fishing Retreat!  RENTAL_TIME revision=104 rental=35 ticks=553362 instance=
+2026-12-19   01:52:42  host  map=Fishing Retreat!  RENTAL_TIME revision=105 rental=36 ticks=532913 instance=
+2026-12-19   01:52:44  host  map=Fishing Retreat!  RENTAL_TIME revision=106 rental=95 ticks=637200 instance=
+2026-12-19   01:53:42  host  map=Fishing Retreat!  RENTAL_TIME revision=107 rental=35 ticks=549762 instance=
+2026-12-19   01:53:42  host  map=Fishing Retreat!  RENTAL_TIME revision=108 rental=36 ticks=529313 instance=
+2026-12-19   01:53:44  host  map=Fishing Retreat!  RENTAL_TIME revision=109 rental=95 ticks=633600 instance=
+2026-12-19   01:54:42  host  map=Fishing Retreat!  RENTAL_TIME revision=110 rental=35 ticks=546162 instance=
+2026-12-19   01:54:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:54:42  host  map=Fishing Retreat!  RENTAL_TIME revision=111 rental=36 ticks=525713 instance=
+2026-12-19   01:54:42  host  map=Fishing Retreat!  RENTAL_TIME revision=112 rental=95 ticks=630123 instance=
+2026-12-19   01:55:42  host  map=Fishing Retreat!  RENTAL_TIME revision=113 rental=35 ticks=542562 instance=
+2026-12-19   01:55:42  host  map=Fishing Retreat!  RENTAL_TIME revision=114 rental=36 ticks=522113 instance=
+2026-12-19   01:55:42  host  map=Fishing Retreat!  RENTAL_TIME revision=115 rental=95 ticks=626523 instance=
+2026-12-19   01:55:54  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:55:56  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   01:56:01  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   01:56:42  host  map=Fishing Retreat!  RENTAL_TIME revision=116 rental=35 ticks=538962 instance=
+2026-12-19   01:56:42  host  map=Fishing Retreat!  RENTAL_TIME revision=117 rental=36 ticks=518513 instance=
+2026-12-19   01:56:42  host  map=Fishing Retreat!  RENTAL_TIME revision=118 rental=95 ticks=622923 instance=
+2026-12-19   01:57:42  host  map=Fishing Retreat!  RENTAL_TIME revision=119 rental=35 ticks=535362 instance=
+2026-12-19   01:57:42  host  map=Fishing Retreat!  RENTAL_TIME revision=120 rental=36 ticks=514913 instance=
+2026-12-19   01:57:42  host  map=Fishing Retreat!  RENTAL_TIME revision=121 rental=95 ticks=619323 instance=
+2026-12-19   01:58:42  host  map=Fishing Retreat!  RENTAL_TIME revision=122 rental=35 ticks=531762 instance=
+2026-12-19   01:58:42  host  map=Fishing Retreat!  RENTAL_TIME revision=123 rental=36 ticks=511313 instance=
+2026-12-19   01:58:42  host  map=Fishing Retreat!  RENTAL_TIME revision=124 rental=95 ticks=615723 instance=
+2026-12-19   01:59:42  host  map=Fishing Retreat!  RENTAL_TIME revision=125 rental=35 ticks=528162 instance=
+2026-12-19   01:59:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   01:59:42  host  map=Fishing Retreat!  RENTAL_TIME revision=126 rental=36 ticks=507713 instance=
+2026-12-19   01:59:42  host  map=Fishing Retreat!  RENTAL_TIME revision=127 rental=95 ticks=612123 instance=
+2026-12-19   01:59:49  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:00:42  host  map=Fishing Retreat!  RENTAL_TIME revision=128 rental=35 ticks=524562 instance=
+2026-12-19   02:00:42  host  map=Fishing Retreat!  RENTAL_TIME revision=129 rental=36 ticks=504113 instance=
+2026-12-19   02:00:42  host  map=Fishing Retreat!  RENTAL_TIME revision=130 rental=95 ticks=608523 instance=
+2026-12-19   02:00:43  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:00:45  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:00:56  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:01:00  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:01:08  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:01:42  host  map=Fishing Retreat!  RENTAL_TIME revision=131 rental=35 ticks=520962 instance=
+2026-12-19   02:01:42  host  map=Fishing Retreat!  RENTAL_TIME revision=132 rental=36 ticks=500513 instance=
+2026-12-19   02:01:42  host  map=Fishing Retreat!  RENTAL_TIME revision=133 rental=95 ticks=604923 instance=
+2026-12-19   02:02:02  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:02:42  host  map=Fishing Retreat!  RENTAL_TIME revision=134 rental=35 ticks=517362 instance=
+2026-12-19   02:02:42  host  map=Fishing Retreat!  RENTAL_TIME revision=135 rental=36 ticks=496913 instance=
+2026-12-19   02:02:42  host  map=Fishing Retreat!  RENTAL_TIME revision=136 rental=95 ticks=601323 instance=
+2026-12-19   02:03:42  host  map=Fishing Retreat!  RENTAL_TIME revision=137 rental=35 ticks=513762 instance=
+2026-12-19   02:03:42  host  map=Fishing Retreat!  RENTAL_TIME revision=138 rental=36 ticks=493313 instance=
+2026-12-19   02:03:42  host  map=Fishing Retreat!  RENTAL_TIME revision=139 rental=95 ticks=597723 instance=
+2026-12-19   02:04:42  host  map=Fishing Retreat!  RENTAL_TIME revision=140 rental=35 ticks=510162 instance=
+2026-12-19   02:04:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:04:42  host  map=Fishing Retreat!  RENTAL_TIME revision=141 rental=36 ticks=489713 instance=
+2026-12-19   02:04:42  host  map=Fishing Retreat!  RENTAL_TIME revision=142 rental=95 ticks=594123 instance=
+2026-12-19   02:05:42  host  map=Fishing Retreat!  RENTAL_TIME revision=143 rental=35 ticks=506562 instance=
+2026-12-19   02:05:42  host  map=Fishing Retreat!  RENTAL_TIME revision=144 rental=36 ticks=486113 instance=
+2026-12-19   02:05:42  host  map=Fishing Retreat!  RENTAL_TIME revision=145 rental=95 ticks=590523 instance=
+2026-12-19   02:06:00  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:06:02  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:06:09  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:06:42  host  map=Fishing Retreat!  RENTAL_TIME revision=146 rental=35 ticks=502962 instance=
+2026-12-19   02:06:42  host  map=Fishing Retreat!  RENTAL_TIME revision=147 rental=36 ticks=482513 instance=
+2026-12-19   02:06:42  host  map=Fishing Retreat!  RENTAL_TIME revision=148 rental=95 ticks=586923 instance=
+2026-12-19   02:07:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:07:42  host  map=Fishing Retreat!  RENTAL_TIME revision=149 rental=35 ticks=499362 instance=
+2026-12-19   02:07:42  host  map=Fishing Retreat!  RENTAL_TIME revision=150 rental=36 ticks=478913 instance=
+2026-12-19   02:07:42  host  map=Fishing Retreat!  RENTAL_TIME revision=151 rental=95 ticks=583323 instance=
+2026-12-19   02:08:42  host  map=Fishing Retreat!  RENTAL_TIME revision=152 rental=35 ticks=495762 instance=
+2026-12-19   02:08:42  host  map=Fishing Retreat!  RENTAL_TIME revision=153 rental=36 ticks=475313 instance=
+2026-12-19   02:08:42  host  map=Fishing Retreat!  RENTAL_TIME revision=154 rental=95 ticks=579723 instance=
+2026-12-19   02:08:58  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:09:01  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:09:19  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:09:21  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:09:42  host  map=Fishing Retreat!  RENTAL_TIME revision=155 rental=35 ticks=492162 instance=
+2026-12-19   02:09:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:09:42  host  map=Fishing Retreat!  RENTAL_TIME revision=156 rental=36 ticks=471713 instance=
+2026-12-19   02:09:42  host  map=Fishing Retreat!  RENTAL_TIME revision=157 rental=95 ticks=576123 instance=
+2026-12-19   02:10:42  host  map=Fishing Retreat!  RENTAL_TIME revision=158 rental=35 ticks=488562 instance=
+2026-12-19   02:10:42  host  map=Fishing Retreat!  RENTAL_TIME revision=159 rental=36 ticks=468113 instance=
+2026-12-19   02:10:42  host  map=Fishing Retreat!  RENTAL_TIME revision=160 rental=95 ticks=572523 instance=
+2026-12-19   02:11:42  host  map=Fishing Retreat!  RENTAL_TIME revision=161 rental=35 ticks=484962 instance=
+2026-12-19   02:11:42  host  map=Fishing Retreat!  RENTAL_TIME revision=162 rental=36 ticks=464513 instance=
+2026-12-19   02:11:42  host  map=Fishing Retreat!  RENTAL_TIME revision=163 rental=95 ticks=568923 instance=
+2026-12-19   02:12:11  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:12:13  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:12:25  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:12:42  host  map=Fishing Retreat!  RENTAL_TIME revision=164 rental=35 ticks=481362 instance=
+2026-12-19   02:12:42  host  map=Fishing Retreat!  RENTAL_TIME revision=165 rental=36 ticks=460913 instance=
+2026-12-19   02:12:42  host  map=Fishing Retreat!  RENTAL_TIME revision=166 rental=95 ticks=565323 instance=
+2026-12-19   02:13:12  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:13:36  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:13:42  host  map=Fishing Retreat!  RENTAL_TIME revision=167 rental=35 ticks=477762 instance=
+2026-12-19   02:13:42  host  map=Fishing Retreat!  RENTAL_TIME revision=168 rental=36 ticks=457313 instance=
+2026-12-19   02:13:42  host  map=Fishing Retreat!  RENTAL_TIME revision=169 rental=95 ticks=561723 instance=
+2026-12-19   02:13:53  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=0.996 engine=ok position=ok kg=32000
+2026-12-19   02:14:42  host  map=Fishing Retreat!  RENTAL_TIME revision=170 rental=35 ticks=474162 instance=
+2026-12-19   02:14:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:14:42  host  map=Fishing Retreat!  RENTAL_TIME revision=171 rental=36 ticks=453713 instance=
+2026-12-19   02:14:42  host  map=Fishing Retreat!  RENTAL_TIME revision=172 rental=95 ticks=558123 instance=
+2026-12-19   02:15:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:15:36  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=0.999 engine=ok position=ok kg=32000
+2026-12-19   02:15:42  host  map=Fishing Retreat!  RENTAL_TIME revision=173 rental=35 ticks=470562 instance=
+2026-12-19   02:15:42  host  map=Fishing Retreat!  RENTAL_TIME revision=174 rental=36 ticks=450113 instance=
+2026-12-19   02:15:42  host  map=Fishing Retreat!  RENTAL_TIME revision=175 rental=95 ticks=554523 instance=
+2026-12-19   02:15:49  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:16:42  host  map=Fishing Retreat!  RENTAL_TIME revision=176 rental=35 ticks=466962 instance=
+2026-12-19   02:16:42  host  map=Fishing Retreat!  RENTAL_TIME revision=177 rental=36 ticks=446513 instance=
+2026-12-19   02:16:42  host  map=Fishing Retreat!  RENTAL_TIME revision=178 rental=95 ticks=550923 instance=
+2026-12-19   02:17:00  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:17:13  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:17:18  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:17:20  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:17:42  host  map=Fishing Retreat!  RENTAL_TIME revision=179 rental=35 ticks=463362 instance=
+2026-12-19   02:17:42  host  map=Fishing Retreat!  RENTAL_TIME revision=180 rental=36 ticks=442913 instance=
+2026-12-19   02:17:42  host  map=Fishing Retreat!  RENTAL_TIME revision=181 rental=95 ticks=547323 instance=
+2026-12-19   02:18:01  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-19   02:18:10  host  map=Fishing Retreat!  RESCUE_START revision=182 steam=76561197961454165 vehicle=truck cause=tipped seconds=900 deadline=1797672790
+2026-12-19   02:18:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:18:40  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=-0.442 engine=ok position=ok kg=14500
+2026-12-19   02:18:42  host  map=Fishing Retreat!  RENTAL_TIME revision=183 rental=35 ticks=459762 instance=
+2026-12-19   02:18:42  host  map=Fishing Retreat!  RENTAL_TIME revision=184 rental=36 ticks=439313 instance=
+2026-12-19   02:18:42  host  map=Fishing Retreat!  RENTAL_TIME revision=185 rental=95 ticks=543723 instance=
+2026-12-19   02:18:47  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:19:11  host  map=Fishing Retreat!  RESCUE_CLEARED revision=186 steam=76561197961454165 name=Medi0cr3 item=truck amount=0.00 balance=7650.00
+2026-12-19   02:19:42  host  map=Fishing Retreat!  RENTAL_TIME revision=187 rental=35 ticks=456162 instance=
+2026-12-19   02:19:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:19:42  host  map=Fishing Retreat!  RENTAL_TIME revision=188 rental=36 ticks=435713 instance=
+2026-12-19   02:19:42  host  map=Fishing Retreat!  RENTAL_TIME revision=189 rental=95 ticks=540123 instance=
+2026-12-19   02:19:53  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.872 engine=ok position=ok kg=14500
+2026-12-19   02:20:13  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:20:42  host  map=Fishing Retreat!  RENTAL_TIME revision=190 rental=35 ticks=452562 instance=
+2026-12-19   02:20:42  host  map=Fishing Retreat!  RENTAL_TIME revision=191 rental=36 ticks=432113 instance=
+2026-12-19   02:20:42  host  map=Fishing Retreat!  RENTAL_TIME revision=192 rental=95 ticks=536523 instance=
+2026-12-19   02:21:05  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.998 engine=ok position=ok kg=14500
+2026-12-19   02:21:07  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:21:13  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.998 engine=ok position=ok kg=14500
+2026-12-19   02:21:15  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:21:31  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=0.998 engine=ok position=ok kg=14500
+2026-12-19   02:21:42  host  map=Fishing Retreat!  RENTAL_TIME revision=193 rental=35 ticks=448962 instance=
+2026-12-19   02:21:42  host  map=Fishing Retreat!  RENTAL_TIME revision=194 rental=36 ticks=428513 instance=
+2026-12-19   02:21:42  host  map=Fishing Retreat!  RENTAL_TIME revision=195 rental=95 ticks=532923 instance=
+2026-12-19   02:21:47  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:22:42  host  map=Fishing Retreat!  RENTAL_TIME revision=196 rental=35 ticks=445362 instance=
+2026-12-19   02:22:42  host  map=Fishing Retreat!  RENTAL_TIME revision=197 rental=36 ticks=424913 instance=
+2026-12-19   02:22:42  host  map=Fishing Retreat!  RENTAL_TIME revision=198 rental=95 ticks=529323 instance=
+2026-12-19   02:23:42  host  map=Fishing Retreat!  RENTAL_TIME revision=199 rental=35 ticks=441762 instance=
+2026-12-19   02:23:42  host  map=Fishing Retreat!  RENTAL_TIME revision=200 rental=36 ticks=421313 instance=
+2026-12-19   02:23:42  host  map=Fishing Retreat!  RENTAL_TIME revision=201 rental=95 ticks=525723 instance=
+2026-12-19   02:23:49  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=truck pose=ok up=1.000 engine=ok position=ok kg=14500
+2026-12-19   02:23:56  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:24:42  host  map=Fishing Retreat!  RENTAL_TIME revision=202 rental=35 ticks=438162 instance=
+2026-12-19   02:24:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:24:42  host  map=Fishing Retreat!  RENTAL_TIME revision=203 rental=36 ticks=417713 instance=
+2026-12-19   02:24:42  host  map=Fishing Retreat!  RENTAL_TIME revision=204 rental=95 ticks=522123 instance=
+2026-12-19   02:25:40  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=0.999 engine=ok position=ok kg=32000
+2026-12-19   02:25:42  host  map=Fishing Retreat!  RENTAL_TIME revision=205 rental=35 ticks=434562 instance=
+2026-12-19   02:25:42  host  map=Fishing Retreat!  RENTAL_TIME revision=206 rental=36 ticks=414113 instance=
+2026-12-19   02:25:42  host  map=Fishing Retreat!  RENTAL_TIME revision=207 rental=95 ticks=518523 instance=
+2026-12-19   02:26:42  host  map=Fishing Retreat!  RENTAL_TIME revision=208 rental=35 ticks=430962 instance=
+2026-12-19   02:26:42  host  map=Fishing Retreat!  RENTAL_TIME revision=209 rental=36 ticks=410513 instance=
+2026-12-19   02:26:42  host  map=Fishing Retreat!  RENTAL_TIME revision=210 rental=95 ticks=514923 instance=
+2026-12-19   02:27:42  host  map=Fishing Retreat!  RENTAL_TIME revision=211 rental=35 ticks=427362 instance=
+2026-12-19   02:27:42  host  map=Fishing Retreat!  RENTAL_TIME revision=212 rental=36 ticks=406913 instance=
+2026-12-19   02:27:42  host  map=Fishing Retreat!  RENTAL_TIME revision=213 rental=95 ticks=511323 instance=
+2026-12-19   02:28:42  host  map=Fishing Retreat!  RENTAL_TIME revision=214 rental=35 ticks=423762 instance=
+2026-12-19   02:28:42  host  map=Fishing Retreat!  RENTAL_TIME revision=215 rental=36 ticks=403313 instance=
+2026-12-19   02:28:42  host  map=Fishing Retreat!  RENTAL_TIME revision=216 rental=95 ticks=507723 instance=
+2026-12-19   02:29:42  host  map=Fishing Retreat!  RENTAL_TIME revision=217 rental=35 ticks=420162 instance=
+2026-12-19   02:29:42  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:29:42  host  map=Fishing Retreat!  RENTAL_TIME revision=218 rental=36 ticks=399713 instance=
+2026-12-19   02:29:42  host  map=Fishing Retreat!  RENTAL_TIME revision=219 rental=95 ticks=504123 instance=
+2026-12-19   02:30:42  host  map=Fishing Retreat!  RENTAL_TIME revision=220 rental=35 ticks=416562 instance=
+2026-12-19   02:30:42  host  map=Fishing Retreat!  RENTAL_TIME revision=221 rental=36 ticks=396113 instance=
+2026-12-19   02:30:42  host  map=Fishing Retreat!  RENTAL_TIME revision=222 rental=95 ticks=500523 instance=
+2026-12-19   02:31:34  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:31:37  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:31:42  host  map=Fishing Retreat!  RENTAL_TIME revision=223 rental=35 ticks=412962 instance=
+2026-12-19   02:31:42  host  map=Fishing Retreat!  RENTAL_TIME revision=224 rental=36 ticks=392513 instance=
+2026-12-19   02:31:42  host  map=Fishing Retreat!  RENTAL_TIME revision=225 rental=95 ticks=496923 instance=
+2026-12-19   02:31:51  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:31:53  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:32:42  host  map=Fishing Retreat!  RENTAL_TIME revision=226 rental=35 ticks=409362 instance=
+2026-12-19   02:32:42  host  map=Fishing Retreat!  RENTAL_TIME revision=227 rental=36 ticks=388913 instance=
+2026-12-19   02:32:42  host  map=Fishing Retreat!  RENTAL_TIME revision=228 rental=95 ticks=493323 instance=
+2026-12-19   02:33:18  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:33:41  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:33:43  host  map=Fishing Retreat!  RENTAL_TIME revision=229 rental=35 ticks=405762 instance=
+2026-12-19   02:33:43  host  map=Fishing Retreat!  RENTAL_TIME revision=230 rental=36 ticks=385313 instance=
+2026-12-19   02:33:43  host  map=Fishing Retreat!  RENTAL_TIME revision=231 rental=95 ticks=489723 instance=
+2026-12-19   02:34:43  host  map=Fishing Retreat!  RENTAL_TIME revision=232 rental=35 ticks=402162 instance=
+2026-12-19   02:34:43  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:34:43  host  map=Fishing Retreat!  RENTAL_TIME revision=233 rental=36 ticks=381713 instance=
+2026-12-19   02:34:43  host  map=Fishing Retreat!  RENTAL_TIME revision=234 rental=95 ticks=486123 instance=
+2026-12-19   02:35:43  host  map=Fishing Retreat!  RENTAL_TIME revision=235 rental=35 ticks=398562 instance=
+2026-12-19   02:35:43  host  map=Fishing Retreat!  RENTAL_TIME revision=236 rental=36 ticks=378113 instance=
+2026-12-19   02:35:43  host  map=Fishing Retreat!  RENTAL_TIME revision=237 rental=95 ticks=482523 instance=
+2026-12-19   02:36:43  host  map=Fishing Retreat!  RENTAL_TIME revision=238 rental=35 ticks=394962 instance=
+2026-12-19   02:36:43  host  map=Fishing Retreat!  RENTAL_TIME revision=239 rental=36 ticks=374513 instance=
+2026-12-19   02:36:43  host  map=Fishing Retreat!  RENTAL_TIME revision=240 rental=95 ticks=478923 instance=
+2026-12-19   02:37:43  host  map=Fishing Retreat!  RENTAL_TIME revision=241 rental=35 ticks=391362 instance=
+2026-12-19   02:37:43  host  map=Fishing Retreat!  RENTAL_TIME revision=242 rental=36 ticks=370913 instance=
+2026-12-19   02:37:43  host  map=Fishing Retreat!  RENTAL_TIME revision=243 rental=95 ticks=475323 instance=
+2026-12-19   02:38:43  host  map=Fishing Retreat!  RENTAL_TIME revision=244 rental=35 ticks=387762 instance=
+2026-12-19   02:38:43  host  map=Fishing Retreat!  RENTAL_TIME revision=245 rental=36 ticks=367313 instance=
+2026-12-19   02:38:43  host  map=Fishing Retreat!  RENTAL_TIME revision=246 rental=95 ticks=471723 instance=
+2026-12-19   02:39:12  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:39:14  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=dirtbike pose=unknown up=nan engine=ok position=unknown kg=130
+2026-12-19   02:39:24  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:39:43  host  map=Fishing Retreat!  RENTAL_TIME revision=247 rental=35 ticks=384162 instance=
+2026-12-19   02:39:43  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:39:43  host  map=Fishing Retreat!  RENTAL_TIME revision=248 rental=36 ticks=363713 instance=
+2026-12-19   02:39:43  host  map=Fishing Retreat!  RENTAL_TIME revision=249 rental=95 ticks=468123 instance=
+2026-12-19   02:40:09  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   02:40:43  host  map=Fishing Retreat!  RENTAL_TIME revision=250 rental=35 ticks=380562 instance=
+2026-12-19   02:40:43  host  map=Fishing Retreat!  RENTAL_TIME revision=251 rental=36 ticks=360113 instance=
+2026-12-19   02:40:43  host  map=Fishing Retreat!  RENTAL_TIME revision=252 rental=95 ticks=464523 instance=
+2026-12-19   02:41:43  host  map=Fishing Retreat!  RENTAL_TIME revision=253 rental=35 ticks=376962 instance=
+2026-12-19   02:41:43  host  map=Fishing Retreat!  RENTAL_TIME revision=254 rental=36 ticks=356513 instance=
+2026-12-19   02:41:43  host  map=Fishing Retreat!  RENTAL_TIME revision=255 rental=95 ticks=460923 instance=
+2026-12-19   02:42:43  host  map=Fishing Retreat!  RENTAL_TIME revision=256 rental=35 ticks=373362 instance=
+2026-12-19   02:42:43  host  map=Fishing Retreat!  RENTAL_TIME revision=257 rental=36 ticks=352913 instance=
+2026-12-19   02:42:43  host  map=Fishing Retreat!  RENTAL_TIME revision=258 rental=95 ticks=457323 instance=
+2026-12-19   02:43:43  host  map=Fishing Retreat!  RENTAL_TIME revision=259 rental=35 ticks=369762 instance=
+2026-12-19   02:43:43  host  map=Fishing Retreat!  RENTAL_TIME revision=260 rental=36 ticks=349313 instance=
+2026-12-19   02:43:43  host  map=Fishing Retreat!  RENTAL_TIME revision=261 rental=95 ticks=453723 instance=
+2026-12-19   02:44:43  host  map=Fishing Retreat!  RENTAL_TIME revision=262 rental=35 ticks=366162 instance=
+2026-12-19   02:44:43  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:44:43  host  map=Fishing Retreat!  RENTAL_TIME revision=263 rental=36 ticks=345713 instance=
+2026-12-19   02:44:43  host  map=Fishing Retreat!  RENTAL_TIME revision=264 rental=95 ticks=450123 instance=
+2026-12-19   02:45:43  host  map=Fishing Retreat!  RENTAL_TIME revision=265 rental=35 ticks=362562 instance=
+2026-12-19   02:45:43  host  map=Fishing Retreat!  RENTAL_TIME revision=266 rental=36 ticks=342113 instance=
+2026-12-19   02:45:43  host  map=Fishing Retreat!  RENTAL_TIME revision=267 rental=95 ticks=446523 instance=
+2026-12-19   02:46:43  host  map=Fishing Retreat!  RENTAL_TIME revision=268 rental=35 ticks=358962 instance=
+2026-12-19   02:46:43  host  map=Fishing Retreat!  RENTAL_TIME revision=269 rental=36 ticks=338513 instance=
+2026-12-19   02:46:43  host  map=Fishing Retreat!  RENTAL_TIME revision=270 rental=95 ticks=442923 instance=
+2026-12-19   02:47:43  host  map=Fishing Retreat!  RENTAL_TIME revision=271 rental=35 ticks=355362 instance=
+2026-12-19   02:47:43  host  map=Fishing Retreat!  RENTAL_TIME revision=272 rental=36 ticks=334913 instance=
+2026-12-19   02:47:43  host  map=Fishing Retreat!  RENTAL_TIME revision=273 rental=95 ticks=439323 instance=
+2026-12-19   02:48:39  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   02:48:43  host  map=Fishing Retreat!  RENTAL_TIME revision=274 rental=35 ticks=351762 instance=
+2026-12-19   02:48:43  host  map=Fishing Retreat!  RENTAL_TIME revision=275 rental=36 ticks=331313 instance=
+2026-12-19   02:48:43  host  map=Fishing Retreat!  RENTAL_TIME revision=276 rental=95 ticks=435723 instance=
+2026-12-19   02:49:00  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=0.978 engine=ok position=ok kg=32000
+2026-12-19   02:49:43  host  map=Fishing Retreat!  RENTAL_TIME revision=277 rental=35 ticks=348162 instance=
+2026-12-19   02:49:43  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:49:43  host  map=Fishing Retreat!  RENTAL_TIME revision=278 rental=36 ticks=327713 instance=
+2026-12-19   02:49:43  host  map=Fishing Retreat!  RENTAL_TIME revision=279 rental=95 ticks=432123 instance=
+2026-12-19   02:50:43  host  map=Fishing Retreat!  RENTAL_TIME revision=280 rental=35 ticks=344562 instance=
+2026-12-19   02:50:43  host  map=Fishing Retreat!  RENTAL_TIME revision=281 rental=36 ticks=324113 instance=
+2026-12-19   02:50:43  host  map=Fishing Retreat!  RENTAL_TIME revision=282 rental=95 ticks=428523 instance=
+2026-12-19   02:51:43  host  map=Fishing Retreat!  RENTAL_TIME revision=283 rental=35 ticks=340962 instance=
+2026-12-19   02:51:43  host  map=Fishing Retreat!  RENTAL_TIME revision=284 rental=36 ticks=320513 instance=
+2026-12-19   02:51:43  host  map=Fishing Retreat!  RENTAL_TIME revision=285 rental=95 ticks=424923 instance=
+2026-12-19   02:52:43  host  map=Fishing Retreat!  RENTAL_TIME revision=286 rental=35 ticks=337362 instance=
+2026-12-19   02:52:43  host  map=Fishing Retreat!  RENTAL_TIME revision=287 rental=36 ticks=316913 instance=
+2026-12-19   02:52:43  host  map=Fishing Retreat!  RENTAL_TIME revision=288 rental=95 ticks=421323 instance=
+2026-12-19   02:53:43  host  map=Fishing Retreat!  RENTAL_TIME revision=289 rental=35 ticks=333762 instance=
+2026-12-19   02:53:43  host  map=Fishing Retreat!  RENTAL_TIME revision=290 rental=36 ticks=313313 instance=
+2026-12-19   02:53:43  host  map=Fishing Retreat!  RENTAL_TIME revision=291 rental=95 ticks=417723 instance=
+2026-12-19   02:54:43  host  map=Fishing Retreat!  RENTAL_TIME revision=292 rental=35 ticks=330162 instance=
+2026-12-19   02:54:43  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:54:43  host  map=Fishing Retreat!  RENTAL_TIME revision=293 rental=36 ticks=309713 instance=
+2026-12-19   02:54:43  host  map=Fishing Retreat!  RENTAL_TIME revision=294 rental=95 ticks=414123 instance=
+2026-12-19   02:55:43  host  map=Fishing Retreat!  RENTAL_TIME revision=295 rental=35 ticks=326562 instance=
+2026-12-19   02:55:43  host  map=Fishing Retreat!  RENTAL_TIME revision=296 rental=36 ticks=306113 instance=
+2026-12-19   02:55:43  host  map=Fishing Retreat!  RENTAL_TIME revision=297 rental=95 ticks=410523 instance=
+2026-12-19   02:56:43  host  map=Fishing Retreat!  RENTAL_TIME revision=298 rental=35 ticks=322962 instance=
+2026-12-19   02:56:43  host  map=Fishing Retreat!  RENTAL_TIME revision=299 rental=36 ticks=302513 instance=
+2026-12-19   02:56:43  host  map=Fishing Retreat!  RENTAL_TIME revision=300 rental=95 ticks=406923 instance=
+2026-12-19   02:57:43  host  map=Fishing Retreat!  RENTAL_TIME revision=301 rental=35 ticks=319362 instance=
+2026-12-19   02:57:43  host  map=Fishing Retreat!  RENTAL_TIME revision=302 rental=36 ticks=298913 instance=
+2026-12-19   02:57:43  host  map=Fishing Retreat!  RENTAL_TIME revision=303 rental=95 ticks=403323 instance=
+2026-12-19   02:58:43  host  map=Fishing Retreat!  RENTAL_TIME revision=304 rental=35 ticks=315762 instance=
+2026-12-19   02:58:43  host  map=Fishing Retreat!  RENTAL_TIME revision=305 rental=36 ticks=295313 instance=
+2026-12-19   02:58:43  host  map=Fishing Retreat!  RENTAL_TIME revision=306 rental=95 ticks=399723 instance=
+2026-12-19   02:59:43  host  map=Fishing Retreat!  RENTAL_TIME revision=307 rental=35 ticks=312162 instance=
+2026-12-19   02:59:43  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=autosave
+2026-12-19   02:59:43  host  map=Fishing Retreat!  RENTAL_TIME revision=308 rental=36 ticks=291713 instance=
+2026-12-19   02:59:43  host  map=Fishing Retreat!  RENTAL_TIME revision=309 rental=95 ticks=396123 instance=
+2026-12-19   03:00:43  host  map=Fishing Retreat!  RENTAL_TIME revision=310 rental=35 ticks=308562 instance=
+2026-12-19   03:00:43  host  map=Fishing Retreat!  RENTAL_TIME revision=311 rental=36 ticks=288113 instance=
+2026-12-19   03:00:43  host  map=Fishing Retreat!  RENTAL_TIME revision=312 rental=95 ticks=392523 instance=
+2026-12-19   03:01:08  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=walker pose=unknown up=nan engine=ok position=unknown kg=10000
+2026-12-19   03:01:27  host  map=Fishing Retreat!  RESCUE_WATCH slot=0 steam=76561197961454165 vehicle=large_loader_9735360000044 pose=ok up=1.000 engine=ok position=ok kg=32000
+2026-12-19   03:01:43  host  map=Fishing Retreat!  RENTAL_TIME revision=313 rental=35 ticks=304962 instance=
+2026-12-19   03:01:43  host  map=Fishing Retreat!  RENTAL_TIME revision=314 rental=36 ticks=284513 instance=
+2026-12-19   03:01:43  host  map=Fishing Retreat!  RENTAL_TIME revision=315 rental=95 ticks=388923 instance=
+2026-12-19   03:02:43  host  map=Fishing Retreat!  RENTAL_TIME revision=316 rental=35 ticks=301362 instance=
+2026-12-19   03:02:43  host  map=Fishing Retreat!  RENTAL_TIME revision=317 rental=36 ticks=280913 instance=
+2026-12-19   03:02:43  host  map=Fishing Retreat!  RENTAL_TIME revision=318 rental=95 ticks=385323 instance=
+2026-12-19   03:03:33  host  map=Fishing Retreat!  LOCAL_BALANCE_RESTORED slot=0
+2026-12-19   03:03:33  host  map=Fishing Retreat!  LOCAL_PROFILE_PRESERVED save=exit
+2026-12-19   03:03:41  host  map=Fishing Retreat!  SESSION_END revision=321
+2026-12-19   11:00:47  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-19   11:00:47  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-19   11:00:47  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-19   11:18:06  host  map=  NATIVE_SHOP offers=compactor,feeder,planing_bucket,rock_bucket,breaker,rock_claw,tiltrotator,loader_planing_bucket,loader_rock_bucket,forks,screener,pipe,pipe_small
+2026-12-19   11:34:18  host  map=  SESSION_END revision=2
+2026-12-19   11:54:54  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-19   11:54:54  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-19   11:54:54  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-19   12:14:42  host  map=  SESSION_END revision=2
+2026-12-19   12:33:20  host  map=  MAP_OPEN version=0.2.56 slot=0 player=76561197961454165 slots=8 profile_supported=1
+2026-12-19   12:33:20  host  map=  SYSTEM_APPLIED revision=1 armed=0
+2026-12-19   12:33:20  host  map=  SESSION slot=0 player=76561197961454165 records=2
+2026-12-19   12:34:31  host  map=  SESSION_END revision=2

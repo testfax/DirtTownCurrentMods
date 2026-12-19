@@ -1,9 +1,9 @@
 # Autopilot 0.3: per machine kind, how sharply it turns per unit of steer (1/m), and the steer direction
 compactor gain 0.2738 sign 1
-dirtbike gain 0.0773 sign 1
+dirtbike gain 0.2068 sign 1
 dozer gain 0.3798 sign 1
-excavator gain 0.3662 sign 1
-hauler gain 0.1913 sign 1
+excavator gain 0.3126 sign 1
+hauler gain 0.0939 sign 1
 hauler_mm_21837 gain 0.1648 sign 1
 hooklift gain 0.1186 sign 1
-large_loader gain 0.1530 sign 1
+large_loader gain 0.2227 sign 1

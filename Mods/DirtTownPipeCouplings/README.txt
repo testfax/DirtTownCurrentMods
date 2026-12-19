@@ -1,5 +1,5 @@
-DirtTownPipeCouplings 0.6.0 MP36 for Dirt Town
-Unofficial test build based on the supplied Pipe Couplings 0.3.1.
+DirtTownPipeCouplings 0.6.5-Beta MP42 for Dirt Town
+Beta for Dirt Town Mod Loader 4.0 or newer.
 
 One-folder installation
 Close Dirt Town. In Steam, browse Dirt Town's local files. Open Mods
@@ -10,9 +10,68 @@ Mods\DirtTownPipeCouplings\DirtTownPipeCouplings.dll
 
 Keep content\pipes inside this folder. There is no AppData installation step.
 Replace the previous folder completely so the old content pack is gone.
-Use 0.6.0 on the host and every guest.
+Coupling settings
+Dirt Town Mod Loader creates mod_configs\DirtTownPipeCouplings.ini from
+the settings in mod.toml. Close the game before editing that INI. Restart
+to load your changes. Each numeric entry gives the unit, default and valid
+range. Invalid entries use their default. The copy under Defaults is a
+reference for restoring values. It is not loaded by the mod.
+
+The host supplies the coupling limits for everyone in a multiplayer game.
+Guests use the host's limits in memory. Everyone keeps their own shortcuts.
+Install this same 0.6.5-Beta on every machine. Older packages with the
+same version number cannot read this build's multiplayer updates.
+All values in the instructions below are defaults.
+
+Connecting and disconnecting
+Only the side that moves needs to be Free. The other side can stay locked
+in dirt. A grounded or locked pipe can hold a completely airborne piece.
+Press Alt+J to snap the ends together. Press it again to disconnect.
+Alt+K aligns and couples. Alt+P previews a fitting without moving it.
+Two locked pieces cannot move. Free one of them before trying again.
+
+The starting angle for straight pipes defaults to 15 degrees. The mod
+checks the proposed position before moving the pipe. It samples the
+underside against terrain and checks nearby pipes, chains and claw jaws.
+The default tolerance for terrain overlap at the destination is 100 mm.
+Keep the path clear of vehicles and props. The checks do not cover every
+object or trace the entire path.
+
 The in-game content pack is version 9. Keep it enabled on maps that
 use these parts. Test on a copy of your save.
+
+How the pack loads
+MP42 passes the bundled content folder to Dirt Town's local pack reader.
+If the active profile already has mods\pipes\mod.toml, that copy takes
+priority. Pack discovery leaves profile files untouched. To test the
+bundled files alone, close the game and move the previous workaround
+folder outside the profile's mods folder.
+
+In modloader.log, the MP42 machineType and itemIndex values mean
+1 for the primary match, 2 for a verified alternate and 0 for missing.
+The content registration line reports installed hooks. A later
+"bundled pipes root" or "profile pipes/mod.toml present" line shows
+which path reached the reader. Check dirttown.log for "loaded 'pipes' 9"
+to confirm that the game accepted the pack.
+
+When another mod has already hooked the pipe renderer, MP42 can verify
+the layout using a second game call. The mod keeps the existing hook.
+The log will say "MP42 shared pipe renderer verified through second
+native call" when this fallback succeeds.
+
+If Materials only shows the two stock pipes
+Check the in-game Mods page for Dirt Town Pipe Couplings - Creek Pipe
+Fittings (pipes, version 9). Enable it if needed. Check that the extracted
+folder contains content\pipes\mod.toml. Avoid a second copy of the same
+pack in another mods folder. Restart the game and open Forward Station
+> Shop > Materials. A complete shop adds both elbows, the tee and cross.
+
+The DLL reports its offers in Mods\modloader.log after the shop opens.
+Look for "Offers: 90=1 45=1 tee=1 cross=1". A zero identifies a fitting
+missing from the mod's offers. If models=0, the content pack has no
+active, unique fitting models. Check dirttown.log for rejected items.
+If all four values are 1 but the screen differs, include both logs
+and the active mod list when reporting the issue.
 
 Large Creek Pipe fittings
 Forward Station > Shop > Materials sells each fitting for $500.
@@ -54,7 +113,7 @@ Select the loose part and bring its male end within 2 m of a socket,
 or bring its socket to a male end. Both openings turn white when the
 editor can snap them together. Check the Coupled box labeled [ready].
 The selected part snaps in X, Z and yaw. Roll Z stays as you set it.
-For two straight pipes, line them up to within 5 degrees first.
+For two straight pipes, line them up to within 15 degrees first.
 Red marks a blocked pair. Check the selection panel for the reason.
 If a part has other joints, select its loose neighbor to do the moving.
 When you select a Cross, numbers 1 to 4 float above the matching ends.
@@ -69,7 +128,7 @@ map include height, roll and coupling data and require this mod to load. Use the
 editor's Save command. Changes to these fields have no separate undo.
 The host checks marked ends during the first 360 simulation ticks. Both
 ends must settle within 1 cm axially and laterally and within 0.5 degrees.
-Each piece needs some support when it spawns. A failed fit stays loose.
+Check support after spawning. A failed fit stays loose.
 An existing coupling save takes priority over the map's starting layout.
 Changing a map does not rewrite a game already in progress.
 
@@ -79,22 +138,68 @@ available actions and support issues. Alt+L updates the same card in place.
 F1 is optional. Alt+P shows a blocked piece in red. Check the name
 on the card to see which piece needs support.
 
-Trenches and suspended pipes
-One patch of ground under each piece is enough. Open ends can overhang
-a trench. The underside must come within 10 cm of the surface somewhere
-along that piece. Trench walls alone do not count.
+Grounded and suspended pipes
+One grounded or dirt-locked piece can hold the joint. Place the white
+ring on that piece and move the green end to it. The moving piece can
+be completely airborne. A center chain or claw is optional in this case.
 
-You can leave multiple chains on one pipe. Keep both mating ends
-clear. A chain on the far end or an unused branch is fine unless its
-links cross the opening. If the card asks you to move a chain, raise
-it or move its hook to another eye. The host checks again at coupling.
+Ground support means one sampled point on the underside comes within
+100 mm of the terrain. Free ends may overhang. Walls alone do not count.
+A locked piece can stay fixed through repeated connections and releases.
+Only the moving piece needs to be Free.
 
-To couple in the air, attach a chain to a center lifting eye and secure
-the other end to a separate body such as an excavator bucket. Each piece
-that has no ground contact needs its own center lift. The four body eyes
-on a fitting count as center eyes. End eyes, loose tails and chains
-held in a player's hand do not substitute for ground contact. Keep the
-center lift attached through alignment. Soil locks still apply.
+If neither piece has ground support or a dirt lock, support each one
+with a secured center chain or the two jaws of an attached rock claw.
+Each additional member of a moving assembly needs its own support.
+A suspended joint does not count as terrain for the next joint.
+
+Multiple chains on a pipe are fine. Keep both openings clear at the
+current and proposed positions. A chain at the far end or on another
+branch is fine if its links stay clear. For support, secure the center
+eye to a different body. The four body eyes on a fitting qualify.
+End eyes, loose tails and hand-held chains do not supply support.
+
+Attaching a chain to a coupled pipe
+Hooking the first eye keeps the joint connected. The mod checks the
+joint again when the pipe becomes movable. The other hook can stay
+in your hand while you rig the lift. A free assembly can still settle
+under gravity. Use Alt+J to separate the joint before lifting one piece.
+
+Rock claw
+Grip the barrel and keep both jaws clear of the joint. The person
+coupling stands on foot at the wide socket. Hold the pipe still until
+the host accepts the connection. A released pipe may settle or fall.
+
+Grip detection uses the current jaw collision boxes and pipe shape.
+It estimates contact geometrically and does not measure clamp force.
+The two contact directions must be at least 120 degrees apart around
+the pipe. The two nearest points along its centerline must be within
+1.50 m of each other in 3D. The nearest surface of each jaw box must
+be at least 82% of the modeled radius from the centerline and less than
+4 cm beyond that radius. These tolerances account for the corrugations.
+A nearby open claw or a single jaw cannot supply support. Keep jaws
+out of the 8 cm zone on each side of the opening plane, across the bore
+and rim. The mod checks both current mouths and the proposed joint.
+This is not a sweep of the entire movement path. Give the pipe room.
+If the grip opens before the host accepts the request, another support
+method is required. A held piece can settle or fall after release.
+
+Quick alignment checklist
+- On foot within 4 m horizontally and 4 m vertically of the socket.
+- Two different pieces, intact available male and female ends within
+  2 m in 3D. With a fitting the bore difference must be under 1 mm.
+- Keep the moving piece Free. A locked piece must stay fixed.
+- Two stock straight pipes start within 15 degrees in 3D, relative to
+  each other. A fitting can rotate into place from any initial angle.
+- No chain, link or claw obstructing either mouth. Use the support rules above.
+- Final alignment within 0.5 degrees, axial gap at most 10 mm, lateral
+  offset at most 10 mm. The last two limits are independent.
+- Multiplayer host repeats the checks. Preview drift for a fitting or
+  assembly is limited to 50 mm of position and 1 degree per checked
+  axis. The actual joint still has to meet the tighter final limits.
+
+The log line "MP42 rock claw geometry=1" means the game layout was
+recognized. It does not indicate that the claw is currently gripping.
 
 How to seat a fitting
 1. Bring a matching male end within 2 m of the female socket. Walk to
@@ -103,7 +208,7 @@ How to seat a fitting
    openings. Press Alt+P again to hide the preview. Neither pipe moves.
    Tap Alt+U or Alt+I to rotate one degree about the selected connection.
    Hold to keep turning. F1 lists the current rotation shortcuts.
-3. Support the red piece with ground or a center lift. You can walk
+3. Check the red piece against the support rules above. You can walk
    away and return to the same angle during this session. The preview
    closes when you leave the pair. Alt+P shows it again.
 4. Press Alt+K to align and couple the green end to the white end.
@@ -145,24 +250,22 @@ Alt+L   Switch which pipe moves during alignment.
 Alt+U   Rotate the visible fitting preview by -1 degree.
 Alt+I   Rotate the visible fitting preview by +1 degree.
 
-Dirt locking a stock pipe blocks coupling and uncoupling. Both rings
-turn red and controls disappear until the pipe is Free. Two straight
-pipes must start within 5 degrees of one another in 3D, including on
-slopes. The initial angle limit does not apply to elbows. To reposition a single
+A locked pipe can stay fixed when joining or disconnecting.
+Free the piece you want to move. Two straight pipes must start within 15 degrees of one another in 3D, including on
+slopes. The initial angle limit does not apply to fittings. To reposition a single
 piece independently, uncouple it first. A laid stock pipe can hold a linked fitting in
 place because lifting the fitting does not trigger the stock release.
 
 For a final fit the bend must be at most 0.5 degrees, the axial gap at
-most 10 mm and the sideways offset at most 10 mm. For straight pipes, Alt+J keeps a joint
-already within these limits in place. Otherwise it uses the same
-alignment as Alt+K. Give the selected pipe room to move.
+most 10 mm and the sideways offset at most 10 mm. Alt+J and Alt+K both snap new
+connections into alignment. Give the selected pipe room to move.
 
 Joining two connected sections on foot
 When both ends already have other joints, Alt+K moves the green side
 as a single assembly. The white side stays put. Alt+L switches sides.
 Alt+P previews the selected section. Check the entire path for obstacles.
 When both moves are possible, the smaller assembly is selected first.
-The host checks every moving piece for support, dirt and lifting chains.
+The host checks every moving piece for support, dirt, chains and jaw clearance.
 If a full tilt would put a distant pipe into the ground, a smaller pitch
 correction can be used within the same 0.5 degree final limit.
 The bottom right of the notice shows the moving assembly's weight.
@@ -238,7 +341,7 @@ personal. Preview and rotation stay local. Both coupling commands send
 the proposed pose to the host for a fresh terrain check. For fittings and
 assemblies the host allows up to 50 mm of preview drift and 1 degree per
 axis. The host aligns the actual joint to its own socket and checks the
-final fit with the same limits used in single player. Install MP36 on
+final fit with the same limits used in single player. Install MP42 on
 every machine to keep the shop and placement rules consistent.
 
 First live check
@@ -252,30 +355,44 @@ dirttown.log. An opening_ppm value of 1000000 is a full opening.
 The game may omit repeated messages for unchanged connections.
 Verify the guest can remove the joint. Save and reload on the host
 to check persistence. Test a changed shortcut after restarting.
-On an aligned joint, verify the gap after detaching. Cover one pipe, check
-for red rings without pipe controls on each machine, then clear both ends
-and check that the controls return.
+Verify the gap after detaching. Cover one piece and attach a loose piece
+to it. Detach and reattach it several times. The covered piece should stay put.
 
-Compatibility
-The plugin discovers the game layout at startup. Offline checks passed
-on 25c710534b58 and 3c3449b46d64. Live Steam play is unverified.
-Game updates can change signatures, data layouts or loader support.
-If water discovery fails, opening verification is unavailable.
-If the pipe profile cannot be verified, the mod stays inactive. A missing
-network match leaves guest requests off. Missing input hooks leave the
-loader shortcuts available. Check mods\modloader.log for DirtTownPipeCouplings,
-the Adaptive scan result and the On Foot registration line. A 1 denotes
-success. For a working installation expect the following log entries
-with the DirtTownPipeCouplings prefix and your own row numbers.
+Compatibility and startup
+The mod checks all required features before activating. A Windows
+dialog with an OK button reports a failed load. Contact the mod author
+on Discord or Nexus Mods and include Mods\modloader.log. Dismissing the
+dialog leaves the mod disabled for the session. Close the game before
+replacing the folder. A loader that skips the DLL entirely cannot show
+this dialog.
+
+The mod scans the running game for functions, call sites and layout
+fields. It also checks relationships between callers and callees.
+The loader receives game-relative addresses discovered at startup.
+When another mod already uses a call, the loader verifies the original
+game function and supplies the previous handler. Look for "MP42 shared
+calls verified by Mod Loader" followed by "MP42 ACTIVE". A count of zero
+is normal when no other mods use the same calls.
+Offline tests used 3c3449b46d64, 25c710534b58 and staging3 6b14b4017d86.
+The tests used a simulated loader. Live gameplay remains unverified.
+Changes to function arguments or object layouts can require an update.
+
+Look for "MP42 ACTIVE" after the initial feature checks. A later
+"MP42 DISABLED" overrides it if On Foot registration or the Materials
+catalog fails. The mod stops handling calls. Objects or controls already
+registered by the game may remain visible until restart. An independently
+installed profile pack is outside the DLL's control.
+
+Expected log entries for a successful launch include the following.
 
 Elbow discovery=1 shop=1 editor=1
 Editor roll and joints=1 scan=1
 Editor coupling rings=1 scan=1
 Elbow editor model=1 spawn height=1 discovery=1/1
 Elbow water matcher=1
-MP36 chain path=1
-MP36 center lift=1 host pose follow=1
-MP36 network=1 On Foot controls=1 F1=1 ring=1 water=1
+MP42 chain path=1
+MP42 center lift=1 host pose follow=1
+MP42 network=1 On Foot controls=1 F1=1 ring=1 water=1
 Registered On Foot / Pipe Couplings, rows ...
 Controls menu On Foot ready=1, rows ...   (after opening Controls)
 

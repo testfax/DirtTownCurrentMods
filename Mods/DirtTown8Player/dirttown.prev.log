@@ -1,6 +1,6 @@
 data: packed C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data.pack, 822 entries
 steam: up, app 5275590, account 1188437, build 27366926, branch public, deck 0, owned 1, shared 0
-run log: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437\log\run.20261218-204335.30836.log
+run log: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437\log\run.20261219-115418.50104.log
 Dirt Town 0.2.0 (25c710534b58), data C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data
 data home: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437
 home: Steam's install at C:\Program Files (x86)\Steam\steamapps\common\Dirt Town, the marker C:\Program Files (x86)\Steam\steamapps\common\Dirt Town\steam_appid.txt not read
@@ -63,10 +63,13 @@ audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
 audio: diesel plays 4 recorded loops, 700 to 1750 rpm
 audio: TAKRAF SRs(H) 1050 XL tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: TAKRAF SRs(H) 1050 XL tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Liebherr R 9800 HD tools, 3 of 3 takes: start 1, klonks 0, bed 0 and 0, loops 2, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9800 HD tracks, 24 of 24 hits, 4 of 4 beds
 audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
 audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
-mod: loaded 'bagger288' 44 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
+mod: loaded 'bagger288' 54 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
 mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
 mod: loaded 'cat797f_dt' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat797f_dt
 mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
@@ -77,6 +80,7 @@ mod: loaded 'generic_crusher1000' 20 from C:\Users\timd6\AppData\Roaming\Dirt To
 mod: loaded 'generic_screener1000' 36 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tdd_screener_1000
 mod: loaded 'generic_stackerhd' 21 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tdd_stacker_hd
 mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'liebherr_r9800_hd' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856288700
 mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
 mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
 mod: loaded 'scraper_627f' 59 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\scraper_627f
@@ -84,6 +88,7 @@ mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\11884
 mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
 mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
 mod: loaded 'tracked_stacker_mod' 11 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
+mod: refused C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855282317: mod id 'dragline' is your own mod's in the folder C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline, which is read in place of this Workshop item
 sticks: opened VIRPIL Controls 20260218 VPC ACE-Torq Rudder (unknown model, untyped), path '\\?\HID#VID_3344&PID_01F9&MI_00#C&C9F3CEE&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'VID_3344&PID_01F9&MI_00', serial '', 1 axes, 0 buttons, 0 hats
 sticks: opened VIRPIL Controls 20260218 R-VPC Stick WarBRD-D (unknown model, untyped), path '\\?\HID#VID_3344&PID_43E8&MI_00#C&1D20A7B&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'VID_3344&PID_43E8&MI_00', serial '', 6 axes, 32 buttons, 0 hats
 sticks: opened Shaul Eizikovich vJoy - Virtual Joystick (unknown model, untyped), path '\\?\HID#HIDCLASS#1&2D595CA7&0&0000#{4D1E55B2-F16F-11CF-88CB-001111000030}', model 'HIDCLASS', serial '', 8 axes, 8 buttons, 0 hats
@@ -172,10 +177,10 @@ ui: scale 1.25, display 1.00 x 125%
 recipe: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml lays 3 feature(s) of a row's kind as [[feature]]; read as recipe rows
 edits: 4 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
 recipe: 7 features, images 0 ms
-map floor: -17.91 m, from under the recipe's lowest bedrock in 2.6 ms
-stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 4 ms
-recipe: prepared 0 roads over 0 blocks in 7 ms
-cells: bare 22 ms, 4 op(s) replayed in 9 ms
+map floor: -17.91 m, from under the recipe's lowest bedrock in 2.3 ms
+stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 3 ms
+recipe: prepared 0 roads over 0 blocks in 6 ms
+cells: bare 21 ms, 4 op(s) replayed in 7 ms
 rocks: feature:3 throws 141 rocks over 256 blocks in 2 ms
 ground probe (init): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
 ground probe (init): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
@@ -186,6 +191,7 @@ ground probe (start): block (0, 0) slot 0: surface at its centre mirror 5.959, d
 ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
 physics: 15 Jolt workers
 trees: planted 137 over 16 by 16 blocks in 1 ms, 4 us a block
+feeder: hopper container 1, 12 by 21 columns, 21.31 m3 under the wings' tops and the ends' heap lines
 drill: kept off the body by 1323 hull points (`drillClear`)
 avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
 avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
@@ -198,8 +204,8 @@ avatar: the figure's palms stand 41 (left) and 30 (right) degrees round from the
 avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_Wall 0.36 at 90 deg, moving along 0.56 and 0.53, topping out 0.52 under the lip and in the dyno 0.35 to 0.70 m (on a wall), so drawn 0.13 m back off a wall on Climb_Wall, its front 0.02 m short of it
 avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
 avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
-sheet rows: 16 x 16 blocks, 5 ms
-site 'start' loaded in 380 ms: cells 32, tiles 32, trees 1, objects 0, far 0, the rest 315
+sheet rows: 16 x 16 blocks, 4 ms
+site 'start' loaded in 417 ms: cells 29, tiles 31, trees 1, objects 0, far 0, the rest 355
 station: lists mod item 'bulldozer_d11' as a vehicle
 station: lists mod item 'cat797f_dt' as a vehicle
 station: lists mod item 'cat995_native' as a vehicle
@@ -223,20 +229,21 @@ station: lists mod item 'tracked_stacker' as a vehicle
 station: lists mod item 'tracked_stacker_long' as a vehicle
 station: lists mod item 'bagger288' as a vehicle
 station: lists mod item 'bagger288_xl' as a vehicle
+station: lists mod item 'r9800_hd_standard' as a vehicle
 station: lists mod item 'electric_rope_shovel' as a vehicle
-found: compactor at tick 0
-backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the compactor and 60 ticks run in 519 ms, 1 loading frame(s) drawn, 333 ms the longest without one
+found: feeder at tick 0
+backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the feeder and 60 ticks run in 641 ms, 1 loading frame(s) drawn, 374 ms the longest without one
 sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder is off, saved here
 sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D is right stick, saved here
 sticks: Shaul Eizikovich vJoy - Virtual Joystick is pedals, saved here
 sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D is left stick, saved here
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 41 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 8 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 9 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 9 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 48 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 11 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 13 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 11 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 40 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 41 ms
 bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
 main menu: mods read again
 audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
@@ -294,10 +301,13 @@ audio: TAKRAF SRs(H) 1050 tracks, 4 of 4 hits, 2 of 2 beds
 audio: diesel plays 4 recorded loops, 700 to 1750 rpm
 audio: TAKRAF SRs(H) 1050 XL tools, 4 of 4 takes: start 1, klonks 3, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: TAKRAF SRs(H) 1050 XL tracks, 4 of 4 hits, 2 of 2 beds
+audio: engine_voice plays 4 recorded loops, 850 to 1238 rpm
+audio: Liebherr R 9800 HD tools, 3 of 3 takes: start 1, klonks 0, bed 0 and 0, loops 2, jolts 0, hiss 0, parking brake 0
+audio: Liebherr R 9800 HD tracks, 24 of 24 hits, 4 of 4 beds
 audio: engine_voice plays 3 recorded loops, 1000 to 1800 rpm
 audio: Electric Rope Shovel tools, 10 of 10 takes: start 1, klonks 9, bed 0 and 0, loops 0, jolts 0, hiss 0, parking brake 0
 audio: Electric Rope Shovel tracks, 24 of 24 hits, 1 of 1 beds
-mod: loaded 'bagger288' 44 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
+mod: loaded 'bagger288' 54 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855655662
 mod: loaded 'bulldozer_d11' 2 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\bulldozer_d11
 mod: loaded 'cat797f_dt' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat797f_dt
 mod: loaded 'cat995_native' 6 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\cat995_native
@@ -308,6 +318,7 @@ mod: loaded 'generic_crusher1000' 20 from C:\Users\timd6\AppData\Roaming\Dirt To
 mod: loaded 'generic_screener1000' 36 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tdd_screener_1000
 mod: loaded 'generic_stackerhd' 21 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tdd_stacker_hd
 mod: loaded 'liebherr_r9350' 3 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\liebherr_r9350
+mod: loaded 'liebherr_r9800_hd' 29 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3856288700
 mod: loaded 'maz_haulers' 9 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\maz_haulers
 mod: loaded 'paver_6908_v1_mod' 230 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\paver_6908_v1
 mod: loaded 'pipes' 9 from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town\mods\DirtTownPipeCouplings\content\pipes
@@ -316,10 +327,7 @@ mod: loaded 'scraper_657e' 5 from C:\Users\timd6\AppData\Roaming\Dirt Town\11884
 mod: loaded 'strip_miner' 35 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\strip_miner
 mod: loaded 'tracked_crusher_mod' 1 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_crusher
 mod: loaded 'tracked_stacker_mod' 11 from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\tracked_stacker
-station: lists mod item 'pipe_elbow' as an attachment
-station: lists mod item 'pipe_sweep' as an attachment
-station: lists mod item 'pipe_tee' as an attachment
-station: lists mod item 'pipe_cross' as an attachment
+mod: refused C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop-mods\3855282317: mod id 'dragline' is your own mod's in the folder C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/mods\dragline, which is read in place of this Workshop item
 station: lists mod item 'bulldozer_d11' as a vehicle
 station: lists mod item 'cat797f_dt' as a vehicle
 station: lists mod item 'cat995_native' as a vehicle
@@ -341,28 +349,36 @@ station: lists mod item 'stackerhd' as a vehicle
 station: lists mod item 'tracked_crusher' as a vehicle
 station: lists mod item 'tracked_stacker' as a vehicle
 station: lists mod item 'tracked_stacker_long' as a vehicle
+station: lists mod item 'pipe_elbow' as an attachment
+station: lists mod item 'pipe_sweep' as an attachment
+station: lists mod item 'pipe_tee' as an attachment
+station: lists mod item 'pipe_cross' as an attachment
 station: lists mod item 'bagger288' as a vehicle
 station: lists mod item 'bagger288_xl' as a vehicle
+station: lists mod item 'r9800_hd_standard' as a vehicle
 station: lists mod item 'electric_rope_shovel' as a vehicle
 bindings: defaults from C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/bindings.toml, the player's from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/player/bindings.toml
-main menu: 18 site row(s) read in 140.6 ms
+main menu: 18 site row(s) read in 150.5 ms
 sticks: VIRPIL Controls 20260218 VPC ACE-Torq Rudder rests at 0.000
 sticks: VIRPIL Controls 20260218 R-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 0.000 0.000 -1.000
 sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at 0.000 0.000 0.000 0.000 0.000 0.000 0.000 0.000
-sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 -0.049 0.047 -1.000
+sticks: VIRPIL Controls 20260218 L-VPC Stick WarBRD-D rests at 0.000 0.000 0.000 -0.059 -0.032 -1.000
+sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at -1.000 -0.999 0.000 0.000 0.000 0.000 0.000 0.000
 net: the welcome carries C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/sites\test\test.toml itself, 4923 byte(s) and 0 file(s) of 0 byte(s)
 net: hosting on Steam as 76561197961454165
 steam: creating a lobby
-data stamp: e5a79a4a2b4e6880 over C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data in 4359 ms
-steam: lobby 109775243648316447 created
+data stamp: e5a79a4a2b4e6880 over C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data in 4546 ms
+steam: lobby 109775243734413797 created
 45 row(s) from C:/Users/timd6/AppData/Roaming/Dirt Town/1188437/sites/test/test.toml's recipe
 edit attachment: no attachment kind called 'pipe_lbend'; skipped
 edits: 43 op(s) in the log, built into the blocks; 12 spawn op(s) resolved before the build
+overlay: 137 byte(s) of TOML and 0 image file(s) hashed in 0 ms
+overlay: ground stamp c81089b67ac883c6, the site's rows less its 31 machine, camera, track, ride, text and paint row(s)
 recipe: 2 features, images 0 ms
-map floor: -16.00 m, from under the recipe's lowest bedrock in 53.5 ms
+map floor: -16.00 m, from under the recipe's lowest bedrock in 55.5 ms
 recipe: 1 of 1 logged ribbons made again
-recipe: prepared 0 roads over 0 blocks in 62 ms
-cells: bare 20 ms, 13 op(s) replayed in 88 ms
+recipe: prepared 0 roads over 0 blocks in 64 ms
+cells: bare 21 ms, 13 op(s) replayed in 76 ms
 ground probe (init): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
 ground probe (init): block (0, 0) slot 0: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
 ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
@@ -372,12 +388,11 @@ ground probe (start): block (0, 0) slot 0: surface at its centre mirror 30.000, 
 ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
 physics: 15 Jolt workers
 poles: planted 56 every 10.0 m of road
-season: summer chosen at tick 0, wetness 0.000 to 0.000, rain 0.0 mm/h, snow 0.00 m/h
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/dozer.walk.toml, 305 hulls on 3 bodies in 35.8 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.walk.toml, 292 hulls on 4 bodies in 38.3 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.bucket.walk.toml, 32 hulls on 1 bodies in 3.2 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.walk.toml, 449 hulls on 6 bodies in 54.6 ms
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.excavator_bucket.walk.toml, 29 hulls on 1 bodies in 4.4 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/dozer.walk.toml, 305 hulls on 3 bodies in 36.9 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.walk.toml, 292 hulls on 4 bodies in 39.5 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/large_loader.bucket.walk.toml, 32 hulls on 1 bodies in 3.3 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.walk.toml, 449 hulls on 6 bodies in 59.1 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/excavator.excavator_bucket.walk.toml, 29 hulls on 1 bodies in 5.9 ms
 drill: kept off the body by 1323 hull points (`drillClear`)
 avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
 avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
@@ -391,157 +406,385 @@ avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_W
 avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
 avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
 sheet rows: 16 x 16 blocks, 4 ms
-mission: task 0, pad, done at tick 0
-site 'test' loaded in 820 ms: cells 126, tiles 27, trees 0, objects 0, far 0, the rest 666
-memory: footprint 1910 MB of 95890 MB, 262144 cells
+save: 0 machine(s) removed, 0 built, 22 machine(s) in 22 numbers
+spawn: delivered_pipe at (89.08, 24.00) yaw 0, machine 22
+overlay: 22 block(s) from the save, 22 laid
+walker shown at tick 120121, 1 player(s)
+pipes: pipe laid at tick 120121
+pipes: pipe_2 laid at tick 120121
+pipes: pipe_3 laid at tick 120121
+pipes: pipe_4 laid at tick 120121
+save: loaded at tick 120121, 23 of 23 record(s) on 23 machine(s), on foot, from C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save
+mission: task 0, pad, done at tick 120121
+site 'test' loaded in 824 ms: cells 101, tiles 29, trees 0, objects 0, far 0, the rest 694
+memory: footprint 1924 MB of 95890 MB, 262144 cells
 net: ghosts every 6 tick(s), cell diffs every 6 and machine states every 2, 10.0, 10.0 and 30.0 Hz of the sim's 60
 net: a re-marked column already sent waits until its surface moves 5.0 mm, for at most 36 tick(s)
 net: remote machines and figures drawn 2 to 12 tick(s) behind their sender, by the arrival jitter measured
 net: a remote machine's proxy is placed whole past 3.0 m and resists a push with 1.00 of its weight across its roll and its owner's wheel hold along it, at least 0.10, and lets go of its owner's standing hold on its own speed; standing on a still stream it rights itself with its weight over 1.00 of its half track
 net: a remote machine's proxy is carried home over 1.0 s after 0.5 s off its still stream with nothing of this peer's on it
 net: a winch line's said pull holds a proxy past 250 N of this peer's own copy's, and a line this peer stops solving eases into its shapes over 0.25 s
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 40 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 8 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 9 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 11 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 8 ms
+pipes: pipe 0's mouth a 0.25 m past its end at tick 120121, its lowest ground -0.12 m over the invert, 21 of 21 cells open
+pipes: pipe 0's mouth b 0.25 m past its end at tick 120121, its lowest ground -0.13 m over the invert, 19 of 19 cells open
+pipes: pipe 1's mouth a 0.25 m past its end at tick 120121, its lowest ground -0.12 m over the invert, 19 of 19 cells open
+pipes: pipe 1's mouth b 0.25 m past its end at tick 120121, its lowest ground -0.12 m over the invert, 19 of 19 cells open
+pipes: pipe 2's mouth a 0.25 m past its end at tick 120121, its lowest ground -0.13 m over the invert, 18 of 18 cells open
+pipes: pipe 2's mouth b 0.25 m past its end at tick 120121, its lowest ground -0.13 m over the invert, 19 of 19 cells open
+pipes: pipe 3's mouth a 0.25 m past its end at tick 120121, its lowest ground -0.13 m over the invert, 19 of 19 cells open
+pipes: pipe 3's mouth b 0.25 m past its end at tick 120121, its lowest ground -0.13 m over the invert, 17 of 17 cells open
+pipes: pipe 2's end b meets pipe 3's end a at tick 120121: gap 0.00 m, offset 0.00 m, kink 0.0 deg, 100% open
+pipes: pipe 3's end a meets pipe 2's end b at tick 120121: gap 0.00 m, offset 0.00 m, kink 0.0 deg, 100% open
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 41 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 9 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 10 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/shorts.png, 1024 x 1024 px, 9 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/tanktop.png, 1024 x 1024 px, 5 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 39 ms
-pipes: pipe laid at tick 33
-pipes: pipe_3 laid at tick 33
-pipes: pipe_4 laid at tick 33
-pipes: pipe 0's mouth a 0.25 m past its end at tick 33, its lowest ground -0.13 m over the invert, 20 of 20 cells open
-pipes: pipe 0's mouth b 0.25 m past its end at tick 33, its lowest ground -0.13 m over the invert, 19 of 19 cells open
-pipes: pipe 2's mouth a 0.25 m past its end at tick 33, its lowest ground -0.13 m over the invert, 18 of 18 cells open
-pipes: pipe 2's mouth b 0.25 m past its end at tick 33, its lowest ground -0.13 m over the invert, 19 of 19 cells open
-pipes: pipe 3's mouth a 0.25 m past its end at tick 33, its lowest ground -0.13 m over the invert, 19 of 19 cells open
-pipes: pipe 3's mouth b 0.25 m past its end at tick 33, its lowest ground -0.13 m over the invert, 17 of 17 cells open
-pipes: pipe 2's end b meets pipe 3's end a at tick 33: gap 0.00 m, offset 0.00 m, kink 0.0 deg, 100% open
-pipes: pipe 3's end a meets pipe 2's end b at tick 33: gap 0.00 m, offset 0.00 m, kink 0.0 deg, 100% open
-pipes: pipe 0's end a meets pipe 3's end b at tick 36: gap 0.00 m, offset 0.01 m, kink 0.2 deg, 100% open
-pipes: pipe 3's end b meets pipe 0's end a at tick 36: gap 0.00 m, offset 0.01 m, kink 0.2 deg, 100% open
-pipes: pipe_2 laid at tick 38
-pipes: pipe 1's mouth a 0.25 m past its end at tick 38, its lowest ground -0.12 m over the invert, 19 of 19 cells open
-pipes: pipe 1's mouth b 0.25 m past its end at tick 38, its lowest ground -0.12 m over the invert, 19 of 19 cells open
-pipes: pipe 0's end a meets no pipe at tick 40
-pipes: pipe 3's end b meets pipe 1's end b at tick 40: gap 0.00 m, offset 0.01 m, kink 0.2 deg, 100% open
-pipes: pipe 1's end b meets pipe 3's end b at tick 40: gap 0.00 m, offset 0.01 m, kink 0.2 deg, 100% open
-tick 179 stick hint: Press 5 for the grade sticks
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel.png, 2048 x 2048 px, 41 ms
+pipes: pipe 1's end b meets pipe 3's end b at tick 120125: gap 0.00 m, offset 0.01 m, kink 0.2 deg, 100% open
+pipes: pipe 3's end b meets pipe 1's end b at tick 120125: gap 0.00 m, offset 0.01 m, kink 0.2 deg, 100% open
+pipes: delivered_pipe laid at tick 120150
+pipes: pipe 4's mouth a 0.25 m past its end at tick 120150, its lowest ground -0.23 m over the invert, 20 of 20 cells open
+pipes: pipe 4's mouth b 0.25 m past its end at tick 120150, its lowest ground -0.48 m over the invert, 19 of 19 cells open
+tick 120300 stick hint: Press 5 for the grade sticks
 toast: Press 5 for the grade sticks
-net: Steam connection 3019748730 sends at up to 1024 KB/s
-net: Steam connection 3019748730 is direct
-overlay: 137 byte(s) of TOML and 0 image file(s) hashed in 0 ms
-overlay: recipe stamp 625b9e74a528c74f over 137 byte(s) of TOML, the images and the site's rows
-net: player 1 greeted with the paint, 16 byte(s), 0 painted cell(s) and 0 piece(s)
-net: player 1 joined, drives nothing
-net: fast lane up to player 1
-toast: Player 1 joined
-net: player 1 has its records 2.3 s after it joined
-walker_2 shown at tick 1457, 2 player(s)
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/flannel_white.png, 2048 x 2048 px, 45 ms
-sticks: Shaul Eizikovich vJoy - Virtual Joystick rests at -1.000 -1.000 0.000 0.000 0.000 0.000 0.000 0.000
-clock: 2026-12-18 20:44:56 -0700
-tick cost: 3587 ticks, tick_ms 1.40/3.21/22.27, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.45/0.72, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.01, draws_ms 0.19/0.23, controls_ms 0.33/0.50, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.93, gpu_wait_ms 0.00/0.01, other_ms 0.09/0.12, grains 0, fps 203.7, graphics ultra 100%, 2560x1440 px
-frame cost: 12222 frames, wall_ms 4.97/6.30/150.97, over 20 ms 3, 33 ms 3, 50 ms 2, 100 ms 2, 0 on the swapchain's watchdog
-machine cost: 3587 ticks to 3587, walker 0.06/0.24 ms awake 100%, dozer 0.01/0.54 ms awake 1%, 14 more 0.03 ms
-state sent: 3587 ticks to 3587, 22 machines 9933 B/s a link, walker 12.0/s 3211 B/s b0.pos, excavator 2.1/s 449 B/s b2.lv.y, large_loader 2.2/s 352 B/s b2.lv.y, dozer 2.1/s 326 B/s b2.lv.y, pipe_sweep 2.2/s 240 B/s b0.pos, pipe_elbow_2 2.2/s 237 B/s b0.lv.x, 9 more, 7 at the heartbeat 3318 B/s
-audio cost: 12222 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.43/0.69/1.06 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 23 voices
-gpu cost: 12220 frames, ground_ms 0.00/0.13, grains_ms 0.00/0.00, shadow_ms 0.08/0.09, mirrors_ms 0.00/0.00, scene_ms 0.87/1.35, post_ms 0.10/0.56, ui_ms 0.01/0.01, all_ms 1.19/1.74
-clock: 2026-12-18 20:45:56 -0700
-tick cost: 3600 ticks, tick_ms 1.54/3.14/3.50, snow_ms 0.00/0.00, props_ms 0.09/0.12, soil_ms 0.50/0.71, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.02, draws_ms 0.21/0.24, controls_ms 0.35/0.49, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.76, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.13, grains 0, fps 203.5, graphics ultra 100%, 2560x1440 px
-frame cost: 12209 frames, wall_ms 4.98/6.39/30.25, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
-machine cost: 3600 ticks to 7187, walker 0.06/0.26 ms awake 100%, dozer 0.01/0.05 ms awake 0%, 14 more 0.02 ms
-state sent: 3600 ticks to 7187, 21 machines 6602 B/s a link, walker 2.1/s 578 B/s b3.av.x, 20 at the heartbeat 6024 B/s
-audio cost: 12209 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.42/0.66/1.53 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 23 voices
-gpu cost: 12209 frames, ground_ms 0.00/0.13, grains_ms 0.00/0.00, shadow_ms 0.08/0.09, mirrors_ms 0.00/0.00, scene_ms 0.87/1.20, post_ms 0.11/0.72, ui_ms 0.01/0.01, all_ms 1.19/1.80
-ground probe (dump): block (10, 1) slot 26: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+pipes: delivered_pipe loose at tick 120360
+pipes: delivered_pipe laid at tick 120390
+pipes: pipe 4's mouth a 0.25 m past its end at tick 120390, its lowest ground -0.65 m over the invert, 18 of 18 cells open
+pipes: pipe 4's mouth b 0.25 m past its end at tick 120390, its lowest ground -0.40 m over the invert, 18 of 18 cells open
+walker: tops out at (92.30, 30.46, 25.78), the lip 0.50 m ahead and 1.19 m up on a 79 degree face, rising 1.32 m in 1.60 s
+tick 120728 belt chain
+chains: a 30 m tow chain hooked onto the delivered_pipe's lifting eye at tick 120905, its other end in hand, 2.00 m laid
+pipes: delivered_pipe loose at tick 120905
+chains: a tow chain's end hooked onto the excavator's coupler hook at tick 120982, both ends on, 1.57 m apart, landing from 1.86 m off
+chains: a tow chain's end landed on its hook point at tick 121010
+chains: a tow chain is 3.54 m, what is laid, at tick 121010
+chains: a tow chain tensioned from 3.54 m at tick 121069, its end 0 first
+chains: a tow chain's reel stopped at 1.57 m short of 1.57 at tick 121155, its end pulling 0 N
+chains: a tow chain tensioned to 1.57 m at tick 121155
+walker stowed at tick 121368, 1 player(s)
+walker shown at tick 121675, 1 player(s)
+tick 121846 belt none
+chains: a tow chain's end's body placed whole 0.30 m at tick 122066, landing from its node 0.30 m off at 13734 N
+chains: a tow chain's end landed on its hook point at tick 122071, 0.1 s after its body was placed whole, its chain 0.998 of its length
+walker stowed at tick 122581, 1 player(s)
+chains: tow chain 0 (solver 0): a node solve unsettled, at its step cap at tick 122744, 1 this tick
+walker shown at tick 122782, 1 player(s)
+walker: tops out at (97.52, 30.36, 25.53), the lip 0.40 m ahead and 1.18 m up on a 80 degree face, rising 1.41 m in 1.60 s
+chains: a tow chain's end unhooked into the hand at tick 123447
+tick 123447 belt chain
+chains: a tow chain's end landed in the hand at tick 123471
+chains: a tow chain put away at tick 123610
+clock: 2026-12-19 11:55:54 -0700
+tick cost: 3585 ticks, tick_ms 2.14/3.12/22.32, snow_ms 0.00/0.00, props_ms 0.09/0.12, soil_ms 0.58/0.75, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.06, draws_ms 0.26/0.39, controls_ms 0.48/0.84, rocks_ms 0.00/0.00, physics_ms 0.19/0.58, chains_ms 0.03/0.09, grains_ms 0.00/0.00, ground_ms 0.14/1.23, gpu_wait_ms 0.00/0.03, other_ms 0.11/0.14, grains 0, fps 193.9, graphics ultra 100%, 2560x1440 px
+frame cost: 11632 frames, wall_ms 5.03/7.59/161.86, over 20 ms 3, 33 ms 3, 50 ms 2, 100 ms 2, 0 on the swapchain's watchdog
+machine cost: 3585 ticks to 123706, excavator 0.10/13.98 ms awake 38%, walker 0.07/0.41 ms awake 86%, dozer 0.01/0.40 ms awake 1%, 13 more 0.02 ms
+state sent: 3585 ticks to 123706, 23 machines 16362 B/s a link, walker 25.5/s 6883 B/s b0.pos, excavator 6.9/s 1626 B/s a5, delivered_pipe 9.0/s 824 B/s b0.pos, pipe_elbow_2 7.1/s 765 B/s b0.pos, excavator_own_bucket 5.8/s 518 B/s b0.pos, large_loader 2.1/s 336 B/s b1.lv.y, 4 more, 13 at the heartbeat 4484 B/s
+audio cost: 11632 frames, wait 0.00/0.00/0.10 ms a frame, 0 over 2 ms, mix 0.47/0.86/1.21 ms per 10 ms of sound over 6001 callbacks, gave way 0.00 ms at most, 24 voices
+gpu cost: 11630 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.97/3.26, post_ms 0.11/0.14, ui_ms 0.01/0.01, all_ms 2.26/3.53
+ground probe (dump): block (11, 3) slot 59: surface at its centre mirror 30.552, direct 30.552 (0 of 1024 cells differ), gather 30.552 (0 differ), 0 in the air
 ground probe (dump): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
 ground probe (dump): block (5, 6) slot 101: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
-ground probe (dump): block (8, 9) slot 152: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (dump): block (0, 0) slot 0: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
 ground probe (dump): the grid's first cells by thread: 0 of 4096 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-mark: step groundProbe in 0.8 ms
-overlay: ground stamp c81089b67ac883c6, the site's rows less its 31 machine, camera, track, ride, text and paint row(s)
-mark: step groundStamp in 0.3 ms
-state -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/state.txt
+mark: step groundProbe in 0.7 ms
+mark: step groundStamp in 0.0 ms
+state -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/state.txt
 mark: step state.txt in 7.3 ms
-mark: step history in 2.3 ms
+mark: step history in 3.4 ms
 mark: step traces in 0.0 ms
-mark: step metrics in 0.2 ms
-overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/ground.overlay collects 0 block(s); 0 block(s) carried the changed bit; the records carry 0.000000 m3 of water
-overlay: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/ground.overlay, 0 block(s) of a 512 by 512 cell map from (0, 0), 0.00 MB (0.00 MB raw)
-mark: ground.overlay holds 0 block(s) within 32 m of (83.4, 14.0)
-mark: step ground.overlay in 1.4 ms
-mark: grains.csv holds 0 grain(s) within 32 m of (83.4, 14.0)
-mark: step grains.csv in 0.3 ms
-mark: rocks.csv holds 0 rock(s) within 32 m of (83.4, 14.0)
-mark: step rocks.csv in 0.3 ms
-mark: ceilings.csv holds 1499 ceiled or covered cell(s) within 32 m of (83.4, 14.0)
-mark: step ceilings.csv in 6.5 ms
+mark: step metrics in 0.1 ms
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/ground.overlay collects 22 block(s); 5 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+overlay: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/ground.overlay, 18 block(s) of a 512 by 512 cell map from (0, 0), 0.07 MB (0.56 MB raw)
+mark: ground.overlay holds 18 block(s) within 32 m of (94.3, 25.3)
+mark: step ground.overlay in 3.6 ms
+mark: grains.csv holds 0 grain(s) within 32 m of (94.3, 25.3)
+mark: step grains.csv in 0.2 ms
+mark: rocks.csv holds 0 rock(s) within 32 m of (94.3, 25.3)
+mark: step rocks.csv in 0.2 ms
+mark: ceilings.csv holds 1886 ceiled or covered cell(s) within 32 m of (94.3, 25.3)
+mark: step ceilings.csv in 7.5 ms
 mark: bodies.csv holds 0 level body(ies)
 mark: step bodies.csv in 0.2 ms
 mark: step sticks.toml in 0.0 ms
 mark: race.toml holds 0 gate(s)
 mark: step race.toml in 0.2 ms
-mark: step blackbox in 61.3 ms
+mark: step blackbox in 41.3 ms
 mark: step chains.txt in 0.0 ms
 mark: step runtime.txt in 19.4 ms
-mark: step settings in 1.9 ms
-mark: step home.txt in 5.3 ms
-mark: world files in 108 ms
+mark: step settings in 2.0 ms
+mark: step home.txt in 5.8 ms
+mark: world files in 92 ms
 gpu adapter 0: NVIDIA GeForce RTX 4090, vendor 10de device 2684, dedicated 24138 MB, shared 76712 MB, outputs \\.\DISPLAY1 \\.\DISPLAY2, the game's device
-gpu memory: 1476 of 23370 MB on the card, 89 of 75944 MB shared
+gpu memory: 1317 of 23370 MB on the card, 84 of 75944 MB shared
 gpu adapter 1: AMD Radeon(TM) Graphics, vendor 1002 device 13c0, dedicated 2021 MB, shared 76712 MB, no outputs
 gpu adapter 2: Microsoft Basic Render Driver, vendor 1414 device 008c, dedicated 0 MB, shared 76712 MB, no outputs, software
 gpu display \\.\DISPLAY1: NVIDIA GeForce RTX 4090, 2560x1440 at 0,0, 270 Hz, primary, the window's
 gpu display \\.\DISPLAY2: NVIDIA GeForce RTX 4090, 1920x1080 at -1920,0, 60 Hz
-mark tick 8174 -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174
-toast: debug dump -> mark_1188437-20261218-204612_t8174 ...
-history -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/history.txt (14 machines, 16800 ticks)
-remote trace -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/remote.txt (1 machines, 666 rows)
-shot tick 8174 chase -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/shot.jpg
-shot ui tick 8174 -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/shot_ui.jpg
-tick ms p50 1.51 p95 3.18 max 23.40 over 8174 ticks -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174/metrics.json
-mark: ticks.txt holds the last 3600 tick(s)
-mark: copies written in 207 ms
+mark tick 123718 -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718
+toast: debug dump -> mark_1188437-20261219-115554_t123718 ...
+shot tick 123718 chase -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/shot.jpg
+shot ui tick 123718 -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/shot_ui.jpg
+history -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/history.txt (15 machines, 18000 ticks)
+tick ms p50 2.13 p95 3.12 max 22.32 over 3597 ticks -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718/metrics.json
+mark: ticks.txt holds the last 3597 tick(s)
+mark: copies written in 307 ms
 mark: 4 earlier launch log(s) and 0 system report(s) from the last 24 hours
 mark: <home> written for the home folder in 8 file(s)
-debug dump done in 0.3 s -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261218-204612_t8174.zip
-toast: debug dump done in 0.3 s -> mark_1188437-20261218-204612_t8174.zip
-site map: 761 x 761 px, 0.17 m a pixel, relief 8.3 m, contours every 0.5 m, 22 ms, shows road grass contour index
-leave: Leave site on the esc menu's ARE YOU SURE? at tick 10310
-clock: 2026-12-18 20:46:48 -0700
-tick cost: 3123 ticks, tick_ms 1.59/3.02/23.40, snow_ms 0.00/0.00, props_ms 0.09/0.13, soil_ms 0.51/0.70, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.02/0.03, sync_ms 0.01/0.02, draws_ms 0.22/0.25, controls_ms 0.38/0.52, rocks_ms 0.00/0.00, physics_ms 0.07/0.09, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.13/1.60, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.13, grains 0, fps 198.8, graphics ultra 100%, 2560x1440 px
-frame cost: 10397 frames, wall_ms 5.00/7.09/191.61, over 20 ms 9, 33 ms 8, 50 ms 1, 100 ms 1, 0 on the swapchain's watchdog
-machine cost: 3123 ticks to 10310, walker 0.07/0.56 ms awake 100%, dozer 0.01/0.09 ms awake 0%, 14 more 0.02 ms
-state sent: 3123 ticks to 10310, 21 machines 7085 B/s a link, walker 4.0/s 1061 B/s b0.pos, pipe_elbow_2 2.0/s 216 B/s b0.pos, 19 at the heartbeat 5808 B/s
-audio cost: 10397 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.42/0.72/1.14 ms per 10 ms of sound over 5229 callbacks, gave way 0.00 ms at most, 23 voices
-gpu cost: 10397 frames, ground_ms 0.00/0.13, grains_ms 0.00/0.00, shadow_ms 0.08/0.09, mirrors_ms 0.00/0.00, scene_ms 0.81/1.14, post_ms 0.10/0.58, ui_ms 0.01/0.05, all_ms 1.07/1.71
-overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.129.save collects 0 block(s); 0 block(s) carried the changed bit; the records carry 0.000000 m3 of water
-save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.129.save at tick 10310, 22 machine(s), 0.01 MB of which 0.00 MB is ground
-save: 0 block(s) of ground, 0 redone, in 1 ms: stall 0.3 (objects 0.0, test 0.0, copy 0.0, state 0.3), redo 0.0, encode 0.0, pack 0.0, write 0.9, aside 0.0
-net: left the session, 0.01 s to send what was queued
-steam: left lobby 109775243648316447
+debug dump done in 0.5 s -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115554_t123718.zip
+toast: debug dump done in 0.5 s -> mark_1188437-20261219-115554_t123718.zip
+tick 125638 belt none
+clock: 2026-12-19 11:56:54 -0700
+tick cost: 3588 ticks, tick_ms 2.03/3.03/5.36, snow_ms 0.00/0.00, props_ms 0.09/0.12, soil_ms 0.57/0.73, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.25/0.31, controls_ms 0.33/0.53, rocks_ms 0.00/0.00, physics_ms 0.38/0.64, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.14/1.35, gpu_wait_ms 0.00/0.03, other_ms 0.11/0.14, grains 0, fps 195.1, graphics ultra 100%, 2560x1440 px
+frame cost: 11704 frames, wall_ms 5.00/7.06/202.41, over 20 ms 4, 33 ms 4, 50 ms 1, 100 ms 1, 0 on the swapchain's watchdog
+machine cost: 3588 ticks to 127294, walker 0.05/0.32 ms awake 100%, dozer 0.01/0.05 ms awake 0%, excavator 0.01/0.36 ms awake 2%, 13 more 0.01 ms
+state sent: 3588 ticks to 127294, 23 machines 16300 B/s a link, walker 30.0/s 8086 B/s b0.lv.y, delivered_pipe 15.7/s 1445 B/s b0.lv.y, excavator 2.4/s 564 B/s b3.lv.x, pipe_elbow_2 3.1/s 338 B/s b0.pos, excavator_own_bucket 2.4/s 215 B/s b0.lv.x, 18 at the heartbeat 5652 B/s
+audio cost: 11704 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.45/0.84/1.20 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 24 voices
+gpu cost: 11704 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.08/0.08, mirrors_ms 0.00/0.00, scene_ms 1.94/3.02, post_ms 0.11/0.50, ui_ms 0.01/0.01, all_ms 2.31/3.33
+walker: tops out at (96.96, 30.55, 17.38), the lip 0.70 m ahead and 1.02 m up on a 77 degree face, rising 1.24 m in 1.60 s
+walker: tops out at (85.76, 30.44, 8.69), the lip 0.45 m ahead and 1.19 m up on a 78 degree face, rising 1.35 m in 1.60 s
+walker: mantles at (98.91, 31.21, 8.52), the lip 0.30 m ahead and 0.45 m up on a 49 degree face, rising 0.61 m in 0.40 s
+walker: tops out at (88.63, 30.42, 6.75), the lip 0.35 m ahead and 1.19 m up on a 84 degree face, rising 1.40 m in 1.60 s
+walker: tops out at (98.70, 30.30, 23.64), the lip 0.40 m ahead and 1.19 m up on a 81 degree face, rising 1.41 m in 1.60 s
+clock: 2026-12-19 11:57:54 -0700
+tick cost: 3600 ticks, tick_ms 1.64/3.14/4.36, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.49/0.71, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.20/0.25, controls_ms 0.37/0.64, rocks_ms 0.00/0.00, physics_ms 0.07/0.59, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.69, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.12, grains 0, fps 202.8, graphics ultra 100%, 2560x1440 px
+frame cost: 12171 frames, wall_ms 4.99/6.53/12.30, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 130894, walker 0.08/0.31 ms awake 100%, excavator 0.01/0.36 ms awake 3%, dozer 0.01/0.05 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 130894, 23 machines 15508 B/s a link, walker 29.9/s 8099 B/s b0.pos, excavator 2.6/s 610 B/s b3.lv.x, delivered_pipe 6.6/s 609 B/s b0.lv.y, pipe_elbow_2 2.4/s 259 B/s b0.pos, pipe_sweep 2.4/s 254 B/s b0.lv.x, excavator_own_bucket 2.6/s 234 B/s b0.lv.y, 17 at the heartbeat 5444 B/s
+audio cost: 12171 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.43/0.83/1.12 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 24 voices
+gpu cost: 12171 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.36/2.61, post_ms 0.11/0.33, ui_ms 0.01/0.01, all_ms 1.61/2.87
+walker: tops out at (85.53, 31.99, 21.88), the lip 0.50 m ahead and 1.19 m up on a 79 degree face, rising 1.32 m in 1.60 s
+walker: tops out at (100.29, 30.52, 13.63), the lip 0.50 m ahead and 1.19 m up on a 79 degree face, rising 1.32 m in 1.60 s
+walker: tops out at (92.11, 30.92, 25.58), the lip 0.35 m ahead and 1.19 m up on a 83 degree face, rising 1.40 m in 1.60 s
+clock: 2026-12-19 11:58:54 -0700
+tick cost: 3600 ticks, tick_ms 1.80/3.06/5.06, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.52/0.71, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.20/0.26, controls_ms 0.39/0.65, rocks_ms 0.00/0.00, physics_ms 0.13/0.60, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.13/1.57, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 0, fps 201.0, graphics ultra 100%, 2560x1440 px
+frame cost: 12061 frames, wall_ms 5.00/6.71/11.82, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 134494, walker 0.09/0.35 ms awake 100%, excavator 0.01/0.40 ms awake 3%, dozer 0.01/0.06 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 134494, 23 machines 16048 B/s a link, walker 30.0/s 8129 B/s b0.pos, delivered_pipe 11.5/s 1061 B/s b0.lv.y, excavator 2.7/s 641 B/s b3.lv.x, pipe_elbow_2 2.9/s 308 B/s b0.pos, excavator_own_bucket 2.8/s 249 B/s b0.lv.y, 18 at the heartbeat 5660 B/s
+audio cost: 12061 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.45/0.83/1.16 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 24 voices
+gpu cost: 12061 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.77/2.98, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 2.02/3.24
+tick 134610 stick hint: Press 5 for the grade sticks
+toast: Press 5 for the grade sticks
+ground probe (dump): block (12, 2) slot 44: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (dump): block (8, 8) slot 136: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (dump): block (5, 6) slot 101: surface at its centre mirror 30.000, direct 30.000 (0 of 1024 cells differ), gather 30.000 (0 differ), 0 in the air
+ground probe (dump): block (11, 3) slot 59: surface at its centre mirror 30.552, direct 30.552 (0 of 1024 cells differ), gather 30.552 (0 differ), 0 in the air
+ground probe (dump): the grid's first cells by thread: 0 of 4096 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
+mark: step groundProbe in 1.0 ms
+mark: step groundStamp in 0.0 ms
+state -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/state.txt
+mark: step state.txt in 7.3 ms
+mark: step history in 2.6 ms
+mark: step traces in 0.0 ms
+mark: step metrics in 0.6 ms
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/ground.overlay collects 21 block(s); 9 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+overlay: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/ground.overlay, 16 block(s) of a 512 by 512 cell map from (0, 0), 0.07 MB (0.50 MB raw)
+mark: ground.overlay holds 16 block(s) within 32 m of (100.4, 22.4)
+mark: step ground.overlay in 3.2 ms
+mark: grains.csv holds 0 grain(s) within 32 m of (100.4, 22.4)
+mark: step grains.csv in 0.3 ms
+mark: rocks.csv holds 0 rock(s) within 32 m of (100.4, 22.4)
+mark: step rocks.csv in 0.2 ms
+mark: ceilings.csv holds 1894 ceiled or covered cell(s) within 32 m of (100.4, 22.4)
+mark: step ceilings.csv in 7.3 ms
+mark: bodies.csv holds 0 level body(ies)
+mark: step bodies.csv in 0.2 ms
+mark: step sticks.toml in 0.0 ms
+mark: race.toml holds 0 gate(s)
+mark: step race.toml in 0.1 ms
+mark: step blackbox in 77.4 ms
+mark: step chains.txt in 0.0 ms
+mark: step runtime.txt in 18.6 ms
+mark: step settings in 1.8 ms
+mark: step home.txt in 5.5 ms
+mark: world files in 126 ms
+gpu adapter 0: NVIDIA GeForce RTX 4090, vendor 10de device 2684, dedicated 24138 MB, shared 76712 MB, outputs \\.\DISPLAY1 \\.\DISPLAY2, the game's device
+gpu memory: 1423 of 23370 MB on the card, 94 of 75944 MB shared
+gpu adapter 1: AMD Radeon(TM) Graphics, vendor 1002 device 13c0, dedicated 2021 MB, shared 76712 MB, no outputs
+gpu adapter 2: Microsoft Basic Render Driver, vendor 1414 device 008c, dedicated 0 MB, shared 76712 MB, no outputs, software
+gpu display \\.\DISPLAY1: NVIDIA GeForce RTX 4090, 2560x1440 at 0,0, 270 Hz, primary, the window's
+gpu display \\.\DISPLAY2: NVIDIA GeForce RTX 4090, 1920x1080 at -1920,0, 60 Hz
+mark tick 136440 -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440
+toast: debug dump -> mark_1188437-20261219-115926_t136440 ...
+shot tick 136440 chase -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/shot.jpg
+shot ui tick 136440 -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/shot_ui.jpg
+history -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/history.txt (15 machines, 18000 ticks)
+tick ms p50 1.88 p95 3.10 max 22.32 over 16319 ticks -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440/metrics.json
+mark: ticks.txt holds the last 3600 tick(s)
+mark: copies written in 269 ms
+mark: 4 earlier launch log(s) and 0 system report(s) from the last 24 hours
+mark: <home> written for the home folder in 8 file(s)
+debug dump done in 0.4 s -> C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/dumps/mark_1188437-20261219-115926_t136440.zip
+toast: debug dump done in 0.4 s -> mark_1188437-20261219-115926_t136440.zip
+clock: 2026-12-19 11:59:54 -0700
+tick cost: 3588 ticks, tick_ms 1.59/3.06/3.79, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.48/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.21/0.25, controls_ms 0.35/0.60, rocks_ms 0.00/0.00, physics_ms 0.07/0.58, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.13/1.60, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 0, fps 200.5, graphics ultra 100%, 2560x1440 px
+frame cost: 12029 frames, wall_ms 4.98/6.94/227.38, over 20 ms 1, 33 ms 1, 50 ms 1, 100 ms 1, 0 on the swapchain's watchdog
+machine cost: 3588 ticks to 138082, walker 0.08/0.34 ms awake 100%, dozer 0.01/0.05 ms awake 0%, excavator 0.01/0.41 ms awake 2%, 13 more 0.01 ms
+state sent: 3588 ticks to 138082, 23 machines 12045 B/s a link, walker 17.4/s 4714 B/s b0.pos, delivered_pipe 6.8/s 625 B/s b0.lv.y, excavator 2.4/s 556 B/s b3.lv.x, pipe_elbow_2 2.5/s 269 B/s b0.pos, excavator_own_bucket 2.4/s 215 B/s b0.lv.x, 18 at the heartbeat 5666 B/s
+audio cost: 12029 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.44/0.82/1.17 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 12029 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.68/2.65, post_ms 0.11/0.11, ui_ms 0.01/0.01, all_ms 1.90/2.95
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save collects 23 block(s); 9 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+save: set C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save aside as C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/backup\player-test.130-20261219-115955.save
+save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save at tick 138121, 23 machine(s), 0.10 MB of which 0.09 MB is ground
+save: 23 block(s) of ground, 23 redone, in 6 ms: stall 2.5 (objects 0.0, test 0.0, copy 2.2, state 0.3), redo 1.0, encode 0.0, pack 0.0, write 1.1, aside 1.6
+toast: saved
+clock: 2026-12-19 12:00:54 -0700
+tick cost: 3600 ticks, tick_ms 1.45/3.09/3.96, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.44/0.68, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.20/0.24, controls_ms 0.33/0.48, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.80, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 0, fps 201.7, graphics ultra 100%, 2560x1440 px
+frame cost: 12103 frames, wall_ms 4.99/6.96/13.31, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 141682, walker 0.07/0.37 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 14 more 0.02 ms
+state sent: 3600 ticks to 141682, 23 machines 7245 B/s a link, 23 at the heartbeat 7245 B/s
+audio cost: 12103 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.43/0.81/1.13 ms per 10 ms of sound over 5999 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 12103 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.74/2.67, post_ms 0.11/0.11, ui_ms 0.01/0.01, all_ms 1.94/2.94
+clock: 2026-12-19 12:01:54 -0700
+tick cost: 3600 ticks, tick_ms 1.47/3.09/3.63, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.45/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.21/0.25, controls_ms 0.33/0.49, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.76, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 0, fps 202.7, graphics ultra 100%, 2560x1440 px
+frame cost: 12163 frames, wall_ms 5.00/6.57/14.00, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 145282, walker 0.07/0.48 ms awake 100%, dozer 0.01/0.06 ms awake 0%, 14 more 0.02 ms
+state sent: 3600 ticks to 145282, 23 machines 7246 B/s a link, 23 at the heartbeat 7246 B/s
+audio cost: 12163 frames, wait 0.00/0.00/0.06 ms a frame, 0 over 2 ms, mix 0.42/0.70/1.05 ms per 10 ms of sound over 6001 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 12163 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.76/2.81, post_ms 0.11/0.11, ui_ms 0.01/0.01, all_ms 1.96/3.02
+tick 145410 stick hint: Press 5 for the grade sticks
+toast: Press 5 for the grade sticks
+clock: 2026-12-19 12:02:54 -0700
+tick cost: 3600 ticks, tick_ms 1.48/3.06/6.20, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.45/0.68, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.21/0.25, controls_ms 0.34/0.49, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.74, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.13, grains 0, fps 201.8, graphics ultra 100%, 2560x1440 px
+frame cost: 12106 frames, wall_ms 4.99/6.72/16.18, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 148882, walker 0.07/0.29 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 14 more 0.02 ms
+state sent: 3600 ticks to 148882, 23 machines 7246 B/s a link, 23 at the heartbeat 7246 B/s
+audio cost: 12106 frames, wait 0.00/0.00/0.07 ms a frame, 0 over 2 ms, mix 0.44/0.82/1.15 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 12106 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.74/2.75, post_ms 0.11/0.11, ui_ms 0.01/0.01, all_ms 1.93/2.97
+clock: 2026-12-19 12:03:54 -0700
+tick cost: 3599 ticks, tick_ms 1.48/3.14/3.96, snow_ms 0.00/0.00, props_ms 0.08/0.12, soil_ms 0.45/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.04, sync_ms 0.01/0.02, draws_ms 0.21/0.25, controls_ms 0.33/0.50, rocks_ms 0.00/0.00, physics_ms 0.06/0.08, chains_ms 0.00/0.00, grains_ms 0.00/0.00, ground_ms 0.12/1.80, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.12, grains 0, fps 203.5, graphics ultra 100%, 2560x1440 px
+frame cost: 12213 frames, wall_ms 4.98/6.53/43.09, over 20 ms 2, 33 ms 2, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3599 ticks to 152481, walker 0.07/0.36 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 14 more 0.02 ms
+state sent: 3599 ticks to 152481, 23 machines 7273 B/s a link, walker 2.1/s 561 B/s b3.av.x, 22 at the heartbeat 6712 B/s
+audio cost: 12213 frames, wait 0.00/0.00/0.09 ms a frame, 0 over 2 ms, mix 0.44/0.82/1.19 ms per 10 ms of sound over 6000 callbacks, gave way 0.03 ms at most, 24 voices
+gpu cost: 12213 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.00, shadow_ms 0.07/0.08, mirrors_ms 0.00/0.00, scene_ms 1.73/2.72, post_ms 0.11/0.11, ui_ms 0.01/0.01, all_ms 1.92/2.94
+walker stowed at tick 154350, 1 player(s)
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.0 m, contours every 0.5 m, 23 ms, shows road grass contour index
+clock: 2026-12-19 12:04:54 -0700
+tick cost: 3600 ticks, tick_ms 2.08/3.33/12.29, snow_ms 0.00/0.00, props_ms 0.09/0.12, soil_ms 0.57/0.71, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.03/0.05, sync_ms 0.02/0.09, draws_ms 0.27/0.42, controls_ms 0.49/0.90, rocks_ms 0.00/0.00, physics_ms 0.09/0.21, chains_ms 0.00/0.00, grains_ms 0.00/0.37, ground_ms 0.15/1.37, gpu_wait_ms 0.00/0.03, other_ms 0.10/0.13, grains 72, fps 192.5, graphics ultra 100%, 2560x1440 px
+frame cost: 11548 frames, wall_ms 5.01/8.63/41.00, over 20 ms 3, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3601 ticks to 156081, excavator 0.13/0.74 ms awake 48%, dozer 0.01/0.06 ms awake 0%, 13 more 0.02 ms
+state sent: 3600 ticks to 156081, 23 machines 11244 B/s a link, excavator 11.3/s 2663 B/s b3.pos, walker 5.1/s 1372 B/s b3.av.x, excavator_own_bucket 11.2/s 1008 B/s b0.pos, delivered_pipe 3.3/s 305 B/s b0.lv.y, pipe_elbow_2 2.2/s 236 B/s b0.pos, 18 at the heartbeat 5660 B/s
+audio cost: 11548 frames, wait 0.00/0.00/0.28 ms a frame, 0 over 2 ms, mix 0.50/0.82/1.26 ms per 10 ms of sound over 6000 callbacks, gave way 0.25 ms at most, 24 voices
+gpu cost: 11548 frames, ground_ms 0.00/0.15, grains_ms 0.00/0.85, shadow_ms 0.08/0.12, mirrors_ms 0.00/0.08, scene_ms 1.66/2.64, post_ms 0.11/0.11, ui_ms 0.01/0.07, all_ms 2.03/3.26
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save collects 24 block(s); 11 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save at tick 156121, 23 machine(s), 0.11 MB of which 0.10 MB is ground
+save: 24 block(s) of ground, 14 redone, in 5 ms: stall 2.4 (objects 0.0, test 0.0, copy 2.1, state 0.3), redo 0.9, encode 0.0, pack 0.0, write 1.3
+toast: saved
+ground: slabs are switched off; a slab's runs come down onto the level below
+clock: 2026-12-19 12:05:54 -0700
+tick cost: 3600 ticks, tick_ms 3.26/4.44/31.74, snow_ms 0.00/0.00, props_ms 0.09/0.12, soil_ms 0.59/0.69, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.15/0.24, sync_ms 0.07/0.12, draws_ms 0.39/0.44, controls_ms 0.63/0.94, rocks_ms 0.00/0.00, physics_ms 0.16/0.28, chains_ms 0.00/0.00, grains_ms 0.75/1.55, ground_ms 0.15/1.00, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.12, grains 4069, fps 188.2, graphics ultra 100%, 2560x1440 px
+frame cost: 11295 frames, wall_ms 5.02/8.82/36.75, over 20 ms 2, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 159681, excavator 0.29/28.91 ms awake 100%, dozer 0.01/0.06 ms awake 0%, 13 more 0.02 ms
+state sent: 3600 ticks to 159681, 23 machines 16641 B/s a link, excavator 30.0/s 6857 B/s b3.pos, excavator_own_bucket 32.0/s 2880 B/s b0.pos, walker 3.1/s 845 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 11295 frames, wait 0.00/0.00/0.09 ms a frame, 0 over 2 ms, mix 0.63/0.86/1.37 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 11295 frames, ground_ms 0.00/0.17, grains_ms 0.00/2.02, shadow_ms 0.12/0.12, mirrors_ms 0.08/0.08, scene_ms 1.27/2.12, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 1.94/4.24
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.0 m, contours every 0.5 m, 23 ms, shows road grass contour index
+clock: 2026-12-19 12:06:54 -0700
+tick cost: 3601 ticks, tick_ms 3.23/4.47/7.69, snow_ms 0.00/0.00, props_ms 0.09/0.10, soil_ms 0.58/0.65, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.19/0.30, sync_ms 0.07/0.12, draws_ms 0.38/0.42, controls_ms 0.56/0.94, rocks_ms 0.00/0.00, physics_ms 0.16/0.28, chains_ms 0.00/0.00, grains_ms 0.74/1.55, ground_ms 0.14/1.09, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.12, grains 2991, fps 188.5, graphics ultra 100%, 2560x1440 px
+frame cost: 11310 frames, wall_ms 5.03/8.76/25.06, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 163282, excavator 0.25/0.47 ms awake 100%, dozer 0.01/0.05 ms awake 0%, 13 more 0.01 ms
+state sent: 3601 ticks to 163282, 23 machines 16403 B/s a link, excavator 28.8/s 6858 B/s b3.pos, excavator_own_bucket 30.7/s 2762 B/s b0.pos, walker 2.7/s 722 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 11310 frames, wait 0.00/0.00/0.09 ms a frame, 0 over 2 ms, mix 0.63/0.97/1.35 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 11310 frames, ground_ms 0.00/0.17, grains_ms 0.00/2.03, shadow_ms 0.12/0.13, mirrors_ms 0.08/0.08, scene_ms 1.28/2.13, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 1.95/4.28
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.0 m, contours every 0.5 m, 23 ms, shows road grass contour index
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.0 m, contours every 0.5 m, 23 ms, shows road grass contour index
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.0 m, contours every 0.5 m, 23 ms, shows road grass contour index
+clock: 2026-12-19 12:07:54 -0700
+tick cost: 3600 ticks, tick_ms 3.44/4.61/26.71, snow_ms 0.00/0.00, props_ms 0.08/0.10, soil_ms 0.57/0.66, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.16/0.49, sync_ms 0.05/0.12, draws_ms 0.38/0.42, controls_ms 0.54/0.88, rocks_ms 0.00/0.00, physics_ms 0.13/0.27, chains_ms 0.00/0.00, grains_ms 1.15/1.84, ground_ms 0.14/1.09, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.11, grains 4351, fps 186.0, graphics ultra 100%, 2560x1440 px
+frame cost: 11160 frames, wall_ms 5.01/9.04/34.87, over 20 ms 4, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 166882, excavator 0.24/23.02 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 166882, 23 machines 12669 B/s a link, excavator 18.4/s 4370 B/s b3.pos, excavator_own_bucket 18.4/s 1652 B/s b0.pos, walker 2.2/s 587 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 11160 frames, wait 0.00/0.00/0.10 ms a frame, 0 over 2 ms, mix 0.62/0.94/1.32 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 11160 frames, ground_ms 0.00/0.17, grains_ms 0.00/1.97, shadow_ms 0.12/0.13, mirrors_ms 0.08/0.08, scene_ms 1.30/2.32, post_ms 0.11/0.11, ui_ms 0.01/0.09, all_ms 1.96/4.49
+clock: 2026-12-19 12:08:54 -0700
+tick cost: 3600 ticks, tick_ms 3.51/4.88/7.09, snow_ms 0.00/0.00, props_ms 0.08/0.10, soil_ms 0.58/0.68, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.38/0.71, sync_ms 0.07/0.16, draws_ms 0.38/0.42, controls_ms 0.53/0.92, rocks_ms 0.00/0.00, physics_ms 0.15/0.29, chains_ms 0.00/0.00, grains_ms 0.99/1.80, ground_ms 0.14/1.13, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.12, grains 5506, fps 186.0, graphics ultra 100%, 2560x1440 px
+frame cost: 11158 frames, wall_ms 5.01/9.05/13.50, over 20 ms 0, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 170482, excavator 0.22/0.56 ms awake 100%, dozer 0.01/0.05 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 170482, 23 machines 13510 B/s a link, excavator 19.7/s 4674 B/s b3.pos, excavator_own_bucket 20.9/s 1882 B/s b0.pos, walker 3.3/s 894 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 11158 frames, wait 0.00/0.00/0.10 ms a frame, 0 over 2 ms, mix 0.63/1.01/1.36 ms per 10 ms of sound over 6000 callbacks, gave way 0.00 ms at most, 24 voices
+gpu cost: 11158 frames, ground_ms 0.00/0.17, grains_ms 0.00/1.94, shadow_ms 0.12/0.13, mirrors_ms 0.08/0.08, scene_ms 1.29/2.30, post_ms 0.11/0.11, ui_ms 0.01/0.09, all_ms 1.94/4.53
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.6 m, contours every 0.5 m, 24 ms, shows road grass contour index
+settings: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/settings.machine.toml: 1600 x 1000, fullscreen, volume 0.279, ambience 1.000, music 0.186, mouse 0.863, invert_look false, invert_look_stick false
+clock: 2026-12-19 12:09:54 -0700
+tick cost: 3600 ticks, tick_ms 3.66/5.13/9.52, snow_ms 0.00/0.00, props_ms 0.09/0.11, soil_ms 0.61/0.70, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.42/1.03, sync_ms 0.09/0.17, draws_ms 0.38/0.43, controls_ms 0.54/0.90, rocks_ms 0.00/0.00, physics_ms 0.17/0.28, chains_ms 0.00/0.00, grains_ms 0.86/1.88, ground_ms 0.15/0.90, gpu_wait_ms 0.00/0.01, other_ms 0.10/0.12, grains 7439, fps 181.5, graphics ultra 100%, 2560x1440 px
+frame cost: 10893 frames, wall_ms 5.03/9.37/26.52, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 174082, excavator 0.21/1.33 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 174082, 23 machines 15956 B/s a link, excavator 27.9/s 6648 B/s b3.pos, excavator_own_bucket 29.8/s 2679 B/s b0.pos, walker 2.1/s 569 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 10893 frames, wait 0.00/0.01/0.10 ms a frame, 0 over 2 ms, mix 0.62/0.86/1.33 ms per 10 ms of sound over 6000 callbacks, gave way 0.03 ms at most, 24 voices
+gpu cost: 10893 frames, ground_ms 0.00/0.17, grains_ms 0.00/2.15, shadow_ms 0.12/0.13, mirrors_ms 0.08/0.08, scene_ms 1.30/2.33, post_ms 0.11/0.12, ui_ms 0.01/0.05, all_ms 1.90/4.68
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save collects 30 block(s); 17 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save at tick 174121, 23 machine(s), 0.14 MB of which 0.12 MB is ground
+save: 30 block(s) of ground, 16 redone, in 5 ms: stall 2.6 (objects 0.0, test 0.0, copy 2.3, state 0.3), redo 0.8, encode 0.0, pack 0.0, write 1.3
+toast: saved
+clock: 2026-12-19 12:10:54 -0700
+tick cost: 3600 ticks, tick_ms 3.50/5.11/25.22, snow_ms 0.00/0.00, props_ms 0.08/0.11, soil_ms 0.61/0.70, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.52/1.20, sync_ms 0.09/0.16, draws_ms 0.38/0.42, controls_ms 0.52/0.84, rocks_ms 0.00/0.00, physics_ms 0.15/0.26, chains_ms 0.00/0.00, grains_ms 0.67/1.47, ground_ms 0.14/1.02, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 6566, fps 185.4, graphics ultra 100%, 2560x1440 px
+frame cost: 11123 frames, wall_ms 5.03/8.77/26.01, over 20 ms 1, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 177682, excavator 0.21/21.52 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 177682, 23 machines 16398 B/s a link, excavator 28.4/s 6754 B/s b3.pos, excavator_own_bucket 29.7/s 2676 B/s b0.pos, walker 3.4/s 908 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 11123 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.57/0.90/1.55 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 11123 frames, ground_ms 0.00/0.17, grains_ms 0.00/1.93, shadow_ms 0.11/0.12, mirrors_ms 0.08/0.09, scene_ms 1.36/2.34, post_ms 0.11/0.12, ui_ms 0.01/0.01, all_ms 1.91/4.49
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.6 m, contours every 0.5 m, 23 ms, shows road grass contour index
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.6 m, contours every 0.5 m, 22 ms, shows road grass contour index
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.6 m, contours every 0.5 m, 23 ms, shows road grass contour index
+clock: 2026-12-19 12:11:54 -0700
+tick cost: 3600 ticks, tick_ms 2.52/3.80/5.18, snow_ms 0.00/0.00, props_ms 0.08/0.10, soil_ms 0.58/0.66, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.06/0.09, sync_ms 0.03/0.07, draws_ms 0.38/0.41, controls_ms 0.46/0.72, rocks_ms 0.00/0.00, physics_ms 0.13/0.16, chains_ms 0.00/0.00, grains_ms 0.33/1.19, ground_ms 0.14/1.17, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.11, grains 197, fps 193.7, graphics ultra 100%, 2560x1440 px
+frame cost: 11623 frames, wall_ms 5.01/8.51/29.58, over 20 ms 3, 33 ms 0, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3601 ticks to 181282, excavator 0.18/0.70 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 13 more 0.01 ms
+state sent: 3600 ticks to 181282, 23 machines 13005 B/s a link, excavator 18.8/s 4468 B/s b3.pos, excavator_own_bucket 18.8/s 1690 B/s b0.pos, walker 2.9/s 786 B/s b3.av.x, 20 at the heartbeat 6060 B/s
+audio cost: 11623 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.51/0.93/1.33 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 11623 frames, ground_ms 0.00/0.17, grains_ms 0.00/1.53, shadow_ms 0.12/0.12, mirrors_ms 0.06/0.07, scene_ms 1.71/2.31, post_ms 0.11/0.12, ui_ms 0.01/0.05, all_ms 2.28/3.73
+season: summer turns wet at tick 182994 for 14968 tick(s), rain 10.0 mm/h, snow 0.00 m/h
+clock: 2026-12-19 12:12:54 -0700
+tick cost: 3600 ticks, tick_ms 2.36/3.45/9.78, snow_ms 0.00/0.00, props_ms 0.09/0.12, soil_ms 0.59/0.74, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.06/0.09, sync_ms 0.03/0.04, draws_ms 0.39/0.47, controls_ms 0.47/0.64, rocks_ms 0.00/0.00, physics_ms 0.11/0.13, chains_ms 0.00/0.00, grains_ms 0.32/0.43, ground_ms 0.14/1.06, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.13, grains 112, fps 190.2, graphics ultra 100%, 2560x1440 px
+frame cost: 11412 frames, wall_ms 5.04/8.37/35.17, over 20 ms 1, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 184882, excavator 0.19/2.15 ms awake 100%, dozer 0.01/0.05 ms awake 0%, 13 more 0.02 ms
+state sent: 3600 ticks to 184882, 23 machines 11760 B/s a link, walker 9.5/s 2565 B/s a12, excavator 9.5/s 2234 B/s a12, excavator_own_bucket 10.0/s 900 B/s a15, 20 at the heartbeat 6060 B/s
+audio cost: 11412 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.53/0.93/1.21 ms per 10 ms of sound over 6000 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 11412 frames, ground_ms 0.00/0.17, grains_ms 0.00/0.58, shadow_ms 0.12/0.12, mirrors_ms 0.06/0.07, scene_ms 1.73/2.43, post_ms 0.11/0.33, ui_ms 0.01/0.01, all_ms 2.45/3.36
+clock: 2026-12-19 12:13:54 -0700
+tick cost: 3600 ticks, tick_ms 2.37/3.27/5.05, snow_ms 0.00/0.00, props_ms 0.09/0.11, soil_ms 0.59/0.71, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.06/0.08, sync_ms 0.03/0.03, draws_ms 0.39/0.44, controls_ms 0.47/0.62, rocks_ms 0.00/0.00, physics_ms 0.11/0.13, chains_ms 0.00/0.00, grains_ms 0.32/0.39, ground_ms 0.14/1.03, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 112, fps 189.8, graphics ultra 100%, 2560x1440 px
+frame cost: 11388 frames, wall_ms 5.05/8.16/40.88, over 20 ms 1, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 3600 ticks to 188482, excavator 0.18/0.69 ms awake 100%, dozer 0.01/0.05 ms awake 0%, 13 more 0.02 ms
+state sent: 3600 ticks to 188482, 23 machines 7254 B/s a link, 23 at the heartbeat 7254 B/s
+audio cost: 11388 frames, wait 0.00/0.00/0.11 ms a frame, 0 over 2 ms, mix 0.53/0.86/1.36 ms per 10 ms of sound over 6000 callbacks, gave way 0.08 ms at most, 24 voices
+gpu cost: 11388 frames, ground_ms 0.00/0.17, grains_ms 0.00/0.58, shadow_ms 0.12/0.12, mirrors_ms 0.06/0.07, scene_ms 1.73/2.48, post_ms 0.11/0.34, ui_ms 0.01/0.01, all_ms 2.46/3.36
+site map: 761 x 761 px, 0.17 m a pixel, relief 9.6 m, contours every 0.5 m, 22 ms, shows road grass contour index
+leave: Leave site on the esc menu's ARE YOU SURE? at tick 190840
+clock: 2026-12-19 12:14:33 -0700
+tick cost: 2358 ticks, tick_ms 2.35/3.33/6.00, snow_ms 0.00/0.00, props_ms 0.09/0.11, soil_ms 0.59/0.66, water_ms 0.00/0.00, sheet_ms 0.00/0.00, harvest_ms 0.06/0.08, sync_ms 0.03/0.03, draws_ms 0.38/0.43, controls_ms 0.46/0.61, rocks_ms 0.00/0.00, physics_ms 0.11/0.14, chains_ms 0.00/0.00, grains_ms 0.32/0.48, ground_ms 0.14/1.05, gpu_wait_ms 0.00/0.02, other_ms 0.10/0.12, grains 112, fps 191.0, graphics ultra 100%, 2560x1440 px
+frame cost: 7506 frames, wall_ms 5.03/7.99/42.19, over 20 ms 3, 33 ms 1, 50 ms 0, 100 ms 0, 0 on the swapchain's watchdog
+machine cost: 2357 ticks to 190840, excavator 0.18/0.45 ms awake 100%, dozer 0.01/0.03 ms awake 0%, 13 more 0.02 ms
+state sent: 2358 ticks to 190840, 23 machines 7501 B/s a link, excavator 2.8/s 675 B/s a5, walker 2.1/s 565 B/s b3.av.x, excavator_own_bucket 2.4/s 213 B/s b0.pos, 20 at the heartbeat 6048 B/s
+audio cost: 7506 frames, wait 0.00/0.00/0.08 ms a frame, 0 over 2 ms, mix 0.52/0.89/1.20 ms per 10 ms of sound over 3928 callbacks, gave way 0.01 ms at most, 24 voices
+gpu cost: 7506 frames, ground_ms 0.00/0.18, grains_ms 0.00/0.59, shadow_ms 0.12/0.12, mirrors_ms 0.06/0.07, scene_ms 1.74/2.52, post_ms 0.11/0.33, ui_ms 0.01/0.05, all_ms 2.45/3.33
+overlay: C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save collects 30 block(s); 256 block(s) carried the changed bit; the records carry 0.000000 m3 of water
+save: wrote C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/saves/player-test.130.save at tick 190840, 23 machine(s), 0.14 MB of which 0.13 MB is ground
+save: 30 block(s) of ground, 256 redone, in 5 ms: stall 2.4 (objects 0.0, test 0.0, copy 2.1, state 0.3), redo 1.7, encode 0.0, pack 0.0, write 1.1
+net: left the session, 0.00 s to send what was queued
+steam: left lobby 109775243734413797
 workshop item 3855973040: the author's update waits, a save stands on C:\Users\timd6\AppData\Roaming\Dirt Town\1188437/workshop\3855973040\sawtooth_basin.toml
 main menu
 1 row(s) from C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml's recipe
 recipe: C:/Program Files (x86)/Steam/steamapps/common/Dirt Town/data/ui/start.toml lays 3 feature(s) of a row's kind as [[feature]]; read as recipe rows
 edits: 4 op(s) in the log, built into the blocks; 0 spawn op(s) resolved before the build
 recipe: 7 features, images 0 ms
-map floor: -17.91 m, from under the recipe's lowest bedrock in 2.9 ms
+map floor: -17.91 m, from under the recipe's lowest bedrock in 2.3 ms
 stand mask: 129 x 129 texels at 1 m, spacing 7.3 seed 5, 3 ms
 recipe: prepared 0 roads over 0 blocks in 6 ms
-cells: bare 22 ms, 4 op(s) replayed in 7 ms
+cells: bare 19 ms, 4 op(s) replayed in 8 ms
 rocks: feature:3 throws 141 rocks over 256 blocks in 2 ms
 ground probe (init): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
 ground probe (init): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
 ground probe (init): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
-rest hold: 0 seed cells of 262144 in 6 ms
+rest hold: 0 seed cells of 262144 in 5 ms
 ground probe (start): block (8, 8) slot 136: surface at its centre mirror 5.058, direct 5.058 (0 of 1024 cells differ), gather 5.058 (0 differ), 0 in the air
 ground probe (start): block (0, 0) slot 0: surface at its centre mirror 5.959, direct 5.959 (0 of 1024 cells differ), gather 5.959 (0 differ), 0 in the air
 ground probe (start): the grid's first cells by thread: 0 of 2048 differ; the kernel's uniforms match: nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16 against the CPU's nx 512 editCount 0 cellSize 0.250 blockCells 32 blocksX 16
 physics: 15 Jolt workers
 trees: planted 137 over 16 by 16 blocks in 1 ms, 4 us a block
-walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/truck.walk.toml, 94 hulls on 1 bodies in 14.6 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/hauler.walk.toml, 463 hulls on 3 bodies in 53.8 ms
+walk surface: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/machines/hauler.walk.toml without its tailgate, 434 hulls on 3 bodies in 53.3 ms
 drill: kept off the body by 1323 hull points (`drillClear`)
 avatar: the figure's Wall_Climb_Finish arms mended: upper arms turned back up to 99 and 130 degrees, hands put back on 0 and 0 frames
 avatar: the figure's top-out climbs 1.19 m and its dyno 0.76 m
@@ -555,11 +798,11 @@ avatar: the figure's climbing body reaches Free_Climb_Up 0.40 at 90 deg, Climb_W
 avatar: avatar/bare_body.skin in summer, with 6 of 6 garments and 3 outfit(s)
 avatar: avatar/bare_body.skin in winter, with 6 of 6 garments and 3 outfit(s)
 sheet rows: 16 x 16 blocks, 4 ms
-site 'start' loaded in 413 ms: cells 30, tiles 31, trees 1, objects 0, far 0, the rest 350
-found: truck at tick 0
-backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the truck and 60 ticks run in 499 ms, 1 loading frame(s) drawn, 372 ms the longest without one
-main menu: 18 site row(s) read in 142.0 ms
-skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 40 ms
+site 'start' loaded in 485 ms: cells 28, tiles 31, trees 1, objects 0, far 0, the rest 424
+found: hauler at tick 0
+backdrop: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/ui/start.toml built with the hauler and 60 ticks run in 611 ms, 1 loading frame(s) drawn, 445 ms the longest without one
+main menu: 18 site row(s) read in 146.8 ms
+skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/bare_body.png, 2048 x 2048 px, 41 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/hair.png, 1024 x 1024 px, 9 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/goggles.png, 1024 x 1024 px, 10 ms
 skin: C:\Program Files (x86)\Steam\steamapps\common\Dirt Town/data/avatar/boots.png, 1024 x 1024 px, 12 ms

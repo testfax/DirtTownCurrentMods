@@ -1,5 +1,5 @@
 name = "DirtTownPipeCouplings"
-version = "0.6.0"
+version = "0.6.5"
 loader = "4.0"
 events = ["tick","frame"]
 game = ["any"]
@@ -33,3 +33,143 @@ help = "Rotate fitting preview by +1 degree. Hold to keep turning."
 name = "preview"
 default = "Alt+P"
 help = "Show or hide the proposed fitting position without moving either pipe."
+
+[[setting]]
+name = "alignment_degrees"
+default = "15"
+help = "Maximum starting angle between two straight pipes in 3D. Both coupling keys snap the moving pipe into line. Fittings can start at any angle. Whole numbers 1 to 30. Default 15. Host or solo."
+
+[[setting]]
+name = "join_range_mm"
+default = "2000"
+help = "Maximum distance between the two openings before snapping. 2000 mm is 2 metres. This does not change the final seal. Whole numbers 100 to 2000. Default 2000. Host or solo."
+
+[[setting]]
+name = "player_range_mm"
+default = "4000"
+help = "On foot, stand this close to the socket. Horizontal distance and vertical distance are checked separately. Whole numbers 500 to 4000. Default 4000. Host or solo."
+
+[[setting]]
+name = "support_mm"
+default = "100"
+help = "Maximum gap between the underside and the terrain at one point for ground support. A grounded or dirt-locked anchor can hold an airborne piece. Whole numbers 10 to 500. Default 100. Host or solo."
+
+[[setting]]
+name = "ground_overlap_mm"
+default = "100"
+help = "Maximum depth the moving piece can sink into terrain at the proposed position. Applies only to the moving side. Lower this for a stricter fit. Whole numbers 0 to 500. Default 100. Host or solo."
+
+[[setting]]
+name = "disconnect_gap_mm"
+default = "100"
+help = "Target distance between the openings after release. Only a movable piece can slide away. Dirt-locked pieces stay put. Whole numbers 10 to 200. Default 100. Host or solo."
+
+[[setting]]
+name = "final_angle_mdeg"
+default = "500"
+help = "Largest remaining angle after snapping, in thousandths of a degree. 500 means 0.5 degrees. Tightening this can cause more failed joints. Whole numbers 100 to 500. Default 500. Host or solo."
+
+[[setting]]
+name = "final_gap_mm"
+default = "10"
+help = "Maximum space along the pipe axis after snapping. Lower values require the openings to meet more closely. Whole numbers 1 to 10. Default 10. Host or solo."
+
+[[setting]]
+name = "opening_clearance_mm"
+default = "80"
+help = "Keep chains and claw jaws this far from each side of the opening plane inside the rim. Applies at the original and proposed openings. Whole numbers 20 to 200. Default 80. Host or solo."
+
+[[setting]]
+name = "grip_gap_mm"
+default = "40"
+help = "Maximum space between the claw jaw and the pipe surface that still counts as contact. Allows for corrugations. Whole numbers 5 to 80. Default 40. Host or solo."
+
+[[setting]]
+name = "grip_radius_percent"
+default = "82"
+help = "Minimum distance of each jaw from the centre as a percent of pipe radius. Prevents deeply intersecting jaws from counting as a grip. Whole numbers 70 to 95. Default 82. Host or solo."
+
+[[setting]]
+name = "grip_angle_degrees"
+default = "120"
+help = "Minimum separation of the two jaw contacts around the barrel. Higher values require a more evenly opposed grip. Whole numbers 90 to 170. Default 120. Host or solo."
+
+[[setting]]
+name = "grip_span_mm"
+default = "1500"
+help = "Maximum distance between the two grip points along the pipe, measured in 3D. Prevents two unrelated contacts from supporting a piece. Whole numbers 100 to 3000. Default 1500. Host or solo."
+
+[[setting]]
+name = "preview_movement_mm"
+default = "50"
+help = "Maximum movement for a multiplayer preview or a small correction when a chain wakes a coupled piece. Larger changes need a new check. Whole numbers 5 to 100. Default 50. Host or solo."
+
+[[setting]]
+name = "preview_rotation_mdeg"
+default = "1000"
+help = "Maximum rotation per checked axis for preview validation and chain wake corrections, in thousandths of a degree. 1000 means 1 degree. Whole numbers 100 to 2000. Default 1000. Host or solo."
+
+[[setting]]
+name = "bore_difference_um"
+default = "1000"
+help = "Bore difference must be less than this many micrometres when a fitting is involved. 1000 micrometres equals 1 mm. Whole numbers 100 to 1000. Default 1000. Host or solo."
+
+[[setting]]
+name = "pipe_overlap_mm"
+default = "15"
+help = "Surface tolerance between the moving pipe and nearby pipes at the new position. Allows for ribbed surfaces. Whole numbers 0 to 50. Default 15. Host or solo."
+
+[[setting]]
+name = "opening_margin_mm"
+default = "40"
+help = "Extra radius outside the rim checked for a chain or claw. A larger value requires more space beside the opening. Whole numbers 0 to 150. Default 40. Host or solo."
+
+[[setting]]
+name = "center_chain_axial_mm"
+default = "20"
+help = "How far the lifting point on a straight pipe can be from the middle along its length to support it in air. Whole numbers 1 to 100. Default 20. Host or solo."
+
+[[setting]]
+name = "center_chain_radial_mm"
+default = "25"
+help = "Maximum distance inside or outside the barrel surface for a centre chain to count on a straight pipe. Whole numbers 1 to 100. Default 25. Host or solo."
+
+[[setting]]
+name = "fitting_eye_mm"
+default = "20"
+help = "A supporting chain on a fitting must attach within this distance of one of its four body lifting points. Whole numbers 1 to 100. Default 20. Host or solo."
+
+[[setting]]
+name = "release_movement_mm"
+default = "25"
+help = "Maximum position change on each axis between checking and opening the gap. If exceeded, detach in place. Whole numbers 1 to 100. Default 25. Host or solo."
+
+[[setting]]
+name = "settle_movement_mm"
+default = "10"
+help = "Allowed movement of the checked fitting port during settling. While chained, test separation at the joint so a moving pair can stay together. Whole numbers 1 to 10. Default 10. Host or solo."
+
+[[setting]]
+name = "water_readings"
+default = "3"
+help = "Consecutive matching readings before accepting a water check where the game can measure flow. The full opening requirement stays in effect. Whole numbers 2 to 10. Default 3. Host or solo."
+
+[[setting]]
+name = "editor_wait_ticks"
+default = "360"
+help = "Maximum simulation ticks to wait for editor-marked joints to settle when starting a map. Loose ends remain loose after the timeout. Whole numbers 30 to 3600. Default 360. Host or solo."
+
+[[setting]]
+name = "pose_tolerance_milli"
+default = "1"
+help = "Final recheck of a previously approved pose. Combined position and axis error in thousandths, separate from preview movement. Whole numbers 1 to 5. Default 1. Host or solo."
+
+[[setting]]
+name = "editor_link_range_mm"
+default = "200"
+help = "Maximum distance for the editor to recognize a previously marked pair of ends. New joints use join_range_mm. Whole numbers 10 to 200. Default 200. Host or solo."
+
+[[setting]]
+name = "final_offset_mm"
+default = "10"
+help = "Maximum sideways displacement between the centres of the openings after snapping. Independent of the gap along the pipe. Whole numbers 1 to 10. Default 10. Host or solo."

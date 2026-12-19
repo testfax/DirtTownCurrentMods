@@ -1,0 +1,146 @@
+# Autopilot route network 0.4
+# node x y z | link from to [r = driven backwards, s = single lane] | station node type tonnes seconds spread_m spread_kmh name | pass node hold_m
+node 70.42 30.80 78.05
+node 69.23 30.80 81.92
+node 68.44 30.80 85.92
+node 68.61 30.80 89.99
+node 69.76 30.80 93.86
+node 71.92 30.80 97.37
+node 74.91 30.80 100.05
+node 78.63 30.80 101.71
+node 82.62 30.80 102.06
+node 86.61 30.80 101.02
+node 90.01 30.80 98.75
+node 92.48 30.80 95.52
+node 93.78 30.80 91.68
+node 94.07 30.80 87.55
+node 93.81 30.80 83.45
+node 93.41 30.80 79.43
+node 92.96 30.80 75.33
+node 92.51 30.83 71.34
+node 92.06 30.88 67.29
+node 91.59 30.95 63.20
+node 91.11 31.02 59.06
+node 90.63 31.09 55.06
+node 90.14 31.20 51.04
+node 89.65 31.38 47.00
+node 89.17 31.71 42.99
+node 88.60 32.15 38.87
+node 87.72 32.62 34.90
+node 86.27 32.91 31.00
+node 84.05 32.79 27.61
+node 80.84 32.50 25.11
+node 76.87 32.34 23.99
+node 72.86 32.29 24.36
+node 69.25 32.32 26.16
+node 66.46 32.33 29.12
+node 64.42 32.12 32.68
+node 62.65 31.67 36.33
+node 60.92 31.22 39.97
+node 59.21 30.92 43.76
+node 57.74 30.82 47.56
+node 56.43 30.80 51.46
+node 55.16 30.80 55.38
+node 54.04 30.80 59.33
+node 53.09 30.80 63.30
+node 53.57 30.80 65.58
+node 54.66 30.80 67.25
+node 56.90 30.80 69.21
+node 58.96 30.80 69.96
+node 62.96 30.80 73.66 10
+link 0 1
+link 1 0
+link 1 2
+link 2 1
+link 2 3
+link 3 2
+link 3 4
+link 4 3
+link 4 5
+link 5 4
+link 5 6
+link 6 5
+link 6 7
+link 7 6
+link 7 8
+link 8 7
+link 8 9
+link 9 8
+link 9 10
+link 10 9
+link 10 11
+link 11 10
+link 11 12
+link 12 11
+link 12 13
+link 13 12
+link 13 14
+link 14 13
+link 14 15
+link 15 14
+link 15 16
+link 16 15
+link 16 17
+link 17 16
+link 17 18
+link 18 17
+link 18 19
+link 19 18
+link 19 20
+link 20 19
+link 20 21
+link 21 20
+link 21 22
+link 22 21
+link 22 23
+link 23 22
+link 23 24
+link 24 23
+link 24 25
+link 25 24
+link 25 26
+link 26 25
+link 26 27
+link 27 26
+link 27 28
+link 28 27
+link 28 29
+link 29 28
+link 29 30
+link 30 29
+link 30 31
+link 31 30
+link 31 32
+link 32 31
+link 32 33
+link 33 32
+link 33 34
+link 34 33
+link 34 35
+link 35 34
+link 35 36
+link 36 35
+link 36 37
+link 37 36
+link 37 38
+link 38 37
+link 38 39
+link 39 38
+link 39 40
+link 40 39
+link 40 41
+link 41 40
+link 41 42
+link 42 41
+link 42 43
+link 43 42
+link 43 44
+link 44 43
+link 44 45
+link 45 44
+link 45 46
+link 46 45
+link 46 47
+link 47 46
+link 47 0
+station2 47 0 0.00 20.0 20.0 2.50 0 Stop 1

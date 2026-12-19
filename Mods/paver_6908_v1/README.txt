@@ -1,4 +1,4 @@
-PAVER 6908 V2.3
+PAVER 6908 V2.4
 Toolitek
 
 Requirements
@@ -13,7 +13,7 @@ Installation
 1. Close Dirt Town. Install Dirt Town Mod Loader 4.0.5 according to its
    instructions (version.dll next to dirttown.exe).
 2. Keep only one PAVER 6908 package in the game's mods folder.
-   Place PAVER_6908_V2.3.zip there without extracting it.
+   Place PAVER_6908_V2.4.zip there without extracting it.
 3. Restart Dirt Town.
    Keep the machine and asphalt plugin together.
 

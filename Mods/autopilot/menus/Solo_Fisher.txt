@@ -1,0 +1,4 @@
+# AutoDump: the Drive tab's last choices per machine (mode, buckets, load, unload, dig, trucks at, dump at)
+m	hauler	0	2	-	-	-	-	-
+m	hauler_9735360000037	0	2	26.46,56.73	-9.39,110.65	-	-	-
+m	hauler_9735360000096	0	2	26.46,56.73	-9.39,110.65	-	-	-

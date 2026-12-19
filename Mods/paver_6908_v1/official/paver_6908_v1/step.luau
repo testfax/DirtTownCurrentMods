@@ -1,4 +1,4 @@
--- PAVER 6908 V2.3 | Dirt Town Mod Loader 4.0.5 | Public 25c710534b58 + Staging3 a6b08be93651
+-- PAVER 6908 V2.4 | Dirt Town Mod Loader 4.0.5 | Public 25c710534b58 + Staging3 a6b08be93651
 -- Native paving with host-authoritative multiplayer.
 
 local hopper_m3 = 0.0
@@ -85,51 +85,82 @@ end
 
 local lastRoll=nil
 local lastDown=nil
-local anchorX,anchorZ,anchorY,anchorMode,roadSlope
+local anchorX,anchorZ,anchorY,anchorMode,anchorHx,anchorHz,roadSlope,lastPavePub,lastDsSign
 local lastGoal,lastMode,lastDepth=nil,nil,nil
 local sentL,sentR,sendTick,pending=nil,nil,-100,false
 local function publishWidth(occupied,l,r,tick,force,body,box,hold,err,depth,screed_deg,on_sticks,auto_cross,pave_on)
-    if not occupied then anchorX=nil;roadSlope=nil; sentL=nil; sentR=nil;pending=false;return end
+    if not occupied then anchorX=nil;roadSlope=nil;lastDsSign=nil; sentL=nil; sentR=nil;pending=false;return end
     if type(l)~="number" or type(r)~="number" or not body then return end
     local left=math.clamp(math.floor(l*1000+0.5),0,1070)
     local right=math.clamp(math.floor(r*1000+0.5),0,1070)
     local changed=not sentL or math.abs(left-sentL)>=5 or math.abs(right-sentR)>=5
     local fp,fwd,up=body:position(),body:forward(),body:up()
+    local bc=box and box:com()
+    local bu=box and box:up()
+    local bf=box and box:forward()
     local br=box and box:right()
     if not fp or not fwd or not up then return end
-    local rad=math.rad(screed_deg)
-    local cs,sn=math.cos(rad),math.sin(rad)
-    local loc_z = -0.19 - 1.67 * cs - 0.14 * sn
-    local loc_y_org = -0.48 + 1.67 * sn - 0.14 * cs
-    local cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
-    local goal = hold and (on_sticks and (cy + err) or ((cy + err) - 0.01)) or (cy - 0.01)
+    local hlen=math.max(0.50,math.sqrt(fwd.x*fwd.x+fwd.z*fwd.z))
+    local ux,uz=fwd.x/hlen,fwd.z/hlen
+    local sx,sz,cy,back_m
+    if bc and bu and bf then
+        -- Exact Jolt world position of screed_box center (bc) and lowest sole corner (cy),
+        -- matching the exact point where [[grade_hold]] evaluates grade:error()!
+        sx, sz = bc.x, bc.z
+        cy = bc.y - 0.28 * math.abs(bu.y) - 0.14 * math.abs(bf.y)
+        back_m = math.clamp((fp.x - sx) * ux + (fp.z - sz) * uz, 1.05, 2.25)
+    else
+        local rad=math.rad(screed_deg)
+        local cs,sn=math.cos(rad),math.sin(rad)
+        local loc_z = -0.19 - 1.67 * cs - 0.14 * sn
+        local loc_y_org = -0.48 + 1.67 * sn - 0.14 * cs
+        sx = fp.x + fwd.x * loc_z + up.x * loc_y_org
+        sz = fp.z + fwd.z * loc_z + up.z * loc_y_org
+        cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
+        back_m = math.clamp((-loc_z)*hlen, 1.05, 2.25)
+    end
+    local goal = hold and (cy + err) or (cy - 0.01)
     local mode=hold and 1 or 0
     local roll_val = (hold and not auto_cross) and math.sin(math.rad(target_roll_deg)) or (br and br.y or 0)
-    local roll=math.floor(math.clamp(roll_val,-.35,.35)*1000+.5)
-    -- Estimate grade over distance along the machine, including reverse motion.
-    if not anchorX or mode~=anchorMode or (lastDepth and math.abs(depth*1000-lastDepth)>1) then
-        anchorX,anchorZ,anchorY,anchorMode=fp.x,fp.z,goal,mode
+    local roll=math.floor(math.clamp(roll_val,-.22,.22)*1000+.5)
+    local back_mm = math.floor(back_m*1000+0.5)
+    local turned=anchorHx and ((ux*anchorHx+uz*anchorHz)<0.70)
+    if not anchorX or mode~=anchorMode or turned or (pave_on and not lastPavePub) or (lastDepth and math.abs(depth*1000-lastDepth)>1) then
+        anchorX,anchorZ,anchorY,anchorMode,anchorHx,anchorHz,lastDsSign=sx,sz,goal,mode,ux,uz,nil
         roadSlope=nil
     end
-    local ds=(fp.x-anchorX)*fwd.x+(fp.z-anchorZ)*fwd.z
-    if math.abs(ds)>=0.45 then
-        local rise=(goal-anchorY)/ds
-        if math.abs(rise)<=0.35 then
-            roadSlope=roadSlope and (0.35*roadSlope+0.65*rise) or rise
+    lastPavePub=pave_on
+    local ds=(sx-anchorX)*ux+(sz-anchorZ)*uz
+    if math.abs(ds)>=0.10 then
+        local dsign = ds > 0 and 1 or -1
+        if lastDsSign and dsign ~= lastDsSign then
+            -- Reversed direction: re-anchor cleanly so slope never takes the wrong sign!
+            anchorX,anchorZ,anchorY,anchorHx,anchorHz=sx,sz,goal,ux,uz
+            lastDsSign=dsign
+            ds=0
+        else
+            lastDsSign=dsign
         end
-        anchorX,anchorZ,anchorY=fp.x,fp.z,goal
     end
-    local incline=roadSlope or fwd.y/math.max(0.8,math.sqrt(fwd.x*fwd.x+fwd.z*fwd.z))
+    if math.abs(ds)>=0.20 then
+        local rise=math.clamp((goal-anchorY)/ds,-0.75,0.75)
+        local alpha = hold and 0.85 or 0.65
+        roadSlope=roadSlope and ((1.0-alpha)*roadSlope+alpha*rise) or rise
+        anchorX,anchorZ,anchorY,anchorHx,anchorHz=sx,sz,goal,ux,uz
+    end
+    local incline=roadSlope or math.clamp(fwd.y/hlen,-0.75,0.75)
     local mm=math.floor(depth*1000+0.5)
     pending=pending or force or not lastRoll or math.abs(roll-lastRoll)>2 or mode~=lastMode or mm~=lastDepth or (lastGoal and math.abs(goal-lastGoal)>.005)
-    local down = (screed_deg <= 16.0 and up.y >= 0.78) and 1 or 0
-    if not force and lastDown==down and tick-sendTick<12 then return end
+    local down = (screed_deg <= 16.0 and up.y >= 0.65) and 1 or 0
+    -- Strictly <= 7.5 Hz (8 ticks) so Dirt Town's 10 print/sec rate limiter NEVER drops telemetry lines!
+    local minPeriod = pave_on and 8 or 12
+    if not force and lastDown==down and tick-sendTick<minPeriod then return end
     lastDown=down
     local f=body:forward()
     local b=body:right()
     if not f or not b then return end
     local side=(f.z*b.x-f.x*b.z)>0 and 1 or -1
-    print(string.format("P %.2f L%d R%d %d %d %d T%d G%d %.3f %d %d A%d K%d",(2440+left+right)/1000,left,right,math.floor(f.x*1000+.5),math.floor(f.z*1000+.5),side,mm,mode,goal,roll,math.floor(incline*1000+.5),down,pave_on and 1 or 0))
+    print(string.format("P %.2f L%d R%d %d %d %d T%d G%d %.3f %d %d A%d K%d B%d X%.3f Z%.3f",(2440+left+right)/1000,left,right,math.floor(f.x*1000+.5),math.floor(f.z*1000+.5),side,mm,mode,goal,roll,math.floor(incline*1000+.5),down,pave_on and 1 or 0,back_mm,sx,sz))
     lastRoll=roll
     lastMode,lastGoal,lastDepth=mode,goal,mm
     sentL,sentR,sendTick,pending=left,right,tick,false
@@ -141,7 +172,7 @@ function start()
     if loader and loader.log then
         local rdy = (paver and paver.ready and paver.ready()) and true or false
         local has_terr = (terrain and terrain.fill) and true or false
-        loader.log("PAVER 6908 V2.3 started | paver.ready=", tostring(rdy), "terrain_fallback=", tostring(has_terr), "thickness=", thickness)
+        loader.log("PAVER 6908 V2.4 started | paver.ready=", tostring(rdy), "terrain_fallback=", tostring(has_terr), "thickness=", thickness)
     end
 end
 
@@ -187,7 +218,7 @@ function step(dt)
                         hopper_m3 = cap_m3
                         notify(string.format("Hopper refilled (%.0f m3 virtual mix) - $%.0f", cap_m3, refill_cost))
                         if loader and loader.log then
-                            loader.log(string.format("PAVER 6908 V2.3 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
+                            loader.log(string.format("PAVER 6908 V2.4 hopper refilled: %.1f m3 | bal %.2f -> %.2f", cap_m3, bal, nb or bal))
                         end
                     else
                         notify("Insufficient funds to refill hopper!")
@@ -232,8 +263,8 @@ function step(dt)
             local bfy = math.max(-0.99, math.min(0.99, bf.y))
             pitch_deg = math.deg(math.asin(bfy))
             local pask = 0.0
-            if math.abs(pitch_deg) > 0.15 then
-                pask = math.max(-1.0, math.min(1.0, pitch_deg / 8.0))
+            if math.abs(pitch_deg) > 0.45 then
+                pask = math.max(-0.65, math.min(0.65, pitch_deg / 14.0))
             end
             ram_pitch:ask(pask)
         end
@@ -299,8 +330,8 @@ function step(dt)
             local rask = 0.0
             if auto_cross then
                 local cerr = grade:cross_error() or 0.0
-                if cerr == cerr and math.abs(cerr) > 0.004 then
-                    rask = math.max(-1.0, math.min(1.0, cerr * 3.5))
+                if cerr == cerr and math.abs(cerr) > 0.008 then
+                    rask = math.max(-0.70, math.min(0.70, cerr * 2.5))
                     if (rask > 0 and roll_deg <= -12.0) or (rask < 0 and roll_deg >= 12.0) then
                         rask = 0.0
                     end
@@ -308,8 +339,8 @@ function step(dt)
                 target_roll_deg = math.max(-12.0, math.min(12.0, roll_deg))
             else
                 local rerr = roll_deg - target_roll_deg
-                if math.abs(rerr) > 0.15 then
-                    rask = math.max(-1.0, math.min(1.0, rerr / 8.0))
+                if math.abs(rerr) > 0.45 then
+                    rask = math.max(-0.65, math.min(0.65, rerr / 14.0))
                 end
             end
             ram_roll:ask(rask)
@@ -319,10 +350,9 @@ function step(dt)
     local lift_cmd = lift_in
     if grade_active then
         raw_grade_err = math.max(-2.0, math.min(2.0, grade:error() or 0.0))
-        -- On grade sticks: grade:error() is (sticks_y + offset) - screed_box.y, where screed_box.y is 0.28 m above screed sole.
-        -- Adding 0.28 m aligns both the screed sole and finished asphalt surface directly onto (sticks_y + offset).
-        -- Free Grade Hold (no sticks): holds screed sole at (engaged_ground + offset + thickness).
-        grade_err = grade_on_sticks and (raw_grade_err + 0.28) or (raw_grade_err + thickness)
+        -- With screed_box shape placed at item-frame [0, -0.62, -1.86], its lowest corner IS the screed sole (y = -0.90).
+        -- grade:error() directly equals (held_surface + offset) - sole_y for both Grade Sticks and Free Grade Hold (verified live to +/-0.4 mm).
+        grade_err = raw_grade_err
         lift_cmd = 0.0
         if math.abs(grade_err) > 0.004 then
             lift_cmd = math.max(-1.0, math.min(1.0, grade_err * 3.0))
@@ -393,16 +423,25 @@ function step(dt)
         local fwd = frame_body:forward()
         local rgt = frame_body:right()
         local up  = frame_body:up()
-        if fp and fwd and rgt and up and up.y >= 0.78 then
-            local rad = math.rad(screed_deg)
-            local cs = math.cos(rad)
-            local sn = math.sin(rad)
-            local loc_z = -0.19 - 1.67 * cs - 0.14 * sn
-            local loc_y_org = -0.48 + 1.67 * sn - 0.14 * cs
-
-            local cx = fp.x + fwd.x * loc_z + up.x * loc_y_org
-            local cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
-            local cz = fp.z + fwd.z * loc_z + up.z * loc_y_org
+        if fp and fwd and rgt and up and up.y >= 0.65 then
+            local bc = box_body and box_body:com()
+            local bu = box_body and box_body:up()
+            local bf = box_body and box_body:forward()
+            local cx, cy, cz
+            if bc and bu and bf then
+                cx = bc.x
+                cy = bc.y - 0.28 * math.abs(bu.y) - 0.14 * math.abs(bf.y)
+                cz = bc.z
+            else
+                local rad = math.rad(screed_deg)
+                local cs = math.cos(rad)
+                local sn = math.sin(rad)
+                local loc_z = -0.19 - 1.67 * cs - 0.14 * sn
+                local loc_y_org = -0.48 + 1.67 * sn - 0.14 * cs
+                cx = fp.x + fwd.x * loc_z + up.x * loc_y_org
+                cy = fp.y + fwd.y * loc_z + up.y * loc_y_org - 0.28
+                cz = fp.z + fwd.z * loc_z + up.z * loc_y_org
+            end
 
             local fx, fz = fwd.x, fwd.z
             local flen = math.sqrt(fx * fx + fz * fz)
@@ -420,7 +459,7 @@ function step(dt)
                 local lx_end = cx + lx * left_reach
                 local lz_end = cz + lz * left_reach
 
-                local target_y = grade_active and (grade_on_sticks and (cy + grade_err) or ((cy + grade_err) - 0.01)) or (cy - 0.01)
+                local target_y = grade_active and (cy + grade_err) or (cy - 0.01)
 
                 -- Prime position on first tick while stationary so turning [K] ON never dumps a stationary pile!
                 if not last_pave_x or not last_pave_z then
@@ -429,7 +468,7 @@ function step(dt)
                     last_lx, last_lz = lx_end, lz_end
                     last_rx, last_rz = rx_end, rz_end
                     last_target_y = target_y
-                    last_slope_f = math.max(-0.35, math.min(0.35, fwd.y))
+                    last_slope_f = math.max(-0.75, math.min(0.75, fwd.y / flen))
                 else
                     local dx = cx - last_pave_x
                     local dz = cz - last_pave_z
@@ -440,10 +479,10 @@ function step(dt)
 
                     local ds_fwd = dx * fx + dz * fz
                     if ds_fwd >= step_m and dist_moved >= step_m and spd >= 0.04 then
-                        local slope_f = math.max(-0.35, math.min(0.35, fwd.y))
+                        local slope_f = math.max(-0.75, math.min(0.75, fwd.y / flen))
                         if last_target_y then
                             if math.abs(ds_fwd) >= 0.10 then
-                                local raw_slope = math.max(-0.35, math.min(0.35, (target_y - last_target_y) / ds_fwd))
+                                local raw_slope = math.max(-0.75, math.min(0.75, (target_y - last_target_y) / ds_fwd))
                                 last_slope_f = last_slope_f * 0.35 + raw_slope * 0.65
                                 slope_f = last_slope_f
                             else
@@ -480,7 +519,7 @@ function step(dt)
                             elseif fallback_ok and screed_deg <= 8.0 and up.y >= 0.88 then
                                 if not fallback_notified and loader and loader.log then
                                     fallback_notified = true
-                                    loader.log("PAVER 6908 V2.3: paving via Mod Loader terrain fallback (bridge DLL inactive)")
+                                    loader.log("PAVER 6908 V2.4: paving via Mod Loader terrain fallback (bridge DLL inactive)")
                                 end
                                 vol_used = pave_strip_fallback(
                                     rx_end, rz_end,
@@ -521,7 +560,7 @@ function step(dt)
     -- 6. Periodic telemetry log (every 2 s while driving)
     if loader and loader.log and occupied and tick_counter % 120 == 0 and frame_body then
         local fp = frame_body:position()
-        loader.log(string.format("PAVER 6908 V2.3: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(sticks=%s,raw=%.3fm,err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s bridge=%s",
+        loader.log(string.format("PAVER 6908 V2.4: pos=(%.2f,%.2f,%.2f) spd=%.2f lift=%.1fdeg pitch=%.1fdeg roll=%.1fdeg ext=(%.2f,%.2f) grade=%s(sticks=%s,raw=%.3fm,err=%.3fm) hop=%.2f pave=%s paved=%d guest=%s bridge=%s",
             fp.x, fp.y, fp.z, spd, screed_deg, pitch_deg, roll_deg, ext_l_m, ext_r_m, tostring(grade_active), tostring(grade_on_sticks), raw_grade_err, grade_err, hopper_m3, tostring(pave_on), pave_count, tostring(is_guest), tostring(bridge_ok)))
     end
 end
