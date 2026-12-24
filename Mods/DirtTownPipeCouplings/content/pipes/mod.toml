@@ -1,8 +1,9 @@
+# Native shop pictures for all items. Preview revision 2.
 format = 2
 id = "pipes"
 name = "Dirt Town Pipe Couplings - Creek Pipe Fittings"
 author = "DirtTownPipeCouplings"
-version = 9
+version = 10
 
 [[item]]
 id = "pipe_elbow"
@@ -19,3 +20,7 @@ file = "tee.toml"
 [[item]]
 id = "pipe_cross"
 file = "cross.toml"
+
+[[item]]
+id = "pipe_half"
+file = "half.toml"
