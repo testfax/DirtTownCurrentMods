@@ -1,5 +1,5 @@
 name = "DirtTownPipeCouplings"
-version = "0.6.6"
+version = "0.7.0"
 loader = "4.0"
 events = ["tick","frame"]
 game = ["any"]
@@ -147,7 +147,7 @@ help = "Maximum position change on each axis between checking and opening the ga
 [[setting]]
 name = "settle_movement_mm"
 default = "10"
-help = "Allowed movement of the checked fitting port during settling. While chained, test separation at the joint so a moving pair can stay together. Whole numbers 1 to 10. Default 10. Host or solo."
+help = "Movement tolerance while waiting for assembly alignment. The final seal checks measure the two touching ports. Whole numbers 1 to 10. Default 10. Host or solo."
 
 [[setting]]
 name = "water_readings"
@@ -173,3 +173,58 @@ help = "Maximum distance for the editor to recognize a previously marked pair of
 name = "final_offset_mm"
 default = "10"
 help = "Maximum sideways displacement between the centres of the openings after snapping. Independent of the gap along the pipe. Whole numbers 1 to 10. Default 10. Host or solo."
+
+[[setting]]
+name = "price_elbow_90"
+default = "500"
+help = "Price of one 90 degree Creek Pipe Elbow in Forward Station > Shop > Materials. Enter whole dollars from 1 to 65535 without a dollar sign or commas. Default 500. The host or solo player sets this value. Restart Dirt Town after editing."
+
+[[setting]]
+name = "price_elbow_45"
+default = "500"
+help = "Price of one 45 degree Creek Pipe Elbow in Forward Station > Shop > Materials. Enter whole dollars from 1 to 65535 without a dollar sign or commas. Default 500. The host or solo player sets this value. Restart Dirt Town after editing."
+
+[[setting]]
+name = "price_tee"
+default = "500"
+help = "Price of one Creek Pipe Tee in Forward Station > Shop > Materials. Enter whole dollars from 1 to 65535 without a dollar sign or commas. Default 500. The host or solo player sets this value. Restart Dirt Town after editing."
+
+[[setting]]
+name = "price_cross"
+default = "500"
+help = "Price of one Creek Pipe Cross in Forward Station > Shop > Materials. Enter whole dollars from 1 to 65535 without a dollar sign or commas. Default 500. The host or solo player sets this value. Restart Dirt Town after editing."
+
+[[setting]]
+name = "crush_free_kn"
+default = "40"
+help = "Free pipe or fitting. Combined direct machine load on this one piece must exceed this many kilonewtons to build damage. Wheels and tracks count. Chains, the weight of a connected run, and dirt or rock fill do not count. Whole numbers 1 to 65535. Default 40. Host or solo."
+
+[[setting]]
+name = "crush_locked_kn"
+default = "40"
+help = "Backup limit in kN for locked pipes and fittings if the site does not supply a usable Creek Pipe limit and timing. Normally the game supplies both. A coupling alone does not count as terrain locking. Whole numbers 1 to 65535. Default 40. Host or solo."
+
+[[setting]]
+name = "crush_reference_ms"
+default = "1500"
+help = "Applies to free pieces and the locked fallback. Time in milliseconds to fail under twice the load limit. For higher or lower loads the Creek Pipe curve divides this time by (load divided by limit minus one), then applies the minimum and maximum times below. Whole numbers 1 to 60000. Default 1500. Host or solo."
+
+[[setting]]
+name = "crush_min_ms"
+default = "500"
+help = "Applies to free pieces and the locked fallback. Shortest time in milliseconds for a continuous overload to destroy an undamaged piece. A brief bump only adds partial damage. Whole numbers 1 to 60000. Default 500. Host or solo."
+
+[[setting]]
+name = "crush_max_ms"
+default = "3000"
+help = "Applies to free pieces and the locked fallback. Longest failure time in milliseconds for a steady overload. Also sets the time to recover one full damage bar at or below the limit. Values below crush_min_ms use crush_min_ms. Whole numbers 1 to 60000. Default 3000. Host or solo."
+
+[[setting]]
+name = "minimum_protective_cover_mm"
+default = "300"
+help = "Minimum terrain depth over the top of the pipe at the loaded section, in millimetres. At this depth or deeper the contact adds no damage, including on a locked piece. 300 mm is 30 cm. An uncovered end can still break. Water does not count as cover. Set 0 to disable cover protection. Whole numbers 0 to 65535. Default 300. Host or solo."
+
+[[setting]]
+name = "price_half"
+default = "1000"
+help = "Price of one Half-Length Creek Pipe in Forward Station > Shop > Materials. Enter whole dollars from 1 to 65535. Default 1000. Host or solo. Restart Dirt Town after editing."

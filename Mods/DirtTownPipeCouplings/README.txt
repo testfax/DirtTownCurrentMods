@@ -1,5 +1,231 @@
-DirtTownPipeCouplings 0.6.6-Beta MP42 for Dirt Town
-Chain lifting and automatic joint realignment
+0.7.0 for Dirt Town 8bc760ee0dcf
+
+Changes in this build
+Both elbows, the tee, cross and half pipe now check each 25 cm patch
+of backfill separately. Dirt at the sides alone no longer enables
+concrete support across the whole section. A nearby digging tool
+withdraws shallow support as you uncover the pipe.
+
+Keep your INI. Test a fresh fitting on clean ground with dirt only.
+Check the bucket after scraping the uncovered joint. The mod leaves
+existing concrete in the save alone, including old deposits that
+cannot be traced to a fitting.
+
+Look for "exposed support rows withdrawn" in Mods\DirtTownPipeCoupling.log.
+
+Climbing and disconnecting
+The 45 degree elbow and the two straight sockets of the tee have
+thicker collision walls and a narrower seam. Test by walking and
+jumping against a joint from both sides on a copy of the site.
+This build does not move the character or reset a stuck player.
+
+Alt+J checks both collars at 4, 22 and 40 cm from the seam. For
+a level large pipe, leave no more than about 37 cm of soil above
+the pipe bottom at the sides. Clear the top and shoulders too.
+This rule is built in. The protective cover setting controls damage.
+
+Digging out a pipe
+A buried section protects the entire piece, even when the bucket
+touches a bare end. Clear the cover and both banks to expose it.
+Protection is checked separately for each pipe and fitting.
+The host uses the existing minimum_protective_cover_mm setting.
+
+Disconnecting after damage
+A destroyed fitting releases its own joints automatically. A loose half
+moves away from the former connection when it breaks off.
+
+Alt+J applies to the two pieces named on the card. After a cut, look
+for Disconnected on that pair. When the last fitting unlocks, it can
+slide clear by disconnect_gap_mm (100 mm by default) if there is room.
+If it cannot slide, the joint still releases. Other joints stay coupled.
+
+On a test site, connect a tee, a 45 degree elbow and a 90 degree elbow.
+Break the 90, then walk into a loose half without a vehicle nearby.
+Disconnect the 45 from the tee and reconnect it. If something goes wrong,
+keep Mods\DirtTownPipeCoupling.log and the game dump from the same run.
+
+Backfill and broken fittings
+The game can use concrete as an internal support under buried pipes.
+The mod checks the banks along each section and limits support to
+individual cells with cover or supported grains.
+Test on a copy of the site. Bury the middle of a fresh tee, leave its
+ends exposed, then dig it out. Check the open ends and the recovered dirt.
+
+Physics log
+Mods\DirtTownPipeCoupling.log starts fresh each launch. It records joint,
+backfill, damage and debris events. It records body creation and release.
+Keep this file before restarting if reporting a bug.
+Mods\modloader.log still shows startup and errors. It also receives physics
+messages if the dedicated file cannot be written.
+
+Disconnecting in sequence
+When you remove a creek pipe, grounded fittings still joined to one another
+keep their existing ground locks. Lifting, losing support or removing the
+last link ends this extra protection. You can reconnect a seated creek pipe
+to the remaining run from either selection with Alt+J.
+
+Reconnecting assemblies
+Disconnect only the joint you want to open. The remaining fittings keep
+their original roll and request new physical constraints when released.
+A stationary reconnect checks support on both connected runs. Only the
+last disconnected pair can reuse existing lateral settlement, limited to
+final_offset_mm plus settle_movement_mm. Moving either piece cancels it.
+If both directions fail, check DirtTownPipeCoupling.log for "Reconnect blocked".
+A grounded tee, elbow or cross farther down a run can stay attached when
+you reconnect an already seated joint. Real movement still requires clearance
+and a movable assembly. Use the same version on the host and guests.
+Press Alt+J again to reconnect a clear joint. Ends already seated within
+the host tolerances can reconnect in place when one side is grounded.
+Small overlaps and small gaps are measured the same way. Larger offsets
+within reach still need room to align. Alt+L swaps the moving side.
+
+Backfill
+The fixed layer under backfill now uses the stock Creek Pipe radius.
+This keeps the support inside the ribs. Open ends retain their clearance.
+The update does not rewrite previously saved terrain.
+The game receives terrain cutouts for the tee, cross, both elbows and half pipe.
+The original soil, save format and water routing are unchanged.
+The game can still record a fixed layer inside a buried pipe to carry backfill.
+An open fitting alone does not create a new water outlet.
+Test on a copy of the site. Bury a fresh tee with two connected ends.
+Check the open mouth while dumping, then after settling and after excavation.
+Check modloader.log for "Native fitting cutouts ready" at startup and
+DirtTownPipeCoupling.log for "Backfill: rendering" when a seated fitting is drawn.
+Clear both sides of the selected joint before disconnecting with Alt+J.
+Dirt on a distant section of the pipe does not lock a clear joint.
+The exposed section of an elbow now checks its own banks before closing
+the terrain underneath backfill. Dirt Town still uses a fixed layer for
+buried pipe volume. The mod does not convert poured dirt to concrete.
+Test the 45 degree joint on a copy of your site. Dig out both collars
+before disconnecting. Check the open ends and the ground after lifting.
+Look for "Pipe interior terrain guard ready" and "0.7.0 ACTIVE".
+Look for "Creek Pipe backfill guard ready" on startup and check
+DirtTownPipeCoupling.log for "preserved laid fitting" during use.
+Test on a fresh site before using a copy of a save. Previously sunken pieces are not repositioned.
+
+Half-Length Creek Pipe
+5.335 m straight section with the full 1.6 m bore. Weighs 700 kg.
+Buy in Forward Station > Shop > Materials for $1,000 by default.
+In the editor select HALF CREEK PIPE. Use Reverse pipe to swap ends.
+The host or solo player can edit price_half in mod_configs/DirtTownPipeCouplings.ini.
+Install this build on all PCs before joining. Check modloader.log for
+"MP42 FITTINGS READY. All five items registered once."
+
+DirtTownPipeCouplings 0.7.0 MP42 for Dirt Town
+
+Rock claw and backfill
+Check modloader.log for "Bidirectional contact checks active."
+Track and bucket hits can arrive from either side of the contact.
+The host counts mirrored reports once. "Impact body" identifies the
+source and the following wear line reports exposed load and damage.
+A "Crushed fitting" line confirms removal from the machine list.
+
+The jaws can hold a pipe or fitting without the squeeze crushing it.
+Pressing a piece against the ground or another object can still break it.
+The host counts the push resisted by that surface. Other machine hits and
+wheel or track loads still count. The claw does not gain lifting capacity.
+
+Chain attachment points
+Coupling hides the end hooks on both sides of the joint. Each free end
+and the center lifts stay available. When a joint releases, the surviving
+ends return automatically wherever the game permits a chain. Look for
+"MP42 coupled end hooks ready" in modloader.log.
+
+Creek pipe backfill
+On 8bc760ee0dcf the game processes each section of the elbows, tee,
+cross and half pipe in its creek pipe terrain pass. The grain collision
+shapes follow each run. A laid creek pipe supports its attached fittings
+while backfilling. Resting fittings use the game's static creek pipe
+lock and recover their original collision layer when released.
+Connecting a lift chain or gripping with the rock claw
+releases this shared support. Dirt cover is checked on each piece.
+Removing a piece releases its terrain limits
+and leaves the dirt in place. A destroyed fitting releases its joints
+and sheds debris, including when placed by the map editor.
+Use the complete package on every PC. Check modloader.log for
+"MP42 Creek Pipe impact checks ready". The host checks the recorded
+machine impulse against existing loads once per piece per tick. Both
+pipe sizes and all five custom pieces use the same Creek Pipe wear function.
+
+The host samples settled terrain along the half pipe, bends and branches. A fitting
+at rest can lock into the soil. Dig out the surrounding soil to release
+it. The same protective cover setting still controls crush protection.
+Loose grains alone do not count as solid cover. If fill from an older
+save is asleep, disturb it before testing with a fresh load.
+Look for "MP42 fitting soil checks ready" in modloader.log.
+
+Use the complete folder on the host and guests. Look in modloader.log for
+"MP42 rock claw load filter active" and "bundled pipes root". A separate
+profile copy of pipes can override the updated fitting files.
+
+Machine damage and prices
+The host checks the live machine list for fittings while you drive.
+You do not need to select a fitting or attach it to another pipe first.
+Look for "MP42 live fitting scan and machine crush enabled" in the log.
+Fitting contact, exposed load and damage appear in DirtTownPipeCoupling.log.
+
+Use this same ZIP on the host and every guest. Earlier packages with
+this version number have a different multiplayer settings message.
+On 8bc760ee0dcf check modloader.log for 46 active game calls.
+
+Both stock pipes, the half-length straight, the elbows, the tee and the
+cross take damage from direct machine contact and wheel or track
+pressure. The host calculates damage separately for each piece.
+For a free piece with default settings, a steady 80 kN load breaks a
+fresh piece in about 1.5 seconds. At 160 kN or more it takes about
+half a second. Damage recovers when the load drops to 40 kN or less.
+
+With the default setting, 300 mm of cover above the crown anywhere
+on that piece protects the whole piece. Fill on both sides at the
+same point also protects it when each side reaches 300 mm above
+the pipe bottom. A single trench wall alone does not count. Setting
+minimum_protective_cover_mm to 0 disables cover protection.
+Once exposed, normal damage applies. Water, chain tension, connected
+mass and the weight of fill do not add damage.
+
+Stock pipes keep their normal break behavior. The five custom pieces
+shed small chips as damage passes one third and two thirds.
+When a fitting breaks, its own joints release and two large sections
+and eight fragments fall away. The DLL includes 190 debris meshes.
+
+The game can clear old debris batches. Broken pieces cannot
+be reconnected or lifted by the original pipe attachment points.
+Install this same build on the host and guests. The host sends break
+events to current guests. Each PC simulates the debris locally.
+Look for "MP42 fitting fracture meshes ready" in modloader.log.
+
+With Dirt Town closed, edit mod_configs\DirtTownPipeCouplings.ini.
+Mod Loader adds these settings automatically and preserves existing values.
+
+crush_free_kn = 40
+crush_locked_kn = 40    (fallback only)
+crush_reference_ms = 1500
+crush_min_ms = 500
+crush_max_ms = 3000
+minimum_protective_cover_mm = 300
+
+price_elbow_90 = 500
+price_elbow_45 = 500
+price_tee = 500
+price_cross = 500
+price_half = 1000
+
+The host sets fitting prices in whole dollars from 1 to 65535.
+Stock pipe prices are unchanged.
+
+Main menu content check
+Includes the earlier itemIndex compatibility fix. Test in solo first.
+At the main menu, the mod checks the five item IDs. If any are missing,
+it requests one native content refresh using your game mod settings.
+It never copies the pack to AppData. No second install is needed.
+
+In modloader.log look for MP42 FITTINGS READY. If the pack was missing,
+you should also see MP42 menu rescan requested and menu fittings after=31.
+A value of 31 means the game found all five custom pieces.
+Check Forward Station > Shop > Materials for the half pipe, elbows, tee and cross,
+each listed once at its configured price. If any are missing or you get a launch error,
+keep modloader.log and dirttown.log from the same session before restarting.
+
 Beta for Dirt Town Mod Loader 4.0 or newer.
 
 One-folder installation
@@ -15,12 +241,12 @@ Coupling settings
 Dirt Town Mod Loader creates mod_configs\DirtTownPipeCouplings.ini from
 the settings in mod.toml. Close the game before editing that INI. Restart
 to load your changes. Each numeric entry gives the unit, default and valid
-range. Invalid entries use their default. The copy under Defaults is a
-reference for restoring values. It is not loaded by the mod.
+range. Invalid entries use their default. The loader adds new entries
+to the existing INI when you start Dirt Town.
 
 The host supplies the coupling limits for everyone in a multiplayer game.
 Guests use the host's limits in memory. Everyone keeps their own shortcuts.
-Install this same 0.6.6-Beta on every machine. Older packages with the
+Install this same 0.7.0 on every machine. Older packages with the
 same version number cannot read this build's multiplayer updates.
 All values in the instructions below are defaults.
 
@@ -36,9 +262,9 @@ available for manual alignment when the joint can be moved safely.
 Connecting and disconnecting
 Only the side that moves needs to be Free. The other side can stay locked
 in dirt. A grounded or locked pipe can hold a completely airborne piece.
-Press Alt+J to snap the ends together. Press it again to disconnect.
+Press Alt+J to snap the ends together. Clear the joint and press it again to disconnect.
 Alt+K aligns and couples. Alt+P previews a fitting without moving it.
-Snapping covers both straight pipe sizes, both elbows, tees, crosses
+Snapping covers all three straight pipes, both elbows, tees, crosses
 and connected assemblies. Match a male end to a socket of the same size.
 Green marks the moving side. White marks the side that stays in place.
 The host checks the selected ends and verifies the fit before confirming
@@ -53,7 +279,7 @@ The default tolerance for terrain overlap at the destination is 100 mm.
 Keep the path clear of vehicles and props. The checks do not cover every
 object or trace the entire path.
 
-The in-game content pack is version 9. Keep it enabled on maps that
+The in-game content pack is version 10. Keep it enabled on maps that
 use these parts. Test on a copy of your save.
 
 How the pack loads
@@ -67,7 +293,7 @@ In modloader.log, the MP42 machineType and itemIndex values mean
 1 for the primary match, 2 for a verified alternate and 0 for missing.
 The content registration line reports installed hooks. A later
 "bundled pipes root" or "profile pipes/mod.toml present" line shows
-which path reached the reader. Check dirttown.log for "loaded 'pipes' 9"
+which path reached the reader. Check dirttown.log for "loaded 'pipes' 10"
 to confirm that the game accepted the pack.
 
 When another mod has already hooked the pipe renderer, MP42 can verify
@@ -77,24 +303,22 @@ native call" when this fallback succeeds.
 
 If Materials only shows the two stock pipes
 Check the in-game Mods page for Dirt Town Pipe Couplings - Creek Pipe
-Fittings (pipes, version 9). Enable it if needed. Check that the extracted
+Fittings (pipes, version 10). Enable it if needed. Check that the extracted
 folder contains content\pipes\mod.toml. Avoid a second copy of the same
 pack in another mods folder. Restart the game and open Forward Station
-> Shop > Materials. A complete shop adds both elbows, the tee and cross.
+> Shop > Materials. The shop should show seven pipe items in total.
 
-The DLL reports its offers in Mods\modloader.log after the shop opens.
-Look for "Offers: 90=1 45=1 tee=1 cross=1". A zero identifies a fitting
-missing from the mod's offers. If models=0, the content pack has no
-active, unique fitting models. Check dirttown.log for rejected items.
-If all four values are 1 but the screen differs, include both logs
-and the active mod list when reporting the issue.
+If any are missing, check modloader.log for "Materials models=31 registry=31
+stock=3" and dirttown.log for rejected items. Include both logs and your
+active mod list when reporting a problem.
 
 Large Creek Pipe fittings
-Forward Station > Shop > Materials sells each fitting for $500.
+The elbows, tee and cross default to $500 each. The half pipe defaults to $1,000.
 Find the same pieces in the map editor under Spawn > Loose. Use yaw
 to rotate a marker. Use Roll Z at 180 degrees to flip the standard bend.
 
                        Female             Male           Chain targets
+Half-Length Creek Pipe 1                  1                    6
 90 degree elbow        1                  1                    6
 45 degree elbow        1                  1                    6
 Tee                    2 side sockets     1 stem               7
@@ -139,13 +363,19 @@ checked end labeled [locked]. The unused ends stay available.
 Clear either checkbox to release both ends without moving anything.
 An aligned joint with a missing check can be completed from either side.
 
-Save a copy of the map with this mod enabled. The placement names in the
-map include height, roll and coupling data and require this mod to load. Use the
-editor's Save command. Changes to these fields have no separate undo.
-The host checks marked ends during the first 360 simulation ticks. Both
-ends must settle within 1 cm axially and laterally and within 0.5 degrees.
-Check support after spawning. A failed fit stays loose.
-An existing coupling save takes priority over the map's starting layout.
+Map and game saves
+Use Save in the map editor. Each new joint has the same ID stored on its
+two ports in the map. Height and roll are stored with the placement.
+Starting a game from that map loads the paired ports. Older map marks
+without IDs still rely on alignment. To update those joints, uncheck
+and reconnect them in the editor, then save the map.
+
+The host saves the two machine names and exact ports for each joint
+inside the normal .save file. That file takes priority over the map,
+including when you disconnected every joint. No separate coupling
+folder or text file is read or written. Keep backups of older saves
+that relied on text files. All players should use this build.
+Saving without the mod can remove the embedded data.
 Changing a map does not rewrite a game already in progress.
 
 On-foot coupling card
@@ -215,7 +445,7 @@ Quick alignment checklist
   2 m in 3D. With a fitting the bore difference must be under 1 mm.
 - Keep the moving piece Free. A locked piece must stay fixed.
 - Two stock straight pipes start within 15 degrees in 3D, relative to
-  each other. A fitting can rotate into place from any initial angle.
+  each other. Custom pieces use the fitting alignment rules.
 - No chain, link or claw obstructing either mouth. Use the support rules above.
 - Final alignment within 0.5 degrees, axial gap at most 10 mm, lateral
   offset at most 10 mm. The last two limits are independent.
@@ -245,25 +475,16 @@ How to seat a fitting
 The preview and rings draw behind game menus and dialogs.
 The mod checks 25 sections per straight or bend and nine sections per
 arm on a tee or cross. Samples can miss narrow bumps and
-other objects. Keep the travel path clear. If the fitting rolls away
-by more than 1 cm at the checked free port during initial settling,
-the mod tries to release the new joint while both pieces are free.
+other objects. Keep the travel path clear.
 
 Water paths
-Each stock pipe end can have one reciprocal partner in the water graph.
-A fitting between two laid stock pipes uses the lower opening reported
-by the game's matcher. The tee connects two arms. With all three in use,
-its two side arms pair and the stem has no water path. A fully connected
-cross carries two independent straight-through paths. These fittings
-do not simulate branching or mixing. Adding or removing pipes can
-change the paired path. A chain of fittings needs a stock straight
-between them for water checks. Joint opening does not measure leakage.
+Coupled ends stay sealed. A complete route between two laid creek pipes
+gets a full opening in both directions, including through multiple fittings.
+Each end has one water partner. On a tee with three connections the two
+side arms carry water. A cross with four connections has two independent
+through paths. The game does not simulate mixing or splitting here.
 
-New coupling files go in %APPDATA%\Dirt Town\<number>\DirtTownPipeCouplings.
-The mod reads the previous profile's pipe_couplings file when the matching
-new file is absent. Leave those old profile files in place.
-If you customized fallback keys, copy the values from pipe_couplings.ini
-or DirtTownPipeCoupling.ini to DirtTownPipeCouplings.ini in mod_configs.
+Settings stay in mod_configs/DirtTownPipeCouplings.ini.
 Use Dirt Town Mod Loader 4.0 or newer with support for your game build.
 This package does not replace version.dll or change the game's files.
 
@@ -275,7 +496,7 @@ Alt+L   Switch which pipe moves during alignment.
 Alt+U   Rotate the visible fitting preview by -1 degree.
 Alt+I   Rotate the visible fitting preview by +1 degree.
 
-A locked pipe can stay fixed when joining or disconnecting.
+A locked pipe can stay fixed when joining or disconnecting at a clear joint.
 Free the piece you want to move. Two straight pipes must start within 15 degrees of one another in 3D, including on
 slopes. The initial angle limit does not apply to fittings. To reposition a single
 piece independently, uncouple it first.
@@ -297,18 +518,10 @@ Once joined, it shows the total weight of all connected pipes and
 fittings in kg. Branches count once. Coupling adds no extra weight.
 
 After coupling
-Green Connected and a green bar mean the highlighted ends are joined
-and aligned. Alt+J disconnects this joint. A red warning means the
-ends have separated or a connection check failed.
-
-The host checks both directions when the game has a water path to
-measure. It waits for three matching readings after settling. A new
-joint that shifts out of alignment, reports a partial opening or fails
-the two-way check is released if both pieces are free. This does not
-move the pipes or undo older joints. A lift resets the reading.
-
-For fittings without a measurable path, Connected confirms the physical
-joint only. A full opening in the game log cannot guarantee zero leakage.
+Green Connected means the joint is locked. The host corrects drift on
+movable pieces. A lift, a missing water reading or a change in flow
+will not disconnect it. Use Alt+J to disconnect the selected joint.
+Damaging an end or destroying a piece releases the affected connections.
 
 Uncoupling aims for 10 cm between the end centers. A larger gap stays
 unchanged. The host backs one pipe away along its axis without rotating
@@ -374,7 +587,7 @@ away from the pipes, check both rings on the guest and compare F1 with
 Controls > On Foot. Have the guest join them, remove the joint, swap the
 moving pipe and straighten. Lift the pair and check both views. Rejoin
 and check the joint card. While both pipes are laid, compare the
-"Settled joint" entry in modloader.log with the matching pair in
+"Settled joint" entry in DirtTownPipeCoupling.log with the matching pair in
 dirttown.log. An opening_ppm value of 1000000 is a full opening.
 The game may omit repeated messages for unchanged connections.
 Verify the guest can remove the joint. Save and reload on the host
@@ -383,7 +596,7 @@ Verify the gap after detaching. Cover one piece and attach a loose piece
 to it. Detach and reattach it several times. The covered piece should stay put.
 
 Compatibility and startup
-The mod checks all required features before activating. A Windows
+The mod checks startup hooks, then verifies fittings at the main menu. A Windows
 dialog with an OK button reports a failed load. Contact the mod author
 on Discord or Nexus Mods and include Mods\modloader.log. Dismissing the
 dialog leaves the mod disabled for the session. Close the game before
@@ -397,12 +610,12 @@ When another mod already uses a call, the loader verifies the original
 game function and supplies the previous handler. Look for "MP42 shared
 calls verified by Mod Loader" followed by "MP42 ACTIVE". A count of zero
 is normal when no other mods use the same calls.
-Offline tests used 3c3449b46d64, 25c710534b58 and staging3 6b14b4017d86.
+This build was checked offline against public build 25c710534b58.
 The tests used a simulated loader. Live gameplay remains unverified.
 Changes to function arguments or object layouts can require an update.
 
 Look for "MP42 ACTIVE" after the initial feature checks. A later
-"MP42 DISABLED" overrides it if On Foot registration or the Materials
+"MP42 DISABLED" overrides it if the menu check, On Foot registration or the Materials
 catalog fails. The mod stops handling calls. Objects or controls already
 registered by the game may remain visible until restart. An independently
 installed profile pack is outside the DLL's control.
@@ -429,6 +642,5 @@ If you see only pipe_couplings v0.3.1, check your install path.
 Keep the log entries and the game build ID for troubleshooting.
 
 Removal
-Close the game and remove mods\DirtTownPipeCouplings. The mod stores its
-links separately from the game saves. Keep the per-save text files if
-you intend to use the mod again.
+Close the game and remove mods\DirtTownPipeCouplings. Keep a backup of the main
+save before playing without this mod.
